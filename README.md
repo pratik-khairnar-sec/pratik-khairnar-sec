@@ -20,7 +20,7 @@
   <b><a href="#-flagship-offensive-architecture-authentix-enterprise">AUTHENTIX Flagship</a></b> •
   <b><a href="#-complete-offensive-security-arsenal">Tool Arsenal</a></b> •
   <b><a href="#-technical-competency-matrix">Skills Matrix</a></b> •
-  <b><a href="#-direct-reach--contact">Contact</a></b>
+  <b><a href="#contact">Contact</a></b>
 </p>
 
 ---
@@ -187,6 +187,7 @@ Rather than relying purely on off-the-shelf automated scanners that produce nois
 
 ---
 
+<a name="contact"></a>
 <p align="center">
   <b>Pratik Sanjay Khairnar</b><br>
   <sub>⚡ Certified Ethical Hacker (CEH v13) • Offensive Security Engineer • Security Tool Architect ⚡</sub><br>
@@ -205,5 +206,5 @@ Rather than relying purely on off-the-shelf automated scanners that produce nois
 | **EndpointFinder** | Autonomous Chrome Extension for deep client-side JS endpoint & parameter extraction | `v1.0.0` | 🔎 Recon | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/endpoint-finder-extension/) | [`endpoint-finder-extension`](https://github.com/pratik-khairnar-sec/endpoint-finder-extension) |
 | **ReconForge** | Master Bug Bounty & VAPT Multi-Target Framework with 33 Phases & 13,600+ Dorks | `v3.0.0` | ⚡ Framework | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/ReconForge/) | [`ReconForge`](https://github.com/pratik-khairnar-sec/ReconForge) |
 | **CORSair** | Cross-Origin Request Security Analysis & PoC Engine with automated exploitation staging | `v3.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/CORSair/) | [`CORSair`](https://github.com/pratik-khairnar-sec/CORSair) |
-| **Forensicforge** | Digital forensics and data recovery in one Python file. Recover deleted files from NTFS, FAT32 and exFAT, carve disk images, repair copies and export case archives with SHA-256 manifests. | `Latest` | ⚡ Security Tool | [🌐 Live Demo](https://github.com/pratik-khairnar-sec/ForensicForge/releases/latest) | [`ForensicForge`](https://github.com/pratik-khairnar-sec/ForensicForge) |
+| **ForensicForge** | Digital forensics and data recovery in one Python file. Recover deleted files from NTFS, FAT32 and exFAT, carve disk images, repair copies and export case archives with SHA-256 manifests. | `Latest` | ⚡ Security Tool | [📦 Latest release](https://github.com/pratik-khairnar-sec/ForensicForge/releases/latest) | [`ForensicForge`](https://github.com/pratik-khairnar-sec/ForensicForge) |
 <!-- END_PORTFOLIO -->

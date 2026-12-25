@@ -21,12 +21,9 @@ def fetch_repos():
     if token:
         req.add_header("Authorization", f"Bearer {token}")
         
-    try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            return json.loads(resp.read().decode("utf-8"))
-    except Exception as e:
-        print(f"Error fetching repos: {e}")
-        return []
+    # Let the scheduled job fail visibly while leaving README.md untouched.
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return json.loads(resp.read().decode("utf-8"))
 
 def resolve_demo_link(repo, custom_demo=None):
     """
@@ -43,6 +40,8 @@ def resolve_demo_link(repo, custom_demo=None):
     # 2. Explicit repository homepage (e.g. GitHub Pages or external demo)
     homepage = (repo.get("homepage") or "").strip()
     if homepage:
+        if homepage.rstrip("/") == repo["html_url"] + "/releases/latest":
+            return f"[📦 Latest release]({homepage})"
         return f"[🌐 Live Demo]({homepage})"
         
     # 3. Check if GitHub Pages is active
@@ -81,9 +80,17 @@ def resolve_category_badge(repo, custom_badge=None):
 def format_title(name):
     """Converts kebab/snake case names to clean Title Case."""
     clean = name.replace("-", " ").replace("_", " ")
-    return " ".join(word.capitalize() for word in clean.split())
+    return " ".join(word[0].upper() + word[1:] for word in clean.split())
+
+def table_description(text):
+    return " ".join(text.splitlines()).replace("\\", "\\\\").replace("|", r"\|")
 
 def format_portfolio_table(repos):
+    # Apply the same visibility rules before both featured and automatic rows.
+    excluded = {PROFILE_REPO.lower(), "recon-arsenal", "codesentinel"}
+    repos = [repo for repo in repos
+             if repo["name"].lower() not in excluded
+             and not any(repo.get(key) for key in ("private", "archived", "fork"))]
     rows = []
     
     # Priority order for featured tools
@@ -167,7 +174,7 @@ def format_portfolio_table(repos):
             seen.add(repo["name"].lower())
             meta = custom_meta.get(repo["name"], {})
             title = meta.get("title", format_title(repo["name"]))
-            desc = meta.get("desc", repo.get("description") or "Security framework")
+            desc = table_description(meta.get("desc", repo.get("description") or "Security framework"))
             ver = meta.get("version", "v1.0.0")
             badge = meta.get("badge", "Active")
             demo_link = resolve_demo_link(repo, meta.get("demo"))
@@ -178,16 +185,12 @@ def format_portfolio_table(repos):
     # 2. Dynamically process ANY future or newly created public repositories
     for repo in repos:
         repo_name_lower = repo["name"].lower()
-        # Skip profile repo, duplicates, forks, archived tools, and strictly private/legacy repos
-        if (repo_name_lower == PROFILE_REPO.lower() or 
-            repo_name_lower in seen or 
-            repo.get("fork") or 
-            repo_name_lower in ["recon-arsenal", "codesentinel"]):
+        if repo_name_lower in seen:
             continue
             
         seen.add(repo_name_lower)
         title = format_title(repo["name"])
-        desc = repo.get("description") or "Automated cybersecurity & security testing repository"
+        desc = table_description(repo.get("description") or "Automated cybersecurity & security testing repository")
         badge = resolve_category_badge(repo)
         demo_link = resolve_demo_link(repo)
         repo_link = f"[`{repo['name']}`]({repo['html_url']})"
@@ -203,15 +206,13 @@ def format_portfolio_table(repos):
 def update_readme():
     repos = fetch_repos()
     if not repos:
-        print("No repositories retrieved.")
-        return
+        raise RuntimeError("No repositories retrieved. Keeping the existing portfolio.")
 
     table_md = format_portfolio_table(repos)
     readme_path = "README.md"
     
     if not os.path.isfile(readme_path):
-        print("README.md not found.")
-        return
+        raise FileNotFoundError(readme_path)
 
     with open(readme_path, "r", encoding="utf-8") as f:
         content = f.read()
@@ -220,7 +221,7 @@ def update_readme():
     replacement = f"<!-- START_PORTFOLIO -->\n{table_md}\n<!-- END_PORTFOLIO -->"
     
     if re.search(pattern, content, re.DOTALL):
-        new_content = re.sub(pattern, replacement, content, flags=re.DOTALL)
+        new_content = re.sub(pattern, lambda _: replacement, content, flags=re.DOTALL)
     else:
         new_content = content + "\n\n" + replacement
 
