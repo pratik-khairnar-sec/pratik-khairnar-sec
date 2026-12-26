@@ -37,7 +37,7 @@ jobs:
         run: |
           python -m unittest discover -s tests -v
 
-      - name: Synchronize Repositories and Live Telemetry SVG
+      - name: Synchronize Repositories and Live SVG Suite
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -47,10 +47,11 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/telemetry.svg
+          git add README.md assets/telemetry.svg assets/arsenal-cards.svg
+          if [ -f assets/activity.svg ]; then git add assets/activity.svg; fi
           if git diff --staged --quiet; then
             echo "No repository changes detected. Portfolio is up to date."
           else
-            git commit -m "chore: auto-sync portfolio and live telemetry SVG"
+            git commit -m "chore: auto-sync portfolio and live SVG suite"
             git push
           fi

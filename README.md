@@ -14,13 +14,13 @@
 </p>
 
 <p align="center">
-  <b><a href="#-live-public-telemetry">Telemetry</a></b> •
+  <b><a href="#-live-telemetry--activity">Telemetry</a></b> •
+  <b><a href="#-tooling-spotlight">Spotlight</a></b> •
   <b><a href="#-experience--law-enforcement-casework">Experience</a></b> •
   <b><a href="#-burp-extension-architecture-authentix">AUTHENTIX</a></b> •
-  <b><a href="#-complete-offensive-security-arsenal">Tool Arsenal</a></b> •
+  <b><a href="#-complete-offensive-security-arsenal">Arsenal</a></b> •
   <b><a href="#-engineering-deep-dives">Deep Dives</a></b> •
-  <b><a href="#-certifications--education">Credentials</a></b> •
-  <b><a href="#-security-policy--contact">Contact</a></b>
+  <b><a href="#-certifications--education">Credentials</a></b>
 </p>
 
 ---
@@ -35,13 +35,25 @@ Offensive Security Engineer and **CEH v13** practitioner focused on **manual Web
 
 ---
 
-## 📊 Live Public Telemetry
+## 📊 Live Telemetry & Activity
 
 <p align="center">
   <img src="assets/telemetry.svg" width="100%" alt="Live Public Repository Telemetry — auto-synced via GitHub Actions" />
 </p>
 
-*Updated every 3 hours via GitHub Actions ([sync_repos.py](scripts/sync_repos.py)) directly from the GitHub REST API — real stars, forks, languages, and tagged releases only.*
+<p align="center">
+  <img src="assets/activity.svg" width="100%" alt="12-Week GitHub Contribution Velocity — GraphQL live" />
+</p>
+
+*All charts are self-hosted SVGs regenerated every 3 hours by GitHub Actions ([sync_repos.py](scripts/sync_repos.py)) directly from the GitHub REST & GraphQL APIs — zero third-party card servers.*
+
+---
+
+## ⚡ Tooling Spotlight
+
+<p align="center">
+  <img src="assets/arsenal-cards.svg" width="100%" alt="Public Security Tools Spotlight" />
+</p>
 
 ---
 
@@ -62,39 +74,14 @@ Offensive Security Engineer and **CEH v13** practitioner focused on **manual Web
 ## 🛡️ Burp Extension Architecture: AUTHENTIX
 
 > **Autonomous Multi-Tenant Authorization, BOLA/IDOR & Secret Analysis Engine for Burp Suite**  
-> *Pure PortSwigger Montoya API (`2026.7`) · Java 17/21 · Deterministic Finite-State Machine · `v3.3.0`* · **[Interactive Catalog](https://pratik-khairnar-sec.github.io/AuthentixBurp/)** · **[Source](https://github.com/pratik-khairnar-sec/AuthentixBurp)**
+> *Pure PortSwigger Montoya API (`2026.7`) · Java 17/21 · `v3.3.0`* · **[Interactive Catalog](https://pratik-khairnar-sec.github.io/AuthentixBurp/)** · **[Source](https://github.com/pratik-khairnar-sec/AuthentixBurp)** · **[Download JAR](https://github.com/pratik-khairnar-sec/AuthentixBurp/releases/latest)**
 
-```
-[ Burp Suite Proxy / Repeater / Scanner / Intruder ]
-                        │
-                        ▼
-            [ TrafficInterpreter.java ]
-       (Actor Attribution & Flow Classification)
-                        │
-       ┌────────────────┴────────────────┐
-       ▼                                 ▼
-[ FlowGraphEngine.java ]     [ TokenLifecycleTracker.java ]
- (Per-Actor State Machine)    (SHA-256, Entropy, Replay, JWT)
-       │                                 │
-       └────────────────┬────────────────┘
-                        ▼
-       ┌────────────────┴────────────────┐
-       ▼                                 ▼
-[ InvariantEngine.java ]      [ FileAnalyzerEngine.java ]
- (34 Formal Invariants)        (30+ Secret / Logic Rules)
-       │                                 │
-       └────────────────┬────────────────┘
-                        ▼
-           [ AttackPathCorrelator.java ]
-       (16 Compound Account Takeover Chains)
-                        │
-       ┌────────────────┴────────────────┐
-       ▼                                 ▼
-[ Burp Native Swing / FlatLaf UI ]  [ Async Telegram + cURL PoC ]
-```
+<p align="center">
+  <img src="assets/authentix-pipeline.svg" width="100%" alt="AUTHENTIX Event-Driven Montoya Pipeline" />
+</p>
 
 - **3-Way Differential IDOR / BOLA Engine:** Cross-actor replay across Victim, Attacker, and Anonymous sessions with Soft-200 error filtering (OWASP API1:2023, API5:2023).
-- **34 Formal Invariants:** Checks OTP replay, reset-token single use, session fixation, logout invalidation, race windows, and JWT integrity (`alg:none`, key confusion).
+- **34 Formal Invariants:** `32` per-actor + `2` global checks covering OTP replay, reset-token single use, session fixation, logout invalidation, race windows, and JWT integrity (`alg:none`, key confusion).
 - **30+ Secret Detection Rules & 16 ATO Chains:** Flags leaked cloud/LLM/payment credentials and correlates discrete flaws into multi-step Account Takeover graphs.
 
 ---
