@@ -91,7 +91,7 @@ Offensive Security Engineer and **CEH v13** practitioner focused on **manual Web
 <!-- START_PORTFOLIO -->
 | Framework / Tool | Core Functionality | Version | Category | Interactive Demo | Repository |
 |---|---|---|---|---|---|
-| **RoleTrace** | Pure Burp Suite Montoya API extension: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21) | `v3.4.0` | 🛡️ Burp Extension | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/RoleTrace/) | [`RoleTrace`](https://github.com/pratik-khairnar-sec/RoleTrace) |
+| **RoleTrace** | Pure Burp Suite Montoya API extension: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21) | `v3.4.1` | 🛡️ Burp Extension | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/RoleTrace/) | [`RoleTrace`](https://github.com/pratik-khairnar-sec/RoleTrace) |
 | **Cybersecurity Portfolio & Showcase** | Official Interactive Cybersecurity Portfolio & VAPT Engineer Showcase | `Live` | 🌐 Live Portfolio | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/portfolio/) | [`portfolio`](https://github.com/pratik-khairnar-sec/portfolio) |
 | **ForensicForge** | Digital forensics and data recovery suite (NTFS/FAT32/exFAT carving, safe repair & SHA-256 manifests) | `v5.1.6` | 🧬 Forensics | [📦 Latest release](https://github.com/pratik-khairnar-sec/ForensicForge/releases/latest) | [`ForensicForge`](https://github.com/pratik-khairnar-sec/ForensicForge) |
 | **BlindStrike** | Time-Based & Boolean Blind SQLi framework with IQR baseline latency calibration | `v8.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/BlindStrike/) | [`BlindStrike`](https://github.com/pratik-khairnar-sec/BlindStrike) |
