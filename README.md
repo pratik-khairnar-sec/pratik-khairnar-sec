@@ -33,7 +33,7 @@
 > - **Accredited Credentials:** **Certified Ethical Hacker (CEH v13)** (EC-Council Exam ID: `ECC8042517936` • ANSI/ISO/IEC 17024 Accredited) • **Cisco Certified Network Associate (CCNA)** (Cisco Networking Academy).
 > - **Academic Foundation:** Bachelor of Technology (**B.Tech**) in Computer Science & Engineering (**Cyber Security & Forensics**), Sandip University, Nashik (2023 — 2027) • **Semester 6 GPA: 7.42 / 10**.
 > - **Law Enforcement Operations:** Cyber Crime & Digital Forensics Intern, **Cyber Police Station, Nashik Police Commissionerate** (15+ live cybercrime and financial fraud investigations; ISO/IEC 27037 chain-of-custody).
-> - **Tool Architecture:** Offensive Security Tool Architect (Java 17/21 & Python 3) • Author of Flagship **AUTHENTIX Enterprise v2.1.0**, **ForensicForge v5.1.6**, **BlindStrike v8.0.0**, **Reflectra v8.0.0**, and **ReconForge v5.0.0**.
+> - **Tool Architecture:** Offensive Security Tool Architect (Java 17/21 & Python 3) • Author of Flagship **AUTHENTIX Enterprise v3.0.0**, **ForensicForge v5.1.6**, **BlindStrike v8.0.0**, **Reflectra v8.0.0**, and **ReconForge v5.0.0**.
 > - **Standards & Methodologies:** **OWASP Top 10 (2021)**, **OWASP API Security Top 10 (2023)**, **OWASP WSTG v4.2**, **OWASP ASVS v4.0**, **NIST SP 800-115**, **CVSS v3.1** Defensible Scoring.
 > - **Location & Mobility:** **Pune, Maharashtra, India** (Open to Worldwide Relocation & Remote Engagements).
 > - **Direct Reach:** ✉️ **[pratik.khairnar.sec@gmail.com](mailto:pratik.khairnar.sec@gmail.com)** • 📞 **[+91 87999 81052](tel:+918799981052)** • 🌐 **[pratikkhairnarsec.web.app](https://pratikkhairnarsec.web.app/)**
@@ -41,7 +41,7 @@
 ```
 ┌─────────────────────────────────┐  ┌─────────────────────────────────┐  ┌─────────────────────────────────┐
 │     ⚖️ Law Enforcement Casework │  │     🏆 Offensive Architecture   │  │    📜 Verified Credentials      │
-│  • 15+ Live Police Cases        │  │  • AUTHENTIX Enterprise (v2.1)  │  │  • CEH v13 (EC-Council Accred)  │
+│  • 15+ Live Police Cases        │  │  • AUTHENTIX Enterprise (v3.0)  │  │  • CEH v13 (EC-Council Accred)  │
 │  • ISO/IEC 27037 Chain-of-Cust  │  │  • 34 Invariants · 16 ATO Chains│  │  • Exam ID: ECC8042517936       │
 │  • CDR / IPDR & Wireshark PCAP  │  │  • Java 17/21 Offensive Engine  │  │  • CCNA & B.Tech Cyber Security │
 └─────────────────────────────────┘  └─────────────────────────────────┘  └─────────────────────────────────┘
@@ -138,17 +138,19 @@ Rather than relying purely on off-the-shelf automated scanners that produce nois
 
 ## 🛡️ Complete Offensive Security Arsenal
 
-| Suite / Tool | Core Architecture & Technology | Version | Category | Live Demo Sandbox | GitHub Repository |
+<!-- START_PORTFOLIO -->
+| Framework / Tool | Core Functionality | Version | Category | Interactive Demo | Repository |
 |---|---|---|---|---|---|
-| **AUTHENTIX Enterprise** | Native Burp Suite Montoya API: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21) | `v3.0.0` | 🏆 Flagship | [🌐 Live Sandbox](https://pratik-khairnar-sec.github.io/authentix-enterprise/) | [`authentix-enterprise`](https://github.com/pratik-khairnar-sec/authentix-enterprise) |
-| **Cybersecurity Showcase** | Official Interactive Cybersecurity Portfolio & VAPT Engineer Showcase | `Production` | 🌐 Portfolio | [🌐 Live Showcase](https://pratikkhairnarsec.web.app/) | [`portfolio`](https://github.com/pratik-khairnar-sec/portfolio) |
-| **ForensicForge** | Digital forensics & data recovery in one Python file (NTFS/FAT32/exFAT carving, copy repair & SHA-256 manifests) | `v5.1.6` | 🧬 Forensics | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/ForensicForge/) | [`ForensicForge`](https://github.com/pratik-khairnar-sec/ForensicForge) |
-| **BlindStrike** | Latency-calibrated Time & Boolean Blind SQLi Framework with Interquartile Range (IQR) noise filtering | `v8.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/BlindStrike/) | [`BlindStrike`](https://github.com/pratik-khairnar-sec/BlindStrike) |
-| **Reflectra** | Context-aware DOM XSS scanner with Headless Chrome verification & zero false positives | `v8.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/Reflectra/) | [`Reflectra`](https://github.com/pratik-khairnar-sec/Reflectra) |
-| **ReconForge** | Enterprise Bug Bounty & VAPT Reconnaissance Framework (30 Master Phases & 52,630+ Universal Dork Vault) | `v5.0.0` | ⚡ OSINT | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/ReconForge/) | [`ReconForge`](https://github.com/pratik-khairnar-sec/ReconForge) |
-| **CORSair** | Cross-Origin Resource Sharing security analyzer with Shannon entropy token leak detection | `v3.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/CORSair/) | [`CORSair`](https://github.com/pratik-khairnar-sec/CORSair) |
-| **WaybackLens** | High-performance Wayback Machine CDX Recon & Triage Chrome Extension (Manifest V3) | `v2.0.0` | 🔎 OSINT | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/wayback-lens/) | [`wayback-lens`](https://github.com/pratik-khairnar-sec/wayback-lens) |
-| **EndpointFinder** | Autonomous Chrome Extension for deep client-side JavaScript endpoint & parameter extraction | `v10.0.0` | 🔎 Recon | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/endpoint-finder-extension/) | [`endpoint-finder-extension`](https://github.com/pratik-khairnar-sec/endpoint-finder-extension) |
+| **AUTHENTIX Enterprise** | Native Burp Suite Montoya API: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21) | `v3.0.0` | 🏆 Flagship | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/authentix-enterprise/) | [`authentix-enterprise`](https://github.com/pratik-khairnar-sec/authentix-enterprise) |
+| **Cybersecurity Portfolio & Showcase** | Official Interactive Cybersecurity Portfolio & VAPT Engineer Showcase | `Live` | 🌐 Live Portfolio | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/portfolio/) | [`portfolio`](https://github.com/pratik-khairnar-sec/portfolio) |
+| **ForensicForge** | Digital forensics and data recovery suite (NTFS/FAT32/exFAT carving, safe repair & SHA-256 manifests) | `v5.1.6` | 🧬 Forensics | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/ForensicForge/) | [`ForensicForge`](https://github.com/pratik-khairnar-sec/ForensicForge) |
+| **BlindStrike** | Time-Based & Boolean Blind SQLi framework with baseline latency calibration | `v8.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/BlindStrike/) | [`BlindStrike`](https://github.com/pratik-khairnar-sec/BlindStrike) |
+| **Reflectra** | Context-aware XSS scanner with Headless Chrome verification & DOM-sink analysis | `v8.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/Reflectra/) | [`Reflectra`](https://github.com/pratik-khairnar-sec/Reflectra) |
+| **ReconForge** | Enterprise Bug Bounty & VAPT Multi-Target Framework (30 Master Phases, 52,630+ Dorks) | `v5.0.0` | ⚡ Framework | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/ReconForge/) | [`ReconForge`](https://github.com/pratik-khairnar-sec/ReconForge) |
+| **CORSair** | Cross-Origin Request Security Analysis & PoC Engine with automated exploitation staging | `v3.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/CORSair/) | [`CORSair`](https://github.com/pratik-khairnar-sec/CORSair) |
+| **WaybackLens** | High-Performance Wayback Machine CDX Recon & Triage Chrome Extension (Manifest V3) | `v2.0.0` | 🔎 OSINT | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/wayback-lens/) | [`wayback-lens`](https://github.com/pratik-khairnar-sec/wayback-lens) |
+| **EndpointFinder** | Autonomous Chrome Extension for deep client-side JS endpoint & parameter extraction | `v10.0.0` | 🔎 Recon | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/endpoint-finder-extension/) | [`endpoint-finder-extension`](https://github.com/pratik-khairnar-sec/endpoint-finder-extension) |
+<!-- END_PORTFOLIO -->
 
 ---
 
@@ -195,17 +197,3 @@ Rather than relying purely on off-the-shelf automated scanners that produce nois
   <sub>🌐 <a href="https://pratikkhairnarsec.web.app/">pratikkhairnarsec.web.app</a> • ✉️ <a href="mailto:pratik.khairnar.sec@gmail.com">pratik.khairnar.sec@gmail.com</a> • 💼 <a href="https://linkedin.com/in/pratik-khairnar-sec/">LinkedIn Profile</a> • 📞 <a href="tel:+918799981052">+91 87999 81052</a></sub><br>
   <sub>📍 Pune, Maharashtra, India (Open to Worldwide Relocation)</sub>
 </p>
-
-<!-- START_PORTFOLIO -->
-| Framework / Tool | Core Functionality | Version | Category | Interactive Demo | Repository |
-|---|---|---|---|---|---|
-| **AUTHENTIX Enterprise** | Burp Suite Montoya Security Suite: 27 Invariants, 28 Secret Rules, 12 ATO Chains | `v2.1.0` | 🏆 Flagship | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/authentix-enterprise/) | [`authentix-enterprise`](https://github.com/pratik-khairnar-sec/authentix-enterprise) |
-| **Cybersecurity Portfolio & Showcase** | Official Interactive Cybersecurity Portfolio & VAPT Engineer Showcase | `Live` | 🌐 Live Portfolio | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/portfolio/) | [`portfolio`](https://github.com/pratik-khairnar-sec/portfolio) |
-| **ForensicForge** | Digital forensics and data recovery suite (NTFS/FAT32/exFAT carving, safe repair & SHA-256 manifests) | `v5.1.6` | 🧬 Forensics | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/ForensicForge/) | [`ForensicForge`](https://github.com/pratik-khairnar-sec/ForensicForge) |
-| **BlindStrike** | Time-Based & Boolean Blind SQLi framework with baseline latency calibration | `v8.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/BlindStrike/) | [`BlindStrike`](https://github.com/pratik-khairnar-sec/BlindStrike) |
-| **Reflectra** | Context-aware XSS scanner with Headless Chrome verification & DOM-sink analysis | `v8.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/Reflectra/) | [`Reflectra`](https://github.com/pratik-khairnar-sec/Reflectra) |
-| **ReconForge** | Enterprise Bug Bounty & VAPT Multi-Target Framework (30 Master Phases, 52,630+ Dorks) | `v5.0.0` | ⚡ Framework | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/ReconForge/) | [`ReconForge`](https://github.com/pratik-khairnar-sec/ReconForge) |
-| **CORSair** | Cross-Origin Request Security Analysis & PoC Engine with automated exploitation staging | `v3.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/CORSair/) | [`CORSair`](https://github.com/pratik-khairnar-sec/CORSair) |
-| **WaybackLens** | High-Performance Wayback Machine CDX Recon & Triage Chrome Extension (Manifest V3) | `v2.0.0` | 🔎 OSINT | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/wayback-lens/) | [`wayback-lens`](https://github.com/pratik-khairnar-sec/wayback-lens) |
-| **EndpointFinder** | Autonomous Chrome Extension for deep client-side JS endpoint & parameter extraction | `v10.0.0` | 🔎 Recon | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/endpoint-finder-extension/) | [`endpoint-finder-extension`](https://github.com/pratik-khairnar-sec/endpoint-finder-extension) |
-<!-- END_PORTFOLIO -->

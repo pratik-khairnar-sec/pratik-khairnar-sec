@@ -110,8 +110,8 @@ def format_portfolio_table(repos):
     custom_meta = {
         "authentix-enterprise": {
             "title": "AUTHENTIX Enterprise",
-            "desc": "Burp Suite Montoya Security Suite: 27 Invariants, 28 Secret Rules, 12 ATO Chains",
-            "version": "v2.1.0",
+            "desc": "Native Burp Suite Montoya API: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21)",
+            "version": "v3.0.0",
             "badge": "🏆 Flagship",
             "demo": "https://pratik-khairnar-sec.github.io/authentix-enterprise/"
         },
