@@ -97,7 +97,7 @@
     <g transform="translate(314, 0)">
       <rect x="0" y="0" width="288" height="32" rx="8" fill="#140c0a" stroke="#b88a56" stroke-width="1" stroke-opacity="0.45"/>
       <text x="144" y="20.5" fill="#e2c299" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="0.3">
-        AUTHENTIX v3.3.0 (Montoya API)
+        RoleTrace v3.4.0 (Montoya API)
       </text>
     </g>
 

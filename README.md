@@ -17,7 +17,7 @@
   <b><a href="#-live-telemetry--activity">Telemetry</a></b> •
   <b><a href="#-tooling-spotlight">Spotlight</a></b> •
   <b><a href="#-experience--law-enforcement-casework">Experience</a></b> •
-  <b><a href="#-burp-extension-architecture-authentix">AUTHENTIX</a></b> •
+  <b><a href="#-burp-extension-architecture-roletrace">RoleTrace</a></b> •
   <b><a href="#-complete-offensive-security-arsenal">Arsenal</a></b> •
   <b><a href="#-engineering-deep-dives">Deep Dives</a></b> •
   <b><a href="#-certifications--education">Credentials</a></b>
@@ -71,13 +71,13 @@ Offensive Security Engineer and **CEH v13** practitioner focused on **manual Web
 
 ---
 
-## 🛡️ Burp Extension Architecture: AUTHENTIX
+## 🛡️ Burp Extension Architecture: RoleTrace
 
 > **Autonomous Multi-Tenant Authorization, BOLA/IDOR & Secret Analysis Engine for Burp Suite**  
-> *Pure PortSwigger Montoya API (`2026.7`) · Java 17/21 · `v3.3.0`* · **[Interactive Catalog](https://pratik-khairnar-sec.github.io/AuthentixBurp/)** · **[Source](https://github.com/pratik-khairnar-sec/AuthentixBurp)** · **[Download JAR](https://github.com/pratik-khairnar-sec/AuthentixBurp/releases/latest)**
+> *Pure PortSwigger Montoya API (`2026.7`) · Java 17/21 · `v3.3.0`* · **[Interactive Catalog](https://pratik-khairnar-sec.github.io/RoleTrace/)** · **[Source](https://github.com/pratik-khairnar-sec/RoleTrace)** · **[Download JAR](https://github.com/pratik-khairnar-sec/RoleTrace/releases/latest)**
 
 <p align="center">
-  <img src="assets/authentix-pipeline.svg" width="100%" alt="AUTHENTIX Event-Driven Montoya Pipeline" />
+  <img src="assets/roletrace-pipeline.svg" width="100%" alt="RoleTrace Event-Driven Montoya Pipeline" />
 </p>
 
 - **3-Way Differential IDOR / BOLA Engine:** Cross-actor replay across Victim, Attacker, and Anonymous sessions with Soft-200 error filtering (OWASP API1:2023, API5:2023).
@@ -91,7 +91,7 @@ Offensive Security Engineer and **CEH v13** practitioner focused on **manual Web
 <!-- START_PORTFOLIO -->
 | Framework / Tool | Core Functionality | Version | Category | Interactive Demo | Repository |
 |---|---|---|---|---|---|
-| **AUTHENTIX** | Pure Burp Suite Montoya API extension: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21) | `v3.3.0` | 🛡️ Burp Extension | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/AuthentixBurp/) | [`AuthentixBurp`](https://github.com/pratik-khairnar-sec/AuthentixBurp) |
+| **RoleTrace** | Pure Burp Suite Montoya API extension: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21) | `v3.3.0` | 🛡️ Burp Extension | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/RoleTrace/) | [`RoleTrace`](https://github.com/pratik-khairnar-sec/RoleTrace) |
 | **Cybersecurity Portfolio & Showcase** | Official Interactive Cybersecurity Portfolio & VAPT Engineer Showcase | `Live` | 🌐 Live Portfolio | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/portfolio/) | [`portfolio`](https://github.com/pratik-khairnar-sec/portfolio) |
 | **ForensicForge** | Digital forensics and data recovery suite (NTFS/FAT32/exFAT carving, safe repair & SHA-256 manifests) | `v5.1.6` | 🧬 Forensics | [📦 Latest release](https://github.com/pratik-khairnar-sec/ForensicForge/releases/latest) | [`ForensicForge`](https://github.com/pratik-khairnar-sec/ForensicForge) |
 | **BlindStrike** | Time-Based & Boolean Blind SQLi framework with IQR baseline latency calibration | `v8.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/BlindStrike/) | [`BlindStrike`](https://github.com/pratik-khairnar-sec/BlindStrike) |

@@ -23,7 +23,7 @@ PROFILE_REPO = "pratik-khairnar-sec"
 EXCLUDED_REPOS = {PROFILE_REPO.lower(), "recon-arsenal", "codesentinel"}
 
 PRIORITY = [
-    "AuthentixBurp",
+    "RoleTrace",
     "portfolio",
     "ForensicForge",
     "BlindStrike",
@@ -35,7 +35,7 @@ PRIORITY = [
 ]
 
 SPOTLIGHT_ORDER = [
-    "AuthentixBurp",
+    "RoleTrace",
     "ForensicForge",
     "BlindStrike",
     "Reflectra",
@@ -44,13 +44,13 @@ SPOTLIGHT_ORDER = [
 ]
 
 CUSTOM_META = {
-    "AuthentixBurp": {
-        "title": "AUTHENTIX",
+    "RoleTrace": {
+        "title": "RoleTrace",
         "short": "Burp Montoya API · 34 invariants · 16 ATO chains",
         "desc": "Pure Burp Suite Montoya API extension: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21)",
         "fallback_version": "v3.3.0",
         "badge": "🛡️ Burp Extension",
-        "demo": "https://pratik-khairnar-sec.github.io/AuthentixBurp/",
+        "demo": "https://pratik-khairnar-sec.github.io/RoleTrace/",
     },
     "portfolio": {
         "title": "Cybersecurity Portfolio & Showcase",
@@ -382,7 +382,7 @@ def render_telemetry_svg(repos, release_tags=None, updated_utc=None):
         ("PUBLIC TOOLS", f"{total_suites}", "#e06672", f"{total_repos} total public"),
         ("GITHUB STARS", f"{total_stars}", "#dfc09b", f"{total_forks} forks"),
         ("TAGGED RELEASES", f"{releases_count}", "#eba0a7", "verified GitHub tags"),
-        ("AUTHENTIX RULES", "34 / 30+ / 16", "#f0b6bc", "invariants · secrets · ATO"),
+        ("ROLETRACE RULES", "34 / 30+ / 16", "#f0b6bc", "invariants · secrets · ATO"),
         ("POLICE CASES", "15+", "#d8cdd0", "ISO/IEC 27037"),
     ]
 
