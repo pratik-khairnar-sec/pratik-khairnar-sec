@@ -119,15 +119,15 @@ CUSTOM_META = {
 }
 
 LANG_COLORS = {
-    "Python": "#38bdf8",
-    "Java": "#f59e0b",
-    "JavaScript": "#facc15",
-    "HTML": "#a78bfa",
-    "Shell": "#34d399",
-    "TypeScript": "#60a5fa",
-    "Go": "#2dd4bf",
-    "C": "#94a3b8",
-    "C++": "#fb7185",
+    "Python": "#d94854",
+    "Java": "#c99a5c",
+    "JavaScript": "#b87a7e",
+    "HTML": "#7d555a",
+    "Shell": "#94a3b8",
+    "TypeScript": "#c46d75",
+    "Go": "#a38d8f",
+    "C": "#8c7d80",
+    "C++": "#e06672",
 }
 
 
@@ -379,11 +379,11 @@ def render_telemetry_svg(repos, release_tags=None, updated_utc=None):
 
     stamp = html.escape(updated_utc or datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
     cards = [
-        ("PUBLIC TOOLS", f"{total_suites}", "#38bdf8", f"{total_repos} total public"),
-        ("GITHUB STARS", f"{total_stars}", "#fbbf24", f"{total_forks} forks"),
-        ("TAGGED RELEASES", f"{releases_count}", "#34d399", "verified GitHub tags"),
-        ("AUTHENTIX RULES", "34 / 30+ / 16", "#a78bfa", "invariants · secrets · ATO"),
-        ("POLICE CASES", "15+", "#10b981", "ISO/IEC 27037"),
+        ("PUBLIC TOOLS", f"{total_suites}", "#e06672", f"{total_repos} total public"),
+        ("GITHUB STARS", f"{total_stars}", "#dfc09b", f"{total_forks} forks"),
+        ("TAGGED RELEASES", f"{releases_count}", "#eba0a7", "verified GitHub tags"),
+        ("AUTHENTIX RULES", "34 / 30+ / 16", "#f0b6bc", "invariants · secrets · ATO"),
+        ("POLICE CASES", "15+", "#d8cdd0", "ISO/IEC 27037"),
     ]
 
     card_svgs = []
@@ -392,10 +392,10 @@ def render_telemetry_svg(repos, release_tags=None, updated_utc=None):
         fsize = "15.5" if len(value) > 8 else "20"
         card_svgs.append(
             f'<g transform="translate({cx}, 56)">'
-            f'<rect width="176" height="76" rx="8" fill="#030712" stroke="#1e293b" stroke-width="1"/>'
-            f'<text x="88" y="22" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="10" font-weight="700" letter-spacing="0.8" text-anchor="middle">{html.escape(label)}</text>'
+            f'<rect width="176" height="76" rx="8" fill="#0d0708" stroke="#2e181c" stroke-width="1"/>'
+            f'<text x="88" y="22" fill="#9c898c" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="10" font-weight="700" letter-spacing="0.8" text-anchor="middle">{html.escape(label)}</text>'
             f'<text x="88" y="49" fill="{color}" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="{fsize}" font-weight="800" text-anchor="middle">{html.escape(value)}</text>'
-            f'<text x="88" y="66" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="9.5" text-anchor="middle">{html.escape(sub)}</text>'
+            f'<text x="88" y="66" fill="#736064" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="9.5" text-anchor="middle">{html.escape(sub)}</text>'
             f'</g>'
         )
 
@@ -403,25 +403,25 @@ def render_telemetry_svg(repos, release_tags=None, updated_utc=None):
         '<svg width="1000" height="196" viewBox="0 0 1000 196" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Live Public GitHub Telemetry">\n'
         '  <defs>\n'
         '    <linearGradient id="tel-bg" x1="0" y1="0" x2="1000" y2="196" gradientUnits="userSpaceOnUse">\n'
-        '      <stop offset="0%" stop-color="#020617"/>\n'
-        '      <stop offset="100%" stop-color="#0a1628"/>\n'
+        '      <stop offset="0%" stop-color="#080506"/>\n'
+        '      <stop offset="100%" stop-color="#140b0d"/>\n'
         '    </linearGradient>\n'
         '    <clipPath id="bar-clip"><rect x="30" y="150" width="940" height="10" rx="5"/></clipPath>\n'
         '  </defs>\n'
         '  <rect width="1000" height="196" rx="12" fill="url(#tel-bg)"/>\n'
-        '  <rect width="998" height="194" x="1" y="1" rx="11" stroke="#1e293b" stroke-width="1.2"/>\n'
-        '  <text x="30" y="31" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.1">'
+        '  <rect width="998" height="194" x="1" y="1" rx="11" stroke="#2e181c" stroke-width="1.2"/>\n'
+        '  <text x="30" y="31" fill="#e06672" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.1">'
         'LIVE PUBLIC REPOSITORY TELEMETRY (AUTO-SYNCED)</text>\n'
-        '  <text x="970" y="31" fill="#34d399" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="end">'
+        '  <text x="970" y="31" fill="#dfc09b" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="end">'
         'CEH v13 (ECC8042517936)  &#x2022;  OWASP WSTG v4.2</text>\n'
-        '  <line x1="30" y1="42" x2="970" y2="42" stroke="#1e293b" stroke-width="1"/>\n'
+        '  <line x1="30" y1="42" x2="970" y2="42" stroke="#2e181c" stroke-width="1"/>\n'
         + "".join(f"  {c}\n" for c in card_svgs)
         + '  <g clip-path="url(#bar-clip)">\n'
-        + '    <rect x="30" y="150" width="940" height="10" fill="#1e293b"/>\n'
+        + '    <rect x="30" y="150" width="940" height="10" fill="#241417"/>\n'
         + "".join(f"    {s}\n" for s in segments)
         + '  </g>\n'
         + "".join(f"  {lg}\n" for lg in legend)
-        + f'  <text x="970" y="178" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" text-anchor="end">Synced {stamp}</text>\n'
+        + f'  <text x="970" y="178" fill="#736064" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" text-anchor="end">Synced {stamp}</text>\n'
         '</svg>\n'
     )
 
@@ -476,13 +476,13 @@ def render_activity_svg(contrib, updated_utc=None):
             bx = round(x - bar_w / 2, 1)
             by = round(chart_y + chart_h - bh, 1)
             bars.append(
-                f'<rect x="{bx}" y="{by}" width="{bar_w}" height="{bh}" rx="1.5" fill="#00e5c3" fill-opacity="0.24"/>'
+                f'<rect x="{bx}" y="{by}" width="{bar_w}" height="{bh}" rx="1.5" fill="#d94854" fill-opacity="0.24"/>'
             )
 
     line_d = "M " + " L ".join(f"{x},{y}" for x, y in pts)
     area_d = f"M {pts[0][0]},{chart_y + chart_h} L " + " L ".join(f"{x},{y}" for x, y in pts) + f" L {pts[-1][0]},{chart_y + chart_h} Z"
     grid_lines = "\n".join(
-        f'  <line x1="{chart_x}" y1="{chart_y + i * 26}" x2="{chart_x + chart_w}" y2="{chart_y + i * 26}" stroke="#1e293b" stroke-dasharray="3 4"/>'
+        f'  <line x1="{chart_x}" y1="{chart_y + i * 26}" x2="{chart_x + chart_w}" y2="{chart_y + i * 26}" stroke="#2a161a" stroke-dasharray="3 4"/>'
         for i in range(5)
     )
 
@@ -491,18 +491,18 @@ def render_activity_svg(contrib, updated_utc=None):
     stamp = html.escape(updated_utc or datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
 
     stat_rows = [
-        ("ANNUAL COMMITS", f"{total}", "#38bdf8"),
-        ("LAST 30 DAYS", f"{metrics['last_30']}", "#00e5c3"),
-        ("CURRENT STREAK", f"{metrics['streak']}d", "#34d399"),
-        ("PEAK DAY", f"{metrics['peak_count']} ({metrics['peak_date'][5:]})", "#fbbf24"),
+        ("ANNUAL COMMITS", f"{total}", "#f0b6bc"),
+        ("LAST 30 DAYS", f"{metrics['last_30']}", "#e06672"),
+        ("CURRENT STREAK", f"{metrics['streak']}d", "#d8cdd0"),
+        ("PEAK DAY", f"{metrics['peak_count']} ({metrics['peak_date'][5:]})", "#dfc09b"),
     ]
     stat_svg = []
     for i, (lbl, val, col) in enumerate(stat_rows):
         sy = 64 + i * 32
         stat_svg.append(
             f'  <g transform="translate(706, {sy})">'
-            f'<rect width="264" height="25" rx="6" fill="#030712" stroke="#1e293b"/>'
-            f'<text x="12" y="16" fill="#94a3b8" font-family="-apple-system, \'Segoe UI\', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.6">{html.escape(lbl)}</text>'
+            f'<rect width="264" height="25" rx="6" fill="#0d0708" stroke="#2e181c"/>'
+            f'<text x="12" y="16" fill="#9c898c" font-family="-apple-system, \'Segoe UI\', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.6">{html.escape(lbl)}</text>'
             f'<text x="252" y="16.5" fill="{col}" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="800" text-anchor="end">{html.escape(val)}</text>'
             f'</g>'
         )
@@ -511,33 +511,33 @@ def render_activity_svg(contrib, updated_utc=None):
         '<svg width="1000" height="216" viewBox="0 0 1000 216" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="12-Week GitHub Contribution Activity">\n'
         '  <defs>\n'
         '    <linearGradient id="act-bg" x1="0" y1="0" x2="1000" y2="216" gradientUnits="userSpaceOnUse">\n'
-        '      <stop offset="0%" stop-color="#020617"/>\n'
-        '      <stop offset="100%" stop-color="#0a1628"/>\n'
+        '      <stop offset="0%" stop-color="#080506"/>\n'
+        '      <stop offset="100%" stop-color="#140b0d"/>\n'
         '    </linearGradient>\n'
         '    <linearGradient id="act-area" x1="0" y1="68" x2="0" y2="172" gradientUnits="userSpaceOnUse">\n'
-        '      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>\n'
-        '      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02"/>\n'
+        '      <stop offset="0%" stop-color="#d94854" stop-opacity="0.30"/>\n'
+        '      <stop offset="100%" stop-color="#d94854" stop-opacity="0.02"/>\n'
         '    </linearGradient>\n'
         '    <linearGradient id="act-line" x1="34" y1="0" x2="674" y2="0" gradientUnits="userSpaceOnUse">\n'
-        '      <stop offset="0%" stop-color="#38bdf8"/>\n'
-        '      <stop offset="100%" stop-color="#00e5c3"/>\n'
+        '      <stop offset="0%" stop-color="#9e323e"/>\n'
+        '      <stop offset="100%" stop-color="#eb7882"/>\n'
         '    </linearGradient>\n'
         '  </defs>\n'
         '  <rect width="1000" height="216" rx="12" fill="url(#act-bg)"/>\n'
-        '  <rect width="998" height="214" x="1" y="1" rx="11" stroke="#1e293b" stroke-width="1.2"/>\n'
-        '  <text x="30" y="31" fill="#00e5c3" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.1">'
+        '  <rect width="998" height="214" x="1" y="1" rx="11" stroke="#2e181c" stroke-width="1.2"/>\n'
+        '  <text x="30" y="31" fill="#e06672" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.1">'
         '12-WEEK CONTRIBUTION VELOCITY (GRAPHQL LIVE)</text>\n'
-        f'  <text x="970" y="31" fill="#94a3b8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" text-anchor="end">{metrics["active_days"]} active days / year</text>\n'
-        '  <line x1="30" y1="42" x2="970" y2="42" stroke="#1e293b" stroke-width="1"/>\n'
+        f'  <text x="970" y="31" fill="#a08f92" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" text-anchor="end">{metrics["active_days"]} active days / year</text>\n'
+        '  <line x1="30" y1="42" x2="970" y2="42" stroke="#2e181c" stroke-width="1"/>\n'
         f'{grid_lines}\n'
         + "".join(f"  {b}\n" for b in bars)
         + f'  <path d="{area_d}" fill="url(#act-area)"/>\n'
         + f'  <path d="{line_d}" fill="none" stroke="url(#act-line)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>\n'
-        + f'  <circle cx="{pts[-1][0]}" cy="{pts[-1][1]}" r="4" fill="#00e5c3" stroke="#020617" stroke-width="1.5"/>\n'
-        + f'  <text x="{chart_x}" y="201" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5">{first_date}</text>\n'
-        + f'  <text x="{chart_x + chart_w}" y="201" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" text-anchor="end">{last_date} · peak {max_val}/day</text>\n'
+        + f'  <circle cx="{pts[-1][0]}" cy="{pts[-1][1]}" r="4" fill="#e05260" stroke="#080506" stroke-width="1.5"/>\n'
+        + f'  <text x="{chart_x}" y="201" fill="#736064" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5">{first_date}</text>\n'
+        + f'  <text x="{chart_x + chart_w}" y="201" fill="#736064" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" text-anchor="end">{last_date} · peak {max_val}/day</text>\n'
         + "\n".join(stat_svg) + "\n"
-        + f'  <text x="970" y="201" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" text-anchor="end">Synced {stamp}</text>\n'
+        + f'  <text x="970" y="201" fill="#736064" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" text-anchor="end">Synced {stamp}</text>\n'
         '</svg>\n'
     )
 
@@ -574,17 +574,19 @@ def render_arsenal_cards_svg(repos, release_tags=None):
         lcol = LANG_COLORS.get(lang, "#64748b")
         stars = _repo_stars(repo)
         forks = _repo_forks(repo)
+        s_lbl = "star" if stars == 1 else "stars"
+        f_lbl = "fork" if forks == 1 else "forks"
         cards.append(
             f'  <g transform="translate({x}, {y})">\n'
-            f'    <rect width="{card_w}" height="{card_h}" rx="9" fill="#030712" stroke="#1e293b" stroke-width="1"/>\n'
+            f'    <rect width="{card_w}" height="{card_h}" rx="9" fill="#0d0708" stroke="#2e181c" stroke-width="1"/>\n'
             f'    <rect x="0" y="0" width="3" height="{card_h}" rx="1.5" fill="{lcol}"/>\n'
-            f'    <text x="16" y="27" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="14" font-weight="800">{title}</text>\n'
-            f'    <rect x="224" y="13" width="66" height="19" rx="9.5" fill="#0b1526" stroke="{lcol}" stroke-opacity="0.5"/>\n'
+            f'    <text x="16" y="27" fill="#f4eeee" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="14" font-weight="800">{title}</text>\n'
+            f'    <rect x="224" y="13" width="66" height="19" rx="9.5" fill="#180b0e" stroke="{lcol}" stroke-opacity="0.5"/>\n'
             f'    <text x="257" y="26" fill="{lcol}" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" text-anchor="middle">{ver}</text>\n'
-            f'    <text x="16" y="51" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="10.8">{short}</text>\n'
+            f'    <text x="16" y="51" fill="#a08f92" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="10.8">{short}</text>\n'
             f'    <circle cx="20" cy="79" r="3.8" fill="{lcol}"/>\n'
-            f'    <text x="30" y="83" fill="#cbd5e1" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.2">{html.escape(lang)}</text>\n'
-            f'    <text x="290" y="83" fill="#94a3b8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" text-anchor="end">{stars} stars · {forks} forks</text>\n'
+            f'    <text x="30" y="83" fill="#d8cdd0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.2">{html.escape(lang)}</text>\n'
+            f'    <text x="290" y="83" fill="#9c898c" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" text-anchor="end">{stars} {s_lbl} · {forks} {f_lbl}</text>\n'
             f'  </g>'
         )
 
@@ -592,16 +594,16 @@ def render_arsenal_cards_svg(repos, release_tags=None):
         '<svg width="1000" height="280" viewBox="0 0 1000 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Public Security Tools Spotlight">\n'
         '  <defs>\n'
         '    <linearGradient id="sp-bg" x1="0" y1="0" x2="1000" y2="280" gradientUnits="userSpaceOnUse">\n'
-        '      <stop offset="0%" stop-color="#020617"/>\n'
-        '      <stop offset="100%" stop-color="#0a1628"/>\n'
+        '      <stop offset="0%" stop-color="#080506"/>\n'
+        '      <stop offset="100%" stop-color="#140b0d"/>\n'
         '    </linearGradient>\n'
         '  </defs>\n'
         '  <rect width="1000" height="280" rx="12" fill="url(#sp-bg)"/>\n'
-        '  <rect width="998" height="278" x="1" y="1" rx="11" stroke="#1e293b" stroke-width="1.2"/>\n'
-        '  <text x="30" y="31" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.1">'
+        '  <rect width="998" height="278" x="1" y="1" rx="11" stroke="#2e181c" stroke-width="1.2"/>\n'
+        '  <text x="30" y="31" fill="#e06672" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.1">'
         'PUBLIC SECURITY TOOLING SPOTLIGHT</text>\n'
-        '  <text x="970" y="31" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" text-anchor="end">Live GitHub metadata · zero external card servers</text>\n'
-        '  <line x1="30" y1="42" x2="970" y2="42" stroke="#1e293b" stroke-width="1"/>\n'
+        '  <text x="970" y="31" fill="#736064" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" text-anchor="end">Live GitHub metadata · zero external card servers</text>\n'
+        '  <line x1="30" y1="42" x2="970" y2="42" stroke="#2e181c" stroke-width="1"/>\n'
         + "\n".join(cards)
         + '\n</svg>\n'
     )

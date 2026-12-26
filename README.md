@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://pratikkhairnarsec.web.app/"><img src="https://img.shields.io/badge/Portfolio-pratikkhairnarsec.web.app-38bdf8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Portfolio"></a>
-  <a href="https://linkedin.com/in/pratik-khairnar-sec/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:pratik.khairnar.sec@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://pratikkhairnarsec.web.app/"><img src="https://img.shields.io/badge/Portfolio-pratikkhairnarsec.web.app-9f2b36?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Portfolio"></a>
+  <a href="https://linkedin.com/in/pratik-khairnar-sec/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2a161a?style=for-the-badge&logo=linkedin&logoColor=e4848d" alt="LinkedIn"></a>
+  <a href="mailto:pratik.khairnar.sec@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7f1d28?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/pratik-khairnar-sec?tab=repositories"><img src="https://img.shields.io/badge/GitHub-10%20Public%20Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
@@ -127,14 +127,14 @@ More technical notes and research writeups: **[pratikkhairnarsec.medium.com](htt
 | **Digital Forensics** | ISO/IEC 27037 Chain of Custody · NTFS/FAT32/exFAT Carving · Wireshark PCAP Dissection · Android APK & CDR/IPDR Correlation |
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Java%2017%2F21-Montoya%20API-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 17/21">
-  <img src="https://img.shields.io/badge/Python%203-Security%20Engineering-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3">
-  <img src="https://img.shields.io/badge/JavaScript-Manifest%20V3%20%2F%20DOM-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Burp%20Suite%20Pro-Extension%20Dev-FF6633?style=for-the-badge&logo=burp-suite&logoColor=white" alt="Burp Suite Pro">
-  <img src="https://img.shields.io/badge/Kali%20Linux-WSL2-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" alt="Kali Linux">
-  <img src="https://img.shields.io/badge/Wireshark-PCAP%20Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
-  <img src="https://img.shields.io/badge/Bash-Automation-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash">
-  <img src="https://img.shields.io/badge/Docker-Sandboxes-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Java%2017%2F21-Montoya%20API-2a161a?style=for-the-badge&logo=openjdk&logoColor=e4848d" alt="Java 17/21">
+  <img src="https://img.shields.io/badge/Python%203-Security%20Engineering-2a161a?style=for-the-badge&logo=python&logoColor=e4848d" alt="Python 3">
+  <img src="https://img.shields.io/badge/JavaScript-Manifest%20V3%20%2F%20DOM-2a161a?style=for-the-badge&logo=javascript&logoColor=e4848d" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Burp%20Suite%20Pro-Extension%20Dev-7f1d28?style=for-the-badge&logo=burp-suite&logoColor=white" alt="Burp Suite Pro">
+  <img src="https://img.shields.io/badge/Kali%20Linux-WSL2-1a1113?style=for-the-badge&logo=kali-linux&logoColor=e4848d" alt="Kali Linux">
+  <img src="https://img.shields.io/badge/Wireshark-PCAP%20Analysis-1a1113?style=for-the-badge&logo=wireshark&logoColor=e4848d" alt="Wireshark">
+  <img src="https://img.shields.io/badge/Bash-Automation-1a1113?style=for-the-badge&logo=gnu-bash&logoColor=e4848d" alt="Bash">
+  <img src="https://img.shields.io/badge/Docker-Sandboxes-1a1113?style=for-the-badge&logo=docker&logoColor=e4848d" alt="Docker">
 </p>
 
 ---
