@@ -1,0 +1,42 @@
+<svg width="960" height="44" viewBox="0 0 960 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pratik Khairnar — Offensive Security Specialties">
+  <defs>
+    <linearGradient id="hl-bg" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#071228" stop-opacity="0.72"/>
+      <stop offset="80%" stop-color="#071228" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .line {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 16px;
+        font-weight: 700;
+        fill: #38bdf8;
+        letter-spacing: 0.4px;
+        opacity: 0;
+      }
+      @keyframes cycle {
+        0%   { opacity: 0; transform: translateY(6px); }
+        4%   { opacity: 1; transform: translateY(0); }
+        17%  { opacity: 1; transform: translateY(0); }
+        20%  { opacity: 0; transform: translateY(-6px); }
+        100% { opacity: 0; transform: translateY(-6px); }
+      }
+      .l1 { animation: cycle 15s infinite 0s; }
+      .l2 { animation: cycle 15s infinite 3s; }
+      .l3 { animation: cycle 15s infinite 6s; }
+      .l4 { animation: cycle 15s infinite 9s; }
+      .l5 { animation: cycle 15s infinite 12s; }
+      @media (prefers-reduced-motion: reduce) {
+        .line { animation: none; }
+        .l1 { opacity: 1; }
+      }
+    </style>
+  </defs>
+  <rect x="40" y="2" width="880" height="40" rx="10" fill="url(#hl-bg)"/>
+  <text x="480" y="27" text-anchor="middle" class="line l1">CEH v13 (EC-Council)  &#x2022;  Web &amp; REST API Penetration Testing</text>
+  <text x="480" y="27" text-anchor="middle" class="line l2">AUTHENTIX Enterprise v3.0.0  &#x2022;  Java 17/21 Burp Montoya API</text>
+  <text x="480" y="27" text-anchor="middle" class="line l3">BlindStrike v8  &#x2022;  Reflectra v8  &#x2022;  ReconForge v5  &#x2022;  CORSair v3</text>
+  <text x="480" y="27" text-anchor="middle" class="line l4">ForensicForge v5.1.6  &#x2022;  NTFS / FAT32 / exFAT Recovery &amp; SHA-256</text>
+  <text x="480" y="27" text-anchor="middle" class="line l5">15+ Live Police Forensics Cases  &#x2022;  ISO/IEC 27037 Chain of Custody</text>
+</svg>

@@ -1,56 +1,29 @@
-<svg width="1000" height="150" viewBox="0 0 1000 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1000" height="196" viewBox="0 0 1000 196" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Live Public GitHub Telemetry">
   <defs>
-    <linearGradient id="tel-bg" x1="0" y1="0" x2="1000" y2="150" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#040711"/>
-      <stop offset="100%" stop-color="#0a1222"/>
+    <linearGradient id="tel-bg" x1="0" y1="0" x2="1000" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0a1628"/>
     </linearGradient>
+    <clipPath id="bar-clip"><rect x="30" y="150" width="940" height="10" rx="5"/></clipPath>
   </defs>
-
-  <rect width="1000" height="150" rx="12" fill="url(#tel-bg)"/>
-  <rect width="998" height="148" x="1" y="1" rx="11" stroke="#1e293b" stroke-width="1"/>
-
-  <!-- Top Title -->
-  <text x="30" y="32" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2">
-    🛡️ VAPT CAPABILITIES &amp; OFFENSIVE SECURITY TELEMETRY
-  </text>
-  <text x="970" y="32" fill="#10b981" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">
-    ● CEH v13 VERIFIED (ECC8042517936) • OWASP WSTG v4.2 COMPLIANT
-  </text>
-  <line x1="30" y1="44" x2="970" y2="44" stroke="#1e293b" stroke-width="1"/>
-
-  <!-- Metric Cards -->
-  <!-- Box 1 -->
-  <g transform="translate(30, 58)">
-    <rect width="170" height="70" rx="8" fill="#030712" stroke="#1e293b" stroke-width="1"/>
-    <text x="85" y="26" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">PRIMARY FOCUS</text>
-    <text x="85" y="52" fill="#10b981" font-family="monospace" font-size="18" font-weight="800" text-anchor="middle">VAPT / APPSEC</text>
+  <rect width="1000" height="196" rx="12" fill="url(#tel-bg)"/>
+  <rect width="998" height="194" x="1" y="1" rx="11" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="30" y="31" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.1">LIVE PUBLIC REPOSITORY TELEMETRY (AUTO-SYNCED)</text>
+  <text x="970" y="31" fill="#34d399" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="end">CEH v13 (ECC8042517936)  &#x2022;  OWASP WSTG v4.2</text>
+  <line x1="30" y1="42" x2="970" y2="42" stroke="#1e293b" stroke-width="1"/>
+  <g transform="translate(30, 56)"><rect width="176" height="76" rx="8" fill="#030712" stroke="#1e293b" stroke-width="1"/><text x="88" y="22" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="700" letter-spacing="0.8" text-anchor="middle">PUBLIC TOOLS</text><text x="88" y="49" fill="#38bdf8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" font-weight="800" text-anchor="middle">9</text><text x="88" y="66" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" text-anchor="middle">10 total public</text></g>
+  <g transform="translate(221, 56)"><rect width="176" height="76" rx="8" fill="#030712" stroke="#1e293b" stroke-width="1"/><text x="88" y="22" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="700" letter-spacing="0.8" text-anchor="middle">GITHUB STARS</text><text x="88" y="49" fill="#fbbf24" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" font-weight="800" text-anchor="middle">17</text><text x="88" y="66" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" text-anchor="middle">2 forks</text></g>
+  <g transform="translate(412, 56)"><rect width="176" height="76" rx="8" fill="#030712" stroke="#1e293b" stroke-width="1"/><text x="88" y="22" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="700" letter-spacing="0.8" text-anchor="middle">TAGGED RELEASES</text><text x="88" y="49" fill="#34d399" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" font-weight="800" text-anchor="middle">7</text><text x="88" y="66" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" text-anchor="middle">verified GitHub tags</text></g>
+  <g transform="translate(603, 56)"><rect width="176" height="76" rx="8" fill="#030712" stroke="#1e293b" stroke-width="1"/><text x="88" y="22" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="700" letter-spacing="0.8" text-anchor="middle">AUTHENTIX RULES</text><text x="88" y="49" fill="#a78bfa" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15.5" font-weight="800" text-anchor="middle">34 / 30+ / 16</text><text x="88" y="66" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" text-anchor="middle">invariants · secrets · ATO</text></g>
+  <g transform="translate(794, 56)"><rect width="176" height="76" rx="8" fill="#030712" stroke="#1e293b" stroke-width="1"/><text x="88" y="22" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="700" letter-spacing="0.8" text-anchor="middle">POLICE CASES</text><text x="88" y="49" fill="#10b981" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" font-weight="800" text-anchor="middle">15+</text><text x="88" y="66" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" text-anchor="middle">ISO/IEC 27037</text></g>
+  <g clip-path="url(#bar-clip)">
+    <rect x="30" y="150" width="940" height="10" fill="#1e293b"/>
+    <rect x="30" y="150" width="417.8" height="10" fill="#a78bfa"/>
+    <rect x="447.8" y="150" width="313.3" height="10" fill="#38bdf8"/>
+    <rect x="761.1" y="150" width="208.9" height="10" fill="#facc15"/>
   </g>
-
-  <!-- Box 2 -->
-  <g transform="translate(225, 58)">
-    <rect width="170" height="70" rx="8" fill="#030712" stroke="#1e293b" stroke-width="1"/>
-    <text x="85" y="26" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">BUILT FRAMEWORKS</text>
-    <text x="85" y="52" fill="#38bdf8" font-family="monospace" font-size="20" font-weight="800" text-anchor="middle">9 SUITES</text>
-  </g>
-
-  <!-- Box 3 -->
-  <g transform="translate(420, 58)">
-    <rect width="170" height="70" rx="8" fill="#030712" stroke="#1e293b" stroke-width="1"/>
-    <text x="85" y="26" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">SECURITY INVARIANTS</text>
-    <text x="85" y="52" fill="#c8a96e" font-family="monospace" font-size="20" font-weight="800" text-anchor="middle">34 FORMAL</text>
-  </g>
-
-  <!-- Box 4 -->
-  <g transform="translate(615, 58)">
-    <rect width="170" height="70" rx="8" fill="#030712" stroke="#1e293b" stroke-width="1"/>
-    <text x="85" y="26" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">SECRET SCAN RULES</text>
-    <text x="85" y="52" fill="#f43f5e" font-family="monospace" font-size="20" font-weight="800" text-anchor="middle">30+ PATTERNS</text>
-  </g>
-
-  <!-- Box 5 -->
-  <g transform="translate(810, 58)">
-    <rect width="160" height="70" rx="8" fill="#030712" stroke="#1e293b" stroke-width="1"/>
-    <text x="80" y="26" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">FALSE POSITIVES</text>
-    <text x="80" y="52" fill="#10b981" font-family="monospace" font-size="20" font-weight="800" text-anchor="middle">0.00%</text>
-  </g>
+  <g transform="translate(30, 178)"><circle cx="5" cy="-4" r="4" fill="#a78bfa"/><text x="15" y="0" fill="#cbd5e1" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600">HTML (4 · 44%)</text></g>
+  <g transform="translate(205, 178)"><circle cx="5" cy="-4" r="4" fill="#38bdf8"/><text x="15" y="0" fill="#cbd5e1" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600">Python (3 · 33%)</text></g>
+  <g transform="translate(380, 178)"><circle cx="5" cy="-4" r="4" fill="#facc15"/><text x="15" y="0" fill="#cbd5e1" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600">JavaScript (2 · 22%)</text></g>
+  <text x="970" y="178" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" text-anchor="end">Synced 2026-12-26 10:33 UTC</text>
 </svg>
