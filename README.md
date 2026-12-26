@@ -10,13 +10,13 @@
   <a href="https://pratikkhairnarsec.web.app/"><img src="https://img.shields.io/badge/Portfolio-pratikkhairnarsec.web.app-38bdf8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Portfolio"></a>
   <a href="https://linkedin.com/in/pratik-khairnar-sec/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:pratik.khairnar.sec@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/pratik-khairnar-sec?tab=repositories"><img src="https://img.shields.io/badge/GitHub-10%20Public%20Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/pratik-khairnar-sec?tab=repositories"><img src="https://img.shields.io/badge/GitHub-11%20Public%20Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 <p align="center">
   <b><a href="#-live-public-telemetry">Telemetry</a></b> •
   <b><a href="#-experience--law-enforcement-casework">Experience</a></b> •
-  <b><a href="#-flagship-architecture-authentix-enterprise">AUTHENTIX</a></b> •
+  <b><a href="#-burp-extension-architecture-authentix">AUTHENTIX</a></b> •
   <b><a href="#-complete-offensive-security-arsenal">Tool Arsenal</a></b> •
   <b><a href="#-engineering-deep-dives">Deep Dives</a></b> •
   <b><a href="#-certifications--education">Credentials</a></b> •
@@ -59,10 +59,10 @@ Offensive Security Engineer and **CEH v13** practitioner focused on **manual Web
 
 ---
 
-## 🏆 Flagship Architecture: AUTHENTIX Enterprise
+## 🛡️ Burp Extension Architecture: AUTHENTIX
 
 > **Autonomous Multi-Tenant Authorization, BOLA/IDOR & Secret Analysis Engine for Burp Suite**  
-> *Native PortSwigger Montoya API · Java 17/21 · Deterministic Finite-State Machine · `v3.0.0`*
+> *Pure PortSwigger Montoya API (`2026.7`) · Java 17/21 · Deterministic Finite-State Machine · `v3.3.0`* · **[Interactive Catalog](https://pratik-khairnar-sec.github.io/AuthentixBurp/)** · **[Source](https://github.com/pratik-khairnar-sec/AuthentixBurp)**
 
 ```
 [ Burp Suite Proxy / Repeater / Scanner / Intruder ]
@@ -104,7 +104,7 @@ Offensive Security Engineer and **CEH v13** practitioner focused on **manual Web
 <!-- START_PORTFOLIO -->
 | Framework / Tool | Core Functionality | Version | Category | Interactive Demo | Repository |
 |---|---|---|---|---|---|
-| **AUTHENTIX Enterprise** | Native Burp Suite Montoya API: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21) | `v3.0.0` | 🏆 Flagship | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/authentix-enterprise/) | [`authentix-enterprise`](https://github.com/pratik-khairnar-sec/authentix-enterprise) |
+| **AUTHENTIX** | Pure Burp Suite Montoya API extension: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21) | `v3.3.0` | 🛡️ Burp Extension | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/AuthentixBurp/) | [`AuthentixBurp`](https://github.com/pratik-khairnar-sec/AuthentixBurp) |
 | **Cybersecurity Portfolio & Showcase** | Official Interactive Cybersecurity Portfolio & VAPT Engineer Showcase | `Live` | 🌐 Live Portfolio | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/portfolio/) | [`portfolio`](https://github.com/pratik-khairnar-sec/portfolio) |
 | **ForensicForge** | Digital forensics and data recovery suite (NTFS/FAT32/exFAT carving, safe repair & SHA-256 manifests) | `v5.1.6` | 🧬 Forensics | [📦 Latest release](https://github.com/pratik-khairnar-sec/ForensicForge/releases/latest) | [`ForensicForge`](https://github.com/pratik-khairnar-sec/ForensicForge) |
 | **BlindStrike** | Time-Based & Boolean Blind SQLi framework with IQR baseline latency calibration | `v8.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/BlindStrike/) | [`BlindStrike`](https://github.com/pratik-khairnar-sec/BlindStrike) |
@@ -113,6 +113,7 @@ Offensive Security Engineer and **CEH v13** practitioner focused on **manual Web
 | **CORSair** | Cross-Origin Request Security Analysis & PoC Engine with entropy leak detection | `v3.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/CORSair/) | [`CORSair`](https://github.com/pratik-khairnar-sec/CORSair) |
 | **WaybackLens** | High-Performance Wayback Machine CDX Recon & Triage Chrome Extension (Manifest V3) | `v2.0.0` | 🔎 OSINT | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/wayback-lens/) | [`wayback-lens`](https://github.com/pratik-khairnar-sec/wayback-lens) |
 | **EndpointFinder** | Autonomous Chrome Extension for deep client-side JS endpoint & parameter extraction | `v10.0.0` | 🔎 Recon | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/endpoint-finder-extension/) | [`endpoint-finder-extension`](https://github.com/pratik-khairnar-sec/endpoint-finder-extension) |
+| **Authentix Enterprise** | Official Enterprise Showcase & Executive Demonstration Portal for AUTHENTIX v3.0.0 - Burp Suite Montoya Security Suite | `Latest` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/authentix-enterprise/) | [`authentix-enterprise`](https://github.com/pratik-khairnar-sec/authentix-enterprise) |
 <!-- END_PORTFOLIO -->
 
 ---

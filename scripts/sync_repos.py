@@ -21,7 +21,7 @@ PROFILE_REPO = "pratik-khairnar-sec"
 EXCLUDED_REPOS = {PROFILE_REPO.lower(), "recon-arsenal", "codesentinel"}
 
 PRIORITY = [
-    "authentix-enterprise",
+    "AuthentixBurp",
     "portfolio",
     "ForensicForge",
     "BlindStrike",
@@ -33,12 +33,12 @@ PRIORITY = [
 ]
 
 CUSTOM_META = {
-    "authentix-enterprise": {
-        "title": "AUTHENTIX Enterprise",
-        "desc": "Native Burp Suite Montoya API: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21)",
-        "fallback_version": "v3.0.0",
-        "badge": "🏆 Flagship",
-        "demo": "https://pratik-khairnar-sec.github.io/authentix-enterprise/",
+    "AuthentixBurp": {
+        "title": "AUTHENTIX",
+        "desc": "Pure Burp Suite Montoya API extension: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21)",
+        "fallback_version": "v3.3.0",
+        "badge": "🛡️ Burp Extension",
+        "demo": "https://pratik-khairnar-sec.github.io/AuthentixBurp/",
     },
     "portfolio": {
         "title": "Cybersecurity Portfolio & Showcase",

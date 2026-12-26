@@ -35,7 +35,7 @@
   </defs>
   <rect x="40" y="2" width="880" height="40" rx="10" fill="url(#hl-bg)"/>
   <text x="480" y="27" text-anchor="middle" class="line l1">CEH v13 (EC-Council)  &#x2022;  Web &amp; REST API Penetration Testing</text>
-  <text x="480" y="27" text-anchor="middle" class="line l2">AUTHENTIX Enterprise v3.0.0  &#x2022;  Java 17/21 Burp Montoya API</text>
+  <text x="480" y="27" text-anchor="middle" class="line l2">AUTHENTIX v3.3.0  &#x2022;  Java 17/21 Burp Montoya API</text>
   <text x="480" y="27" text-anchor="middle" class="line l3">BlindStrike v8  &#x2022;  Reflectra v8  &#x2022;  ReconForge v5  &#x2022;  CORSair v3</text>
   <text x="480" y="27" text-anchor="middle" class="line l4">ForensicForge v5.1.6  &#x2022;  NTFS / FAT32 / exFAT Recovery &amp; SHA-256</text>
   <text x="480" y="27" text-anchor="middle" class="line l5">15+ Live Police Forensics Cases  &#x2022;  ISO/IEC 27037 Chain of Custody</text>
