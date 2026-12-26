@@ -22,12 +22,17 @@ class PortfolioTests(unittest.TestCase):
         self.assertIn("[`Example`]", rows[0])
 
     def test_release_link_preserves_project_name(self):
-        repo = project("ForensicForge")
+        repo = project("SampleTool")
         repo["homepage"] = repo["html_url"] + "/releases/latest"
         row = sync.format_portfolio_table([repo]).splitlines()[-1]
-        self.assertIn("**ForensicForge**", row)
+        self.assertIn("**SampleTool**", row)
         self.assertIn("Latest release", row)
         self.assertNotIn("Live Demo", row)
+
+        ff_row = sync.format_portfolio_table([project("ForensicForge")]).splitlines()[-1]
+        self.assertIn("**ForensicForge**", ff_row)
+        self.assertIn("v5.1.6", ff_row)
+        self.assertIn("https://pratik-khairnar-sec.github.io/ForensicForge/", ff_row)
 
     def test_sync_is_repeatable_and_preserves_table_boundaries(self):
         before = "Intro\n<!-- START_PORTFOLIO -->\nold\n<!-- END_PORTFOLIO -->\nFooter\n"

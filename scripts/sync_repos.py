@@ -97,12 +97,13 @@ def format_portfolio_table(repos):
     priority = [
         "authentix-enterprise",
         "portfolio",
-        "Reflectra",
+        "ForensicForge",
         "BlindStrike",
+        "Reflectra",
+        "ReconForge",
+        "CORSair",
         "wayback-lens",
         "endpoint-finder-extension",
-        "ReconForge",
-        "CORSair"
     ]
     
     # Custom curated metadata for primary flagship tools
@@ -151,7 +152,7 @@ def format_portfolio_table(repos):
         },
         "ReconForge": {
             "title": "ReconForge",
-            "desc": "Master Bug Bounty & VAPT Multi-Target Framework",
+            "desc": "Enterprise Bug Bounty & VAPT Multi-Target Framework (30 Master Phases, 52,630+ Dorks)",
             "version": "v5.0.0",
             "badge": "⚡ Framework",
             "demo": "https://pratik-khairnar-sec.github.io/ReconForge/"
@@ -165,10 +166,10 @@ def format_portfolio_table(repos):
         },
         "ForensicForge": {
             "title": "ForensicForge",
-            "desc": "Digital forensics and data recovery suite (NTFS/FAT32/exFAT carving & SHA-256 manifests)",
+            "desc": "Digital forensics and data recovery suite (NTFS/FAT32/exFAT carving, safe repair & SHA-256 manifests)",
             "version": "v5.1.6",
             "badge": "🧬 Forensics",
-            "demo": "https://github.com/pratik-khairnar-sec/ForensicForge/releases/latest"
+            "demo": "https://pratik-khairnar-sec.github.io/ForensicForge/"
         }
     }
     
