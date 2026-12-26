@@ -35,7 +35,7 @@ OTHER = {
     "wayback-lens": ("Wayback Lens", "Web archive browser"),
     "endpoint-finder-extension": ("Endpoint Hunter", "Browser extension"),
     "corsair": ("CORSair", "Cross-origin policies"),
-    "reconforge": ("ReconForge", "Security workspace"),
+    "reconforge": ("ReconForge", "Research workspace"),
 }
 
 
@@ -114,7 +114,7 @@ def featured_rows(projects, releases):
 def format_portfolio_table(repos, releases=None):
     projects = public_projects(repos)
     releases = releases or {}
-    rows = ["| Project | Focus | Published release |", "| --- | --- | --- |"]
+    rows = ["| Project | Published release |", "| --- | --- |"]
     keys = [key for key in OTHER if key in projects]
     keys.extend(sorted(projects.keys() - FEATURED.keys() - OTHER.keys()))
     for key in keys:
@@ -126,7 +126,7 @@ def format_portfolio_table(repos, releases=None):
         url = repo["html_url"]
         tag = releases.get(key)
         link = f"[{clean_cell(tag)}]({url}/releases/latest)" if tag else "—"
-        rows.append(f"| [{clean_cell(name)}]({url}) | {clean_cell(summary)} | {link} |")
+        rows.append(f"| [{clean_cell(name)}]({url}) · {clean_cell(summary)} | {link} |")
     return "\n".join(rows) if len(rows) > 2 else ""
 
 

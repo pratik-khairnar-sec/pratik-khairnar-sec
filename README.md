@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://pratikkhairnarsec.web.app/"><img src="assets/portfolio.svg" width="104" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/pratik-khairnar-sec/"><img src="assets/linkedin.svg" width="104" alt="LinkedIn"></a>
-  <a href="mailto:pratik.khairnar.sec@gmail.com"><img src="assets/email.svg" width="84" alt="Email"></a>
+  <a href="https://pratikkhairnarsec.web.app/"><img src="assets/portfolio.svg" width="89" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/pratik-khairnar-sec/"><img src="assets/linkedin.svg" width="89" alt="LinkedIn"></a>
+  <a href="mailto:pratik.khairnar.sec@gmail.com"><img src="assets/email.svg" width="72" alt="Email"></a>
 </p>
 
 I’m **Pratik Khairnar**, a final-year B.Tech student based in Pune, India. I build software in Java and Python to help people review web security findings and recover files from disk images.
@@ -41,7 +41,7 @@ I worked with senior testers to verify findings, document their impact and retes
 **Cyber Police Station, Nashik Police Commissionerate** · Digital Forensics Intern  
 Jan – May 2026
 
-I helped officers on **15+ cybercrime investigations** by matching call and network records to financial transactions and documenting the chain of custody for digital evidence.
+I supported **15+ cybercrime investigations**. I matched call and network records to financial transactions and documented the chain of custody for digital evidence.
 
 ## Skills and education
 
@@ -58,13 +58,13 @@ Sandip University, Nashik · 2023–2027
 ## More projects
 
 <!-- START_PORTFOLIO -->
-| Project | Focus | Published release |
-| --- | --- | --- |
-| [Reflectra](https://github.com/pratik-khairnar-sec/Reflectra) | Web security reporting | [v8.0.0](https://github.com/pratik-khairnar-sec/Reflectra/releases/latest) |
-| [Wayback Lens](https://github.com/pratik-khairnar-sec/wayback-lens) | Web archive browser | [v2.0.0](https://github.com/pratik-khairnar-sec/wayback-lens/releases/latest) |
-| [Endpoint Hunter](https://github.com/pratik-khairnar-sec/endpoint-finder-extension) | Browser extension | [v10.0.0](https://github.com/pratik-khairnar-sec/endpoint-finder-extension/releases/latest) |
-| [CORSair](https://github.com/pratik-khairnar-sec/CORSair) | Cross-origin policies | [v3.0.0](https://github.com/pratik-khairnar-sec/CORSair/releases/latest) |
-| [ReconForge](https://github.com/pratik-khairnar-sec/ReconForge) | Security workspace | [v5.0.0](https://github.com/pratik-khairnar-sec/ReconForge/releases/latest) |
+| Project | Published release |
+| --- | --- |
+| [Reflectra](https://github.com/pratik-khairnar-sec/Reflectra) · Web security reporting | [v8.0.0](https://github.com/pratik-khairnar-sec/Reflectra/releases/latest) |
+| [Wayback Lens](https://github.com/pratik-khairnar-sec/wayback-lens) · Web archive browser | [v2.0.0](https://github.com/pratik-khairnar-sec/wayback-lens/releases/latest) |
+| [Endpoint Hunter](https://github.com/pratik-khairnar-sec/endpoint-finder-extension) · Browser extension | [v10.0.0](https://github.com/pratik-khairnar-sec/endpoint-finder-extension/releases/latest) |
+| [CORSair](https://github.com/pratik-khairnar-sec/CORSair) · Cross-origin policies | [v3.0.0](https://github.com/pratik-khairnar-sec/CORSair/releases/latest) |
+| [ReconForge](https://github.com/pratik-khairnar-sec/ReconForge) · Research workspace | [v5.0.0](https://github.com/pratik-khairnar-sec/ReconForge/releases/latest) |
 
 ### GitHub activity
 

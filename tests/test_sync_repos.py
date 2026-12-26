@@ -70,7 +70,7 @@ class PortfolioTests(unittest.TestCase):
     def test_table_escapes_markup_and_newlines(self):
         repos = [project("my-project", description="One | two\nC:\\project <em>[link]</em>")]
         row = sync.format_portfolio_table(repos).splitlines()[-1]
-        self.assertEqual(len(re.findall(r"(?<!\\)\|", row)), 4)
+        self.assertEqual(len(re.findall(r"(?<!\\)\|", row)), 3)
         self.assertIn(r"One \| two C:\\project", row)
         self.assertNotIn("<em>", row)
         self.assertIn(r"\[link\]", row)
