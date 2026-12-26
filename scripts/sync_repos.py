@@ -14,28 +14,28 @@ USERNAME = "pratik-khairnar-sec"
 PROFILE_REPO = USERNAME
 EXCLUDED = {PROFILE_REPO, "recon-arsenal", "codesentinel", "portfolio"}
 FEATURED = {
-    "authentix-enterprise": (
-        "AUTHENTIX Enterprise", "Java", "authentix-red.jpg",
-        "Groups related findings in a Burp Suite extension. "
-        "The project site shows how the interface works.",
-    ),
     "forensicforge": (
         "ForensicForge", "Python", "forensicforge-red.jpg",
-        "Recovers files from disk images and packages them with checksums "
-        "so another examiner can verify the exported files.",
+        "Recovers files from disk images and records their locations and checksums. "
+        "Repairs are saved separately so the original stays intact.",
+    ),
+    "authentix-enterprise": (
+        "AUTHENTIX Enterprise", "Java", "authentix-red.jpg",
+        "A Burp Suite extension that groups related findings for review. "
+        "The public repository presents the interface and design.",
     ),
     "blindstrike": (
         "BlindStrike", "Python", "blindstrike-red.jpg",
-        "Compares response times with a baseline and shows the "
-        "differences in an HTML report.",
+        "Puts baseline and observed response times side by side in an HTML report "
+        "so reviewers can check the measurements behind a finding.",
     ),
 }
 OTHER = {
-    "reflectra": ("Reflectra", "Web security reporting"),
-    "wayback-lens": ("Wayback Lens", "Web archive browser"),
-    "endpoint-finder-extension": ("Endpoint Hunter", "Browser extension"),
-    "corsair": ("CORSair", "Cross-origin policies"),
-    "reconforge": ("ReconForge", "Research workspace"),
+    "reflectra": ("Reflectra", "Web security findings and reports"),
+    "wayback-lens": ("Wayback Lens", "Web archive browser for Chrome"),
+    "endpoint-finder-extension": ("Endpoint Hunter", "API route inventory for Chrome"),
+    "corsair": ("CORSair", "Cross-origin policy reports"),
+    "reconforge": ("ReconForge", "Security research workspace"),
 }
 
 

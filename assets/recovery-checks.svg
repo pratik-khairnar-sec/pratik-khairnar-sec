@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="202" viewBox="0 0 620 202" role="img" aria-labelledby="title notes">
+  <title id="title">ForensicForge results on two synthetic disk images</title>
+  <desc id="notes">In v5.1.6 the interrupted run recovered zero of one PNG, and a duplicate file kept one of two locations. At commit 15d0e87 the same checks recovered one of one PNG and recorded both locations.</desc>
+  <path d="M1 14 14 1H619V188L606 201H1Z" fill="#0e0e10" stroke="#6d252b" stroke-width="2"/>
+  <path d="M1 40V14L14 1H57M563 201H606L619 188V162" stroke="#ff3446" stroke-width="2" fill="none"/>
+  <path d="M16 63H604M16 131H604M275 16V184M439 16V184" stroke="#3c3136" fill="none"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g font-weight="700">
+      <text x="25" y="41" fill="#ff5260" font-size="19" letter-spacing="1.6">RECOVERY TESTS</text>
+      <g font-family="ui-monospace, 'Liberation Mono', monospace" text-anchor="middle" fill="#e2e2e5" font-size="22">
+        <text x="357" y="42">v5.1.6</text>
+        <text x="520" y="42">15d0e87</text>
+      </g>
+    </g>
+    <g fill="#f6f4f1" font-size="22">
+      <text x="25" y="105">PNG after resume</text>
+      <text x="25" y="171">Locations recorded</text>
+    </g>
+    <g text-anchor="middle" font-size="24" font-weight="700">
+      <text fill="#d1ced1" x="386" y="105">0 of 1</text>
+      <text fill="#d1ced1" x="386" y="171">1 of 2</text>
+      <text fill="#fff" x="549" y="105">1 of 1</text>
+      <text fill="#fff" x="549" y="171">2 of 2</text>
+    </g>
+  </g>
+  <g stroke="#ff5361" stroke-width="2.5" fill="none">
+    <circle cx="321" cy="97" r="9"/>
+    <circle cx="309" cy="163" r="9" fill="#ff5361"/>
+    <circle cx="333" cy="163" r="9"/>
+  </g>
+  <g fill="#ff5361">
+    <circle cx="485" cy="97" r="10"/>
+    <circle cx="472" cy="163" r="10"/>
+    <circle cx="496" cy="163" r="10"/>
+  </g>
+</svg>
