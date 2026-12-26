@@ -10,7 +10,7 @@
   <a href="https://pratikkhairnarsec.web.app/"><img src="https://img.shields.io/badge/Portfolio-pratikkhairnarsec.web.app-38bdf8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Portfolio"></a>
   <a href="https://linkedin.com/in/pratik-khairnar-sec/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:pratik.khairnar.sec@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/pratik-khairnar-sec?tab=repositories"><img src="https://img.shields.io/badge/GitHub-11%20Public%20Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/pratik-khairnar-sec?tab=repositories"><img src="https://img.shields.io/badge/GitHub-10%20Public%20Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 <p align="center">
@@ -113,7 +113,6 @@ Offensive Security Engineer and **CEH v13** practitioner focused on **manual Web
 | **CORSair** | Cross-Origin Request Security Analysis & PoC Engine with entropy leak detection | `v3.0.0` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/CORSair/) | [`CORSair`](https://github.com/pratik-khairnar-sec/CORSair) |
 | **WaybackLens** | High-Performance Wayback Machine CDX Recon & Triage Chrome Extension (Manifest V3) | `v2.0.0` | 🔎 OSINT | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/wayback-lens/) | [`wayback-lens`](https://github.com/pratik-khairnar-sec/wayback-lens) |
 | **EndpointFinder** | Autonomous Chrome Extension for deep client-side JS endpoint & parameter extraction | `v10.0.0` | 🔎 Recon | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/endpoint-finder-extension/) | [`endpoint-finder-extension`](https://github.com/pratik-khairnar-sec/endpoint-finder-extension) |
-| **Authentix Enterprise** | Official Enterprise Showcase & Executive Demonstration Portal for AUTHENTIX v3.0.0 - Burp Suite Montoya Security Suite | `Latest` | 🛡️ AppSec | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/authentix-enterprise/) | [`authentix-enterprise`](https://github.com/pratik-khairnar-sec/authentix-enterprise) |
 <!-- END_PORTFOLIO -->
 
 ---
