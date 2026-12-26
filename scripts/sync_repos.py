@@ -1,234 +1,195 @@
 #!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-Automated Portfolio Synchronizer for Pratik Khairnar (@pratik-khairnar-sec)
-Discovers all public repositories, resolves live demos/pages automatically,
-and updates the profile README table with zero manual intervention.
-"""
+"""Refresh the public project lists in the profile README, leaving authored text alone."""
 
-import urllib.request
+from datetime import datetime, timedelta, timezone
+from html import escape
 import json
-import re
 import os
+from pathlib import Path
+import re
+import urllib.error
+import urllib.request
 
 USERNAME = "pratik-khairnar-sec"
-PROFILE_REPO = "pratik-khairnar-sec"
+PROFILE_REPO = USERNAME
+EXCLUDED = {PROFILE_REPO, "recon-arsenal", "codesentinel", "portfolio"}
+FEATURED = {
+    "authentix-enterprise": (
+        "AUTHENTIX Enterprise", "Java", "authentix-red.jpg",
+        "Groups related findings in a Burp Suite extension. "
+        "The project site shows how the interface works.",
+    ),
+    "forensicforge": (
+        "ForensicForge", "Python", "forensicforge-red.jpg",
+        "Recovers files from disk images and packages them with checksums "
+        "so another examiner can verify the exported files.",
+    ),
+    "blindstrike": (
+        "BlindStrike", "Python", "blindstrike-red.jpg",
+        "Compares response times with a baseline and shows the "
+        "differences in an HTML report.",
+    ),
+}
+OTHER = {
+    "reflectra": ("Reflectra", "Web security reporting"),
+    "wayback-lens": ("Wayback Lens", "Web archive browser"),
+    "endpoint-finder-extension": ("Endpoint Hunter", "Browser extension"),
+    "corsair": ("CORSair", "Cross-origin policies"),
+    "reconforge": ("ReconForge", "Security workspace"),
+}
 
-def fetch_repos():
-    url = f"https://api.github.com/users/{USERNAME}/repos?per_page=100&type=owner&sort=updated"
-    req = urllib.request.Request(url, headers={"User-Agent": "Portfolio-Sync"})
+
+def github(path):
+    req = urllib.request.Request("https://api.github.com/" + path,
+                                 headers={"User-Agent": "Portfolio-Sync"})
     token = os.getenv("GITHUB_TOKEN")
     if token:
         req.add_header("Authorization", f"Bearer {token}")
-        
-    # Let the scheduled job fail visibly while leaving README.md untouched.
     with urllib.request.urlopen(req, timeout=15) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+        return json.load(resp)
 
-def resolve_demo_link(repo, custom_demo=None):
-    """
-    Intelligently resolves the most relevant interactive demo or documentation link.
-    Guarantees no dead dashes or missing links for current or future repositories.
-    """
-    if custom_demo:
-        return f"[🌐 Live Demo]({custom_demo})"
-        
-    # 1. Custom handling for portfolio
-    if repo["name"].lower() == "portfolio":
-        return "[🌐 Live Portfolio](https://pratik-khairnar-sec.github.io/portfolio/)"
-        
-    # 2. Explicit repository homepage (e.g. GitHub Pages or external demo)
-    homepage = (repo.get("homepage") or "").strip()
-    if homepage:
-        if homepage.rstrip("/") == repo["html_url"] + "/releases/latest":
-            return f"[📦 Latest release]({homepage})"
-        return f"[🌐 Live Demo]({homepage})"
-        
-    # 3. Check if GitHub Pages is active
-    if repo.get("has_pages"):
-        return f"[🌐 Live Demo](https://{USERNAME}.github.io/{repo['name']}/)"
-        
-    # 4. Check if tool has releases or binaries
-    if repo.get("open_issues_count") is not None:
-        return f"[📦 Architecture & Docs]({repo['html_url']}#readme)"
-        
-    return f"[📖 Repository]({repo['html_url']})"
 
-def resolve_category_badge(repo, custom_badge=None):
-    """
-    Dynamically generates high-visibility categorized shields for future repositories.
-    """
-    if custom_badge:
-        return custom_badge
-        
-    topics = [t.lower() for t in repo.get("topics", [])]
-    name = repo["name"].lower()
-    
-    if any(k in topics or k in name for k in ["portfolio", "showcase"]):
-        return "🌐 Live Portfolio"
-    if any(k in topics or k in name for k in ["appsec", "vapt", "xss", "sqli", "idor", "bola", "burp"]):
-        return "🛡️ AppSec"
-    if any(k in topics or k in name for k in ["osint", "recon", "reconnaissance", "dork", "wayback"]):
-        return "🔎 OSINT"
-    if any(k in topics or k in name for k in ["chrome-extension", "extension", "manifest-v3"]):
-        return "🧩 Extension"
-    if any(k in topics or k in name for k in ["framework", "scanner"]):
-        return "⚡ Framework"
-        
-    return "⚡ Security Tool"
+def fetch_repos():
+    repos = []
+    page = 1
+    while True:
+        batch = github(f"users/{USERNAME}/repos?type=owner&per_page=100&sort=full_name&page={page}")
+        repos.extend(batch)
+        if len(batch) < 100:
+            return repos
+        page += 1
 
-def format_title(name):
-    """Converts kebab/snake case names to clean Title Case."""
-    clean = name.replace("-", " ").replace("_", " ")
-    return " ".join(word[0].upper() + word[1:] for word in clean.split())
 
-def table_description(text):
-    return " ".join(text.splitlines()).replace("\\", "\\\\").replace("|", r"\|")
-
-def format_portfolio_table(repos):
-    # Apply the same visibility rules before both featured and automatic rows.
-    excluded = {PROFILE_REPO.lower(), "recon-arsenal", "codesentinel"}
-    repos = [repo for repo in repos
-             if repo["name"].lower() not in excluded
-             and not any(repo.get(key) for key in ("private", "archived", "fork"))]
-    rows = []
-    
-    # Priority order for featured tools
-    priority = [
-        "authentix-enterprise",
-        "portfolio",
-        "Reflectra",
-        "BlindStrike",
-        "wayback-lens",
-        "endpoint-finder-extension",
-        "ReconForge",
-        "CORSair"
-    ]
-    
-    # Custom curated metadata for primary flagship tools
-    custom_meta = {
-        "authentix-enterprise": {
-            "title": "AUTHENTIX Enterprise",
-            "desc": "Burp Suite Montoya Security Suite: 27 Invariants, 28 Secret Rules, 12 ATO Chains",
-            "version": "v2.1.0",
-            "badge": "🏆 Flagship",
-            "demo": "https://pratik-khairnar-sec.github.io/authentix-enterprise/"
-        },
-        "portfolio": {
-            "title": "Cybersecurity Portfolio & Showcase",
-            "desc": "Official Interactive Cybersecurity Portfolio & VAPT Engineer Showcase",
-            "version": "Live",
-            "badge": "🌐 Live Portfolio",
-            "demo": "https://pratik-khairnar-sec.github.io/portfolio/"
-        },
-        "Reflectra": {
-            "title": "Reflectra",
-            "desc": "Context-aware XSS scanner with Headless Chrome verification & DOM-sink analysis",
-            "version": "v7.0.0",
-            "badge": "🛡️ AppSec",
-            "demo": "https://pratik-khairnar-sec.github.io/Reflectra/"
-        },
-        "BlindStrike": {
-            "title": "BlindStrike",
-            "desc": "Time-Based & Boolean Blind SQLi framework with baseline latency calibration",
-            "version": "v7.0.0",
-            "badge": "🛡️ AppSec",
-            "demo": "https://pratik-khairnar-sec.github.io/BlindStrike/"
-        },
-        "wayback-lens": {
-            "title": "WaybackLens",
-            "desc": "High-Performance Wayback Machine CDX Recon & Triage Chrome Extension (Manifest V3)",
-            "version": "v1.0.0",
-            "badge": "🔎 OSINT",
-            "demo": "https://pratik-khairnar-sec.github.io/wayback-lens/"
-        },
-        "endpoint-finder-extension": {
-            "title": "EndpointFinder",
-            "desc": "Autonomous Chrome Extension for deep client-side JS endpoint & parameter extraction",
-            "version": "v1.0.0",
-            "badge": "🔎 Recon",
-            "demo": "https://pratik-khairnar-sec.github.io/endpoint-finder-extension/"
-        },
-        "ReconForge": {
-            "title": "ReconForge",
-            "desc": "Master Bug Bounty & VAPT Multi-Target Framework with 33 Phases & 13,600+ Dorks",
-            "version": "v3.0.0",
-            "badge": "⚡ Framework",
-            "demo": "https://pratik-khairnar-sec.github.io/ReconForge/"
-        },
-        "CORSair": {
-            "title": "CORSair",
-            "desc": "Cross-Origin Request Security Analysis & PoC Engine with automated exploitation staging",
-            "version": "v3.0.0",
-            "badge": "🛡️ AppSec",
-            "demo": "https://pratik-khairnar-sec.github.io/CORSair/"
-        }
-    }
-    
-    seen = set()
-    
-    # 1. Process prioritized repos first
-    for name in priority:
-        repo = next((r for r in repos if r["name"].lower() == name.lower()), None)
-        if repo:
-            seen.add(repo["name"].lower())
-            meta = custom_meta.get(repo["name"], {})
-            title = meta.get("title", format_title(repo["name"]))
-            desc = table_description(meta.get("desc", repo.get("description") or "Security framework"))
-            ver = meta.get("version", "v1.0.0")
-            badge = meta.get("badge", "Active")
-            demo_link = resolve_demo_link(repo, meta.get("demo"))
-            repo_link = f"[`{repo['name']}`]({repo['html_url']})"
-            
-            rows.append(f"| **{title}** | {desc} | `{ver}` | {badge} | {demo_link} | {repo_link} |")
-            
-    # 2. Dynamically process ANY future or newly created public repositories
+def public_projects(repos):
+    projects = {}
     for repo in repos:
-        repo_name_lower = repo["name"].lower()
-        if repo_name_lower in seen:
+        key = repo["name"].lower()
+        if key in EXCLUDED or any(repo.get(flag) for flag in ("private", "fork", "archived")):
             continue
-            
-        seen.add(repo_name_lower)
-        title = format_title(repo["name"])
-        desc = table_description(repo.get("description") or "Automated cybersecurity & security testing repository")
-        badge = resolve_category_badge(repo)
-        demo_link = resolve_demo_link(repo)
-        repo_link = f"[`{repo['name']}`]({repo['html_url']})"
-        
-        rows.append(f"| **{title}** | {desc} | `Latest` | {badge} | {demo_link} | {repo_link} |")
-        
-    header = [
-        "| Framework / Tool | Core Functionality | Version | Category | Interactive Demo | Repository |",
-        "|---|---|---|---|---|---|"
-    ]
-    return "\n".join(header + rows)
+        if repo.get("visibility", "public") != "public":
+            continue
+        projects.setdefault(key, repo)
+    return projects
+
+
+def latest_release(name):
+    """Use the latest published GitHub release, not a README or a development tag."""
+    try:
+        release = github(f"repos/{USERNAME}/{name}/releases/latest")
+    except urllib.error.HTTPError as error:
+        if error.code != 404:
+            raise
+        return None
+    if release.get("draft") or release.get("prerelease"):
+        return None
+    return release["tag_name"]
+
+
+def clean_cell(value):
+    # Keep future repo descriptions on one line, without HTML, links or extra cells.
+    plain = " ".join(value.split())
+    return re.sub(r"([\\|\[\]*_`~])", r"\\\1", escape(plain, quote=False))
+
+
+def featured_rows(projects, releases):
+    rows = ["<table>"]
+    for key, (name, language, icon, description) in FEATURED.items():
+        if key not in projects:
+            continue
+        url = escape(projects[key]["html_url"], quote=True)
+        version = releases.get(key)
+        version_link = (f' · <a href="{url}/releases/latest">Release {escape(version)}</a>'
+                        if version else "")
+        rows += [
+            "  <tr>",
+            f'    <td width="94" align="center"><a href="{url}">'
+            f'<img src="assets/{icon}" width="78" alt="{name}"></a></td>',
+            f'    <td><strong><a href="{url}">{name}</a></strong> · '
+            f'<code>{language}</code>{version_link}<br>{description}</td>',
+            "  </tr>",
+        ]
+    return "\n".join(rows + ["</table>"]) if len(rows) > 1 else ""
+
+
+def format_portfolio_table(repos, releases=None):
+    projects = public_projects(repos)
+    releases = releases or {}
+    rows = ["| Project | Focus | Published release |", "| --- | --- | --- |"]
+    keys = [key for key in OTHER if key in projects]
+    keys.extend(sorted(projects.keys() - FEATURED.keys() - OTHER.keys()))
+    for key in keys:
+        repo = projects[key]
+        name, summary = OTHER.get(key, (repo["name"], repo.get("description") or
+                                      repo.get("language") or "Project"))
+        if len(summary) > 85:
+            summary = summary[:82].rsplit(" ", 1)[0] + "…"
+        url = repo["html_url"]
+        tag = releases.get(key)
+        link = f"[{clean_cell(tag)}]({url}/releases/latest)" if tag else "—"
+        rows.append(f"| [{clean_cell(name)}]({url}) | {clean_cell(summary)} | {link} |")
+    return "\n".join(rows) if len(rows) > 2 else ""
+
+
+def recent_commits(repo, since):
+    """Count the owner's commits on the default branch of each listed project."""
+    pushed = repo.get("pushed_at")
+    if not pushed or datetime.fromisoformat(pushed.replace("Z", "+00:00")) < since:
+        return 0
+    start = since.strftime("%Y-%m-%dT%H:%M:%SZ")
+    page, total = 1, 0
+    while True:
+        try:
+            items = github(f"repos/{USERNAME}/{repo['name']}/commits?author={USERNAME}"
+                           f"&since={start}&per_page=100&page={page}")
+        except urllib.error.HTTPError as error:
+            if error.code == 409:  # A new repository with no commits.
+                return 0
+            raise
+        total += len(items)
+        if len(items) < 100:
+            return total
+        page += 1
+
+
+def activity(projects, counts):
+    commits = sum(counts.get(key, 0) for key in projects)
+    active = sum(counts.get(key, 0) > 0 for key in projects)
+    stars = sum(repo.get("stargazers_count", 0) for repo in projects.values())
+    def metric(number, word):
+        return f"**{number}** {word}{'' if number == 1 else 's'}"
+    return ("### GitHub activity\n\n"
+            f"{metric(commits, 'commit')} across {metric(active, 'project')} in the last 30 days "
+            f"· {metric(stars, 'star')} across all {metric(len(projects), 'listed project')}")
+
+
+def replace_block(text, name, value):
+    start, end = f"<!-- START_{name} -->", f"<!-- END_{name} -->"
+    if text.count(start) != 1 or text.count(end) != 1 or text.index(end) < text.index(start):
+        raise ValueError(f"Missing, duplicate or reversed {name} markers. README left unchanged.")
+    return text[:text.index(start) + len(start)] + "\n" + value + "\n" + text[text.index(end):]
+
+
+def render(content, repos, releases, counts):
+    projects = public_projects(repos)
+    if not projects:
+        raise RuntimeError("No public projects retrieved. Keeping the existing portfolio.")
+    featured = featured_rows(projects, releases)
+    table = format_portfolio_table(projects.values(), releases)
+    content = replace_block(content, "FEATURED", featured)
+    return replace_block(content, "PORTFOLIO", table + "\n\n" + activity(projects, counts))
+
 
 def update_readme():
-    repos = fetch_repos()
-    if not repos:
-        raise RuntimeError("No repositories retrieved. Keeping the existing portfolio.")
+    path = Path("README.md")
+    before = path.read_text(encoding="utf-8")
+    projects = public_projects(fetch_repos())
+    releases = {key: latest_release(repo["name"]) for key, repo in projects.items()}
+    since = datetime.now(timezone.utc) - timedelta(days=30)
+    counts = {key: recent_commits(repo, since) for key, repo in projects.items()}
+    after = render(before, projects.values(), releases, counts)
+    if after != before:
+        path.write_text(after, encoding="utf-8")
 
-    table_md = format_portfolio_table(repos)
-    readme_path = "README.md"
-    
-    if not os.path.isfile(readme_path):
-        raise FileNotFoundError(readme_path)
-
-    with open(readme_path, "r", encoding="utf-8") as f:
-        content = f.read()
-
-    pattern = r"<!-- START_PORTFOLIO -->.*?<!-- END_PORTFOLIO -->"
-    replacement = f"<!-- START_PORTFOLIO -->\n{table_md}\n<!-- END_PORTFOLIO -->"
-    
-    if re.search(pattern, content, re.DOTALL):
-        new_content = re.sub(pattern, lambda _: replacement, content, flags=re.DOTALL)
-    else:
-        new_content = content + "\n\n" + replacement
-
-    with open(readme_path, "w", encoding="utf-8") as f:
-        f.write(new_content)
-
-    print("Successfully synchronized portfolio and future repository pipeline in README.md!")
 
 if __name__ == "__main__":
     update_readme()
