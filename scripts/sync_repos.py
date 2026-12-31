@@ -48,7 +48,7 @@ CUSTOM_META = {
         "title": "RoleTrace",
         "short": "Burp Montoya API · 34 invariants · 16 ATO chains",
         "desc": "Pure Burp Suite Montoya API extension: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21)",
-        "fallback_version": "v3.3.0",
+        "fallback_version": "v3.4.1",
         "badge": "🛡️ Burp Extension",
         "demo": "https://pratik-khairnar-sec.github.io/RoleTrace/",
     },

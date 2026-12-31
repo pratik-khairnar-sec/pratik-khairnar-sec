@@ -59,6 +59,13 @@ Offensive Security Engineer and **CEH v13** practitioner focused on **manual Web
 
 ## 💼 Experience & Law Enforcement Casework
 
+### Penetration Testing Intern (VAPT) — Cyber Warfare Intelligence Lab (OPC) Pvt. Ltd.
+*Nov 2026 – Dec 2026*
+- **Web & API Security Testing:** Performed manual testing of authorised web applications, APIs and networks for OWASP Top 10 flaws: injection, broken authentication, access control (IDOR/BOLA), XSS, SSRF and security misconfiguration.
+- **Recon & Scanning:** Mapped attack surface and entry points using **Nmap**, **Nessus/OpenVAS**, **OWASP ZAP** and **Burp Suite**.
+- **Verification & Reporting:** Validated scanner findings, removed false positives and proved impact with reproducible PoCs (**Burp Suite**, **SQLMap**, custom scripts); rated with **CVSS v3.1**, mapped to **OWASP Top 10**, reported with evidence and remediation.
+- **Retesting & Collaboration:** Supported senior testers, retested fixes to confirm closure and stayed within scope and RoE.
+
 ### Cyber Crime & Digital Forensics Intern — Cyber Police Station, Nashik Police Commissionerate
 *Jan 2026 – May 2026 · Nashik, Maharashtra, India*
 - **Live Investigations:** Supported **15+ live cybercrime, server intrusion, identity theft, and financial fraud cases** with **ISO/IEC 27037** chain-of-custody rigor.
@@ -74,7 +81,7 @@ Offensive Security Engineer and **CEH v13** practitioner focused on **manual Web
 ## 🛡️ Burp Extension Architecture: RoleTrace
 
 > **Autonomous Multi-Tenant Authorization, BOLA/IDOR & Secret Analysis Engine for Burp Suite**  
-> *Pure PortSwigger Montoya API (`2026.7`) · Java 17/21 · `v3.3.0`* · **[Interactive Catalog](https://pratik-khairnar-sec.github.io/RoleTrace/)** · **[Source](https://github.com/pratik-khairnar-sec/RoleTrace)** · **[Download JAR](https://github.com/pratik-khairnar-sec/RoleTrace/releases/latest)**
+> *Pure PortSwigger Montoya API (`2026.7`) · Java 17/21 · `v3.4.1`* · **[Interactive Catalog](https://pratik-khairnar-sec.github.io/RoleTrace/)** · **[Source](https://github.com/pratik-khairnar-sec/RoleTrace)** · **[Download JAR](https://github.com/pratik-khairnar-sec/RoleTrace/releases/latest)**
 
 <p align="center">
   <img src="assets/roletrace-pipeline.svg" width="100%" alt="RoleTrace Event-Driven Montoya Pipeline" />

