@@ -86,8 +86,8 @@ CUSTOM_META = {
     },
     "ReconForge": {
         "title": "ReconForge",
-        "short": "30 master recon phases · 52,630+ curated dorks",
-        "desc": "Enterprise Bug Bounty & VAPT Multi-Target Framework (30 Master Phases, 52,630+ Dorks)",
+        "short": "30 master recon phases · 53,077+ curated dorks",
+        "desc": "Enterprise Bug Bounty & VAPT Multi-Target Framework (30 Master Phases, 53,077+ Dorks)",
         "fallback_version": "v5.0.0",
         "badge": "⚡ Framework",
         "demo": "https://pratik-khairnar-sec.github.io/ReconForge/",
